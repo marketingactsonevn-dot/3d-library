@@ -1,0 +1,45 @@
+# 3D.LIBRARY — BBIA & hince product 3D assets
+
+40 lines, 364 shades. Machine catalog: library/catalog.json. Agent skill: library/skill/SKILL.md.
+Each line: one .blend (all shades, Blender 5.2, real scale, packed textures). Each shade: one web GLB (Draco, Y-up, metres) + a studio render (WebP, real materials).
+
+- BBIA Eau Glow Cushion (EGC, Base, 3 shades): bbia/eau-glow-cushion/ · library/blend/BBIA/BBIA Eau Glow Cushion.blend
+- BBIA Eau Matte Cushion (EMC, Base, 3 shades): bbia/eau-matte-cushion/ · library/blend/BBIA/BBIA Eau Matte Cushion.blend
+- BBIA Eau Powder Pact (EPP, Base, 4 shades): bbia/eau-powder-pact/ · library/blend/BBIA/BBIA Eau Powder Pact.blend
+- BBIA Eau Stay Concealer (ESC, Base, 6 shades): bbia/eau-stay-concealer/ · library/blend/BBIA/BBIA Eau Stay Concealer.blend
+- BBIA Chaltteok Blush (CTB, Cheek, 8 shades): bbia/chaltteok-blush/ · library/blend/BBIA/BBIA Chaltteok Blush.blend
+- BBIA Downy Cheek (DC, Cheek, 14 shades): bbia/downy-cheek/ · library/blend/BBIA/BBIA Downy Cheek.blend
+- BBIA Last Blush (LB, Cheek, 15 shades): bbia/last-blush/ · library/blend/BBIA/BBIA Last Blush.blend
+- BBIA Aegyosal Pencil (AP, Eye, 7 shades): bbia/aegyosal-pencil/ · library/blend/BBIA/BBIA Aegyosal Pencil.blend
+- BBIA Eye & Cheek Primer Balm (PB, Eye, 7 shades): bbia/eye-and-cheek-primer-balm/ · library/blend/BBIA/BBIA Eye & Cheek Primer Balm.blend
+- BBIA Last Auto Gel Eyeliner (LAGE, Eye, 27 shades): bbia/last-auto-gel-eyeliner/ · library/blend/BBIA/BBIA Last Auto Gel Eyeliner.blend
+- BBIA Last Eye Palette (LEP, Eye, 5 shades): bbia/last-eye-palette/ · library/blend/BBIA/BBIA Last Eye Palette.blend
+- BBIA Never Die Mascara (NDM, Eye, 2 shades): bbia/never-die-mascara/ · library/blend/BBIA/BBIA Never Die Mascara.blend
+- BBIA Never Die Mascara Extreme (NDME, Eye, 2 shades): bbia/never-die-mascara-extreme/ · library/blend/BBIA/BBIA Never Die Mascara Extreme.blend
+- BBIA Never Die Mascara Slim (NDMS, Eye, 3 shades): bbia/never-die-mascara-slim/ · library/blend/BBIA/BBIA Never Die Mascara Slim.blend
+- BBIA Nudy Slim Eyeliner (NSE, Eye, 9 shades): bbia/nudy-slim-eyeliner/ · library/blend/BBIA/BBIA Nudy Slim Eyeliner.blend
+- BBIA Ready To Wear Eye Palette (RTWEP, Eye, 10 shades): bbia/ready-to-wear-eye-palette/ · library/blend/BBIA/BBIA Ready To Wear Eye Palette.blend
+- BBIA Glow Tint (GLT, Lip, 26 shades): bbia/glow-tint/ · library/blend/BBIA/BBIA Glow Tint.blend
+- BBIA Last Velvet Lip Tint Black Edition (LVB, Lip, 10 shades): bbia/last-velvet-lip-tint-black-edition/ · library/blend/BBIA/BBIA Last Velvet Lip Tint Black Edition.blend
+- BBIA Last Velvet Tint (LVT, Lip, 32 shades): bbia/last-velvet-tint/ · library/blend/BBIA/BBIA Last Velvet Tint.blend
+- BBIA Lip Oil Balm (LOB, Lip, 1 shades): bbia/lip-oil-balm/ · library/blend/BBIA/BBIA Lip Oil Balm.blend
+- BBIA Lip Oil Essence (LOE, Lip, 2 shades): bbia/lip-oil-essence/ · library/blend/BBIA/BBIA Lip Oil Essence.blend
+- BBIA Lucky Shine Tint (LST, Lip, 8 shades): bbia/lucky-shine-tint/ · library/blend/BBIA/BBIA Lucky Shine Tint.blend
+- BBIA Nudy Lip Pencil (NP, Lip, 7 shades): bbia/nudy-lip-pencil/ · library/blend/BBIA/BBIA Nudy Lip Pencil.blend
+- BBIA Over Glaze (OGT, Lip, 22 shades): bbia/over-glaze/ · library/blend/BBIA/BBIA Over Glaze.blend
+- BBIA Ready To Wear Water Lipstick (RWWL, Lip, 5 shades): bbia/ready-to-wear-water-lipstick/ · library/blend/BBIA/BBIA Ready To Wear Water Lipstick.blend
+- hince Cover Master Pink Cushion (CMP, Base, 5 shades): hince/cover-master-pink-cushion/ · library/blend/hince/hince Cover Master Pink Cushion.blend
+- hince Nu Glow White Cushion (NGC, Base, 6 shades): hince/nu-glow-white-cushion/ · library/blend/hince/hince Nu Glow White Cushion.blend
+- hince Nu Glow White Cushion Mini (NGCM, Base, 5 shades): hince/nu-glow-white-cushion-mini/ · library/blend/hince/hince Nu Glow White Cushion Mini.blend
+- hince Second Skin Airy Powder (SSAP, Base, 2 shades): hince/second-skin-airy-powder/ · library/blend/hince/hince Second Skin Airy Powder.blend
+- hince Second Skin Glow Cushion (SSG, Base, 4 shades): hince/second-skin-glow-cushion/ · library/blend/hince/hince Second Skin Glow Cushion.blend
+- hince Second Skin Mesh & Matte Cushion (SSM, Base, 4 shades): hince/second-skin-mesh-and-matte-cushion/ · library/blend/hince/hince Second Skin Mesh & Matte Cushion.blend
+- hince Half-Moon Cheek (HMC, Cheek, 9 shades): hince/half-moon-cheek/ · library/blend/hince/hince Half-Moon Cheek.blend
+- hince True Dimension Radiance Balm (RB, Cheek, 12 shades): hince/true-dimension-radiance-balm/ · library/blend/hince/hince True Dimension Radiance Balm.blend
+- hince All-Round Eye Palette (AREP, Eye, 5 shades): hince/all-round-eye-palette/ · library/blend/hince/hince All-Round Eye Palette.blend
+- hince Single Eyeshadow (SE, Eye, 5 shades): hince/single-eyeshadow/ · library/blend/hince/hince Single Eyeshadow.blend
+- hince Jam to Glide Lip Balm (JGL, Lip, 9 shades): hince/jam-to-glide-lip-balm/ · library/blend/hince/hince Jam to Glide Lip Balm.blend
+- hince Mirror Dew Gloss (MDG, Lip, 10 shades): hince/mirror-dew-gloss/ · library/blend/hince/hince Mirror Dew Gloss.blend
+- hince Nu Blur Tint (NBT, Lip, 13 shades): hince/nu-blur-tint/ · library/blend/hince/hince Nu Blur Tint.blend
+- hince Nu Blur Tint Mini (NBTM, Lip, 10 shades): hince/nu-blur-tint-mini/ · library/blend/hince/hince Nu Blur Tint Mini.blend
+- hince Raw Glow Gel Tint (RGGT, Lip, 27 shades): hince/raw-glow-gel-tint/ · library/blend/hince/hince Raw Glow Gel Tint.blend

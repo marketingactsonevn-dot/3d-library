@@ -1,0 +1,6974 @@
+{
+ "schema": "bcpp-3d-library-v1",
+ "std": "1.0",
+ "generated": "2026-12-10",
+ "paths": "relative to the app root",
+ "glb": "metres, Y-up, origin = base centre, product closed; animations = clip names (Cap_Open...)",
+ "icon": "official nukki of the first shade, transparent PNG, per line",
+ "render": "studio preview render per shade (Blender Cycles, real materials, same frame/light/background for all): render 1200 px, render_sm 320 px",
+ "blend": "Blender 5.2 file per line: every shade as an asset collection, textures packed, real-world scale",
+ "lines": [
+  {
+   "name": "BBIA Eau Glow Cushion",
+   "brand": "BBIA",
+   "line": "Eau Glow Cushion",
+   "line_code": "EGC",
+   "category": "Base",
+   "type": "Cushion",
+   "status": "approved",
+   "slug": "bbia/eau-glow-cushion",
+   "blend": "library/blend/BBIA/BBIA Eau Glow Cushion.blend",
+   "blend_mb": 1.6,
+   "shade_count": 3,
+   "icon": "library/icon/BBIA/Eau Glow Cushion/EGC_17.png",
+   "shades": [
+    {
+     "code": "17",
+     "name": "Fair",
+     "ko": "페어",
+     "size_mm": [
+      78,
+      78,
+      25
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/BBIA/Eau Glow Cushion/EGC_17.glb",
+     "glb_mb": 0.51,
+     "render": "library/preview/BBIA/Eau Glow Cushion/EGC_17.webp",
+     "render_sm": "library/preview/BBIA/Eau Glow Cushion/EGC_17_sm.webp"
+    },
+    {
+     "code": "21",
+     "name": "Light",
+     "ko": "라이트",
+     "size_mm": [
+      78,
+      78,
+      25
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/BBIA/Eau Glow Cushion/EGC_21.glb",
+     "glb_mb": 0.51,
+     "render": "library/preview/BBIA/Eau Glow Cushion/EGC_21.webp",
+     "render_sm": "library/preview/BBIA/Eau Glow Cushion/EGC_21_sm.webp"
+    },
+    {
+     "code": "23",
+     "name": "Natural",
+     "ko": "내추럴",
+     "size_mm": [
+      78,
+      78,
+      25
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/BBIA/Eau Glow Cushion/EGC_23.glb",
+     "glb_mb": 0.51,
+     "render": "library/preview/BBIA/Eau Glow Cushion/EGC_23.webp",
+     "render_sm": "library/preview/BBIA/Eau Glow Cushion/EGC_23_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Eau Matte Cushion",
+   "brand": "BBIA",
+   "line": "Eau Matte Cushion",
+   "line_code": "EMC",
+   "category": "Base",
+   "type": "Cushion",
+   "status": "approved",
+   "slug": "bbia/eau-matte-cushion",
+   "blend": "library/blend/BBIA/BBIA Eau Matte Cushion.blend",
+   "blend_mb": 1.8,
+   "shade_count": 3,
+   "icon": "library/icon/BBIA/Eau Matte Cushion/EMC_17.png",
+   "shades": [
+    {
+     "code": "17",
+     "name": "Fair",
+     "ko": "페어",
+     "size_mm": [
+      78,
+      78,
+      25
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/BBIA/Eau Matte Cushion/EMC_17.glb",
+     "glb_mb": 0.93,
+     "render": "library/preview/BBIA/Eau Matte Cushion/EMC_17.webp",
+     "render_sm": "library/preview/BBIA/Eau Matte Cushion/EMC_17_sm.webp"
+    },
+    {
+     "code": "21",
+     "name": "Light",
+     "ko": "라이트",
+     "size_mm": [
+      78,
+      78,
+      25
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/BBIA/Eau Matte Cushion/EMC_21.glb",
+     "glb_mb": 0.93,
+     "render": "library/preview/BBIA/Eau Matte Cushion/EMC_21.webp",
+     "render_sm": "library/preview/BBIA/Eau Matte Cushion/EMC_21_sm.webp"
+    },
+    {
+     "code": "23",
+     "name": "Natural",
+     "ko": "내추럴",
+     "size_mm": [
+      78,
+      78,
+      25
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/BBIA/Eau Matte Cushion/EMC_23.glb",
+     "glb_mb": 0.93,
+     "render": "library/preview/BBIA/Eau Matte Cushion/EMC_23.webp",
+     "render_sm": "library/preview/BBIA/Eau Matte Cushion/EMC_23_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Eau Powder Pact",
+   "brand": "BBIA",
+   "line": "Eau Powder Pact",
+   "line_code": "EPP",
+   "category": "Base",
+   "type": "Powder",
+   "status": "approved",
+   "slug": "bbia/eau-powder-pact",
+   "blend": "library/blend/BBIA/BBIA Eau Powder Pact.blend",
+   "blend_mb": 3,
+   "shade_count": 4,
+   "icon": "library/icon/BBIA/Eau Powder Pact/EPP_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Pure White",
+     "ko": "퓨어 화이트",
+     "size_mm": [
+      63,
+      63,
+      23
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ],
+     "glb": "library/web/BBIA/Eau Powder Pact/EPP_01.glb",
+     "glb_mb": 0.54,
+     "render": "library/preview/BBIA/Eau Powder Pact/EPP_01.webp",
+     "render_sm": "library/preview/BBIA/Eau Powder Pact/EPP_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Cool Blue",
+     "ko": "쿨 블루",
+     "size_mm": [
+      63,
+      63,
+      23
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ],
+     "glb": "library/web/BBIA/Eau Powder Pact/EPP_02.glb",
+     "glb_mb": 0.61,
+     "render": "library/preview/BBIA/Eau Powder Pact/EPP_02.webp",
+     "render_sm": "library/preview/BBIA/Eau Powder Pact/EPP_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Blossom Pink",
+     "ko": "블러썸 핑크",
+     "size_mm": [
+      63,
+      63,
+      23
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ],
+     "glb": "library/web/BBIA/Eau Powder Pact/EPP_03.glb",
+     "glb_mb": 0.61,
+     "render": "library/preview/BBIA/Eau Powder Pact/EPP_03.webp",
+     "render_sm": "library/preview/BBIA/Eau Powder Pact/EPP_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Lavender Purple",
+     "ko": "라벤더 퍼플",
+     "size_mm": [
+      63,
+      63,
+      23
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ],
+     "glb": "library/web/BBIA/Eau Powder Pact/EPP_04.glb",
+     "glb_mb": 0.61,
+     "render": "library/preview/BBIA/Eau Powder Pact/EPP_04.webp",
+     "render_sm": "library/preview/BBIA/Eau Powder Pact/EPP_04_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Eau Stay Concealer",
+   "brand": "BBIA",
+   "line": "Eau Stay Concealer",
+   "line_code": "ESC",
+   "category": "Base",
+   "type": "Concealer",
+   "status": "approved",
+   "slug": "bbia/eau-stay-concealer",
+   "blend": "library/blend/BBIA/BBIA Eau Stay Concealer.blend",
+   "blend_mb": 1,
+   "shade_count": 6,
+   "icon": "library/icon/BBIA/Eau Stay Concealer/ESC_00.png",
+   "shades": [
+    {
+     "code": "00",
+     "name": "Milk",
+     "ko": "밀크",
+     "size_mm": [
+      18,
+      18,
+      104
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Eau Stay Concealer/ESC_00.glb",
+     "glb_mb": 0.19,
+     "render": "library/preview/BBIA/Eau Stay Concealer/ESC_00.webp",
+     "render_sm": "library/preview/BBIA/Eau Stay Concealer/ESC_00_sm.webp"
+    },
+    {
+     "code": "17",
+     "name": "Fair",
+     "ko": "페어",
+     "size_mm": [
+      18,
+      18,
+      104
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Eau Stay Concealer/ESC_17.glb",
+     "glb_mb": 0.19,
+     "render": "library/preview/BBIA/Eau Stay Concealer/ESC_17.webp",
+     "render_sm": "library/preview/BBIA/Eau Stay Concealer/ESC_17_sm.webp"
+    },
+    {
+     "code": "19",
+     "name": "Porcelain",
+     "ko": "포슬린",
+     "size_mm": [
+      18,
+      18,
+      104
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Eau Stay Concealer/ESC_19.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Eau Stay Concealer/ESC_19.webp",
+     "render_sm": "library/preview/BBIA/Eau Stay Concealer/ESC_19_sm.webp"
+    },
+    {
+     "code": "21",
+     "name": "Light",
+     "ko": "라이트",
+     "size_mm": [
+      18,
+      18,
+      104
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Eau Stay Concealer/ESC_21.glb",
+     "glb_mb": 0.19,
+     "render": "library/preview/BBIA/Eau Stay Concealer/ESC_21.webp",
+     "render_sm": "library/preview/BBIA/Eau Stay Concealer/ESC_21_sm.webp"
+    },
+    {
+     "code": "22",
+     "name": "Beige",
+     "ko": "베이지",
+     "size_mm": [
+      18,
+      18,
+      104
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Eau Stay Concealer/ESC_22.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Eau Stay Concealer/ESC_22.webp",
+     "render_sm": "library/preview/BBIA/Eau Stay Concealer/ESC_22_sm.webp"
+    },
+    {
+     "code": "23",
+     "name": "Natural",
+     "ko": "내추럴",
+     "size_mm": [
+      18,
+      18,
+      104
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Eau Stay Concealer/ESC_23.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Eau Stay Concealer/ESC_23.webp",
+     "render_sm": "library/preview/BBIA/Eau Stay Concealer/ESC_23_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Chaltteok Blush",
+   "brand": "BBIA",
+   "line": "Chaltteok Blush",
+   "line_code": "CTB",
+   "category": "Cheek",
+   "type": "Powder Cheek",
+   "status": "approved",
+   "slug": "bbia/chaltteok-blush",
+   "blend": "library/blend/BBIA/BBIA Chaltteok Blush.blend",
+   "blend_mb": 3.2,
+   "shade_count": 8,
+   "icon": "library/icon/BBIA/Chaltteok Blush/CTB_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Milk Chaltteok",
+     "ko": "우유 찰떡",
+     "size_mm": [
+      54.1,
+      45.2,
+      23.8
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ],
+     "glb": "library/web/BBIA/Chaltteok Blush/CTB_01.glb",
+     "glb_mb": 0.3,
+     "render": "library/preview/BBIA/Chaltteok Blush/CTB_01.webp",
+     "render_sm": "library/preview/BBIA/Chaltteok Blush/CTB_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Tangerine Chaltteok",
+     "ko": "감귤 찰떡",
+     "size_mm": [
+      54.1,
+      45.2,
+      23.8
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ],
+     "glb": "library/web/BBIA/Chaltteok Blush/CTB_02.glb",
+     "glb_mb": 0.35,
+     "render": "library/preview/BBIA/Chaltteok Blush/CTB_02.webp",
+     "render_sm": "library/preview/BBIA/Chaltteok Blush/CTB_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Strawberry Chaltteok",
+     "ko": "딸기 찰떡",
+     "size_mm": [
+      54.1,
+      45.2,
+      23.8
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ],
+     "glb": "library/web/BBIA/Chaltteok Blush/CTB_03.glb",
+     "glb_mb": 0.35,
+     "render": "library/preview/BBIA/Chaltteok Blush/CTB_03.webp",
+     "render_sm": "library/preview/BBIA/Chaltteok Blush/CTB_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Peach Chaltteok",
+     "ko": "복숭아 찰떡",
+     "size_mm": [
+      54.1,
+      45.2,
+      23.8
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ],
+     "glb": "library/web/BBIA/Chaltteok Blush/CTB_04.glb",
+     "glb_mb": 0.35,
+     "render": "library/preview/BBIA/Chaltteok Blush/CTB_04.webp",
+     "render_sm": "library/preview/BBIA/Chaltteok Blush/CTB_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Chestnut Chaltteok",
+     "ko": "보늬 찰떡",
+     "size_mm": [
+      54.1,
+      45.2,
+      23.8
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ],
+     "glb": "library/web/BBIA/Chaltteok Blush/CTB_05.glb",
+     "glb_mb": 0.34,
+     "render": "library/preview/BBIA/Chaltteok Blush/CTB_05.webp",
+     "render_sm": "library/preview/BBIA/Chaltteok Blush/CTB_05_sm.webp"
+    },
+    {
+     "code": "06",
+     "name": "Fig Chaltteok",
+     "ko": "무화과 찰떡",
+     "size_mm": [
+      54.1,
+      45.2,
+      23.8
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ],
+     "glb": "library/web/BBIA/Chaltteok Blush/CTB_06.glb",
+     "glb_mb": 0.34,
+     "render": "library/preview/BBIA/Chaltteok Blush/CTB_06.webp",
+     "render_sm": "library/preview/BBIA/Chaltteok Blush/CTB_06_sm.webp"
+    },
+    {
+     "code": "07",
+     "name": "Meoru Chaltteok",
+     "ko": "머루 찰떡",
+     "size_mm": [
+      54.1,
+      45.2,
+      23.8
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ],
+     "glb": "library/web/BBIA/Chaltteok Blush/CTB_07.glb",
+     "glb_mb": 0.34,
+     "render": "library/preview/BBIA/Chaltteok Blush/CTB_07.webp",
+     "render_sm": "library/preview/BBIA/Chaltteok Blush/CTB_07_sm.webp"
+    },
+    {
+     "code": "08",
+     "name": "Red Bean Chaltteok",
+     "ko": "단팥 찰떡",
+     "size_mm": [
+      54.1,
+      45.2,
+      23.8
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ],
+     "glb": "library/web/BBIA/Chaltteok Blush/CTB_08.glb",
+     "glb_mb": 0.34,
+     "render": "library/preview/BBIA/Chaltteok Blush/CTB_08.webp",
+     "render_sm": "library/preview/BBIA/Chaltteok Blush/CTB_08_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Downy Cheek",
+   "brand": "BBIA",
+   "line": "Downy Cheek",
+   "line_code": "DC",
+   "category": "Cheek",
+   "type": "Cream Cheek",
+   "status": "open",
+   "slug": "bbia/downy-cheek",
+   "blend": "library/blend/BBIA/BBIA Downy Cheek.blend",
+   "blend_mb": 1.3,
+   "shade_count": 14,
+   "icon": "library/icon/BBIA/Downy Cheek/DC_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Downy Pink",
+     "ko": "다우니 핑크",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Downy Cheek/DC_01.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Downy Cheek/DC_01.webp",
+     "render_sm": "library/preview/BBIA/Downy Cheek/DC_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Downy Peach",
+     "ko": "다우니 피치",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Downy Cheek/DC_02.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Downy Cheek/DC_02.webp",
+     "render_sm": "library/preview/BBIA/Downy Cheek/DC_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Downy Apricot",
+     "ko": "다우니 애프리콧",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Downy Cheek/DC_03.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Downy Cheek/DC_03.webp",
+     "render_sm": "library/preview/BBIA/Downy Cheek/DC_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Downy Lavender",
+     "ko": "다우니 라벤더",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Downy Cheek/DC_04.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Downy Cheek/DC_04.webp",
+     "render_sm": "library/preview/BBIA/Downy Cheek/DC_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Downy Coral",
+     "ko": "다우니 코랄",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Downy Cheek/DC_05.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Downy Cheek/DC_05.webp",
+     "render_sm": "library/preview/BBIA/Downy Cheek/DC_05_sm.webp"
+    },
+    {
+     "code": "06",
+     "name": "Downy Fig",
+     "ko": "다우니 피그",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Downy Cheek/DC_06.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Downy Cheek/DC_06.webp",
+     "render_sm": "library/preview/BBIA/Downy Cheek/DC_06_sm.webp"
+    },
+    {
+     "code": "07",
+     "name": "Downy Angel",
+     "ko": "다우니 엔젤",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Downy Cheek/DC_07.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Downy Cheek/DC_07.webp",
+     "render_sm": "library/preview/BBIA/Downy Cheek/DC_07_sm.webp"
+    },
+    {
+     "code": "08",
+     "name": "Downy Rosy",
+     "ko": "다우니 로지",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Downy Cheek/DC_08.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Downy Cheek/DC_08.webp",
+     "render_sm": "library/preview/BBIA/Downy Cheek/DC_08_sm.webp"
+    },
+    {
+     "code": "09",
+     "name": "Downy Taro",
+     "ko": "다우니 타로",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Downy Cheek/DC_09.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Downy Cheek/DC_09.webp",
+     "render_sm": "library/preview/BBIA/Downy Cheek/DC_09_sm.webp"
+    },
+    {
+     "code": "10",
+     "name": "Downy Choco",
+     "ko": "다우니 초코",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Downy Cheek/DC_10.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Downy Cheek/DC_10.webp",
+     "render_sm": "library/preview/BBIA/Downy Cheek/DC_10_sm.webp"
+    },
+    {
+     "code": "11",
+     "name": "Downy Petal",
+     "ko": "다우니 페탈",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Downy Cheek/DC_11.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Downy Cheek/DC_11.webp",
+     "render_sm": "library/preview/BBIA/Downy Cheek/DC_11_sm.webp"
+    },
+    {
+     "code": "12",
+     "name": "Downy Bloom",
+     "ko": "다우니 블룸",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Downy Cheek/DC_12.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Downy Cheek/DC_12.webp",
+     "render_sm": "library/preview/BBIA/Downy Cheek/DC_12_sm.webp"
+    },
+    {
+     "code": "13",
+     "name": "Downy Pink Apple",
+     "ko": "다우니 풋사과",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Downy Cheek/DC_13.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Downy Cheek/DC_13.webp",
+     "render_sm": "library/preview/BBIA/Downy Cheek/DC_13_sm.webp"
+    },
+    {
+     "code": "14",
+     "name": "Downy Red Apple",
+     "ko": "다우니 햇사과",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Downy Cheek/DC_14.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Downy Cheek/DC_14.webp",
+     "render_sm": "library/preview/BBIA/Downy Cheek/DC_14_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Last Blush",
+   "brand": "BBIA",
+   "line": "Last Blush",
+   "line_code": "LB",
+   "category": "Cheek",
+   "type": "Powder Cheek",
+   "status": "approved",
+   "slug": "bbia/last-blush",
+   "blend": "library/blend/BBIA/BBIA Last Blush.blend",
+   "blend_mb": 1.6,
+   "shade_count": 15,
+   "icon": "library/icon/BBIA/Last Blush/LB_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Forget Me Not",
+     "ko": "물망초",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Blush/LB_01.glb",
+     "glb_mb": 0.25,
+     "render": "library/preview/BBIA/Last Blush/LB_01.webp",
+     "render_sm": "library/preview/BBIA/Last Blush/LB_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Camellia",
+     "ko": "카멜리아",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Blush/LB_02.glb",
+     "glb_mb": 0.24,
+     "render": "library/preview/BBIA/Last Blush/LB_02.webp",
+     "render_sm": "library/preview/BBIA/Last Blush/LB_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Pink Mully",
+     "ko": "핑크 뮬리",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Blush/LB_03.glb",
+     "glb_mb": 0.25,
+     "render": "library/preview/BBIA/Last Blush/LB_03.webp",
+     "render_sm": "library/preview/BBIA/Last Blush/LB_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Mute Dahlia",
+     "ko": "뮤트 달리아",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Blush/LB_04.glb",
+     "glb_mb": 0.24,
+     "render": "library/preview/BBIA/Last Blush/LB_04.webp",
+     "render_sm": "library/preview/BBIA/Last Blush/LB_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Lavender",
+     "ko": "라벤더",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Blush/LB_05.glb",
+     "glb_mb": 0.25,
+     "render": "library/preview/BBIA/Last Blush/LB_05.webp",
+     "render_sm": "library/preview/BBIA/Last Blush/LB_05_sm.webp"
+    },
+    {
+     "code": "06",
+     "name": "Sweet Pea",
+     "ko": "스위트 피",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Blush/LB_06.glb",
+     "glb_mb": 0.25,
+     "render": "library/preview/BBIA/Last Blush/LB_06.webp",
+     "render_sm": "library/preview/BBIA/Last Blush/LB_06_sm.webp"
+    },
+    {
+     "code": "07",
+     "name": "Lisianthus",
+     "ko": "리시안셔스",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Blush/LB_07.glb",
+     "glb_mb": 0.25,
+     "render": "library/preview/BBIA/Last Blush/LB_07.webp",
+     "render_sm": "library/preview/BBIA/Last Blush/LB_07_sm.webp"
+    },
+    {
+     "code": "08",
+     "name": "Fionia",
+     "ko": "피오니아",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Blush/LB_08.glb",
+     "glb_mb": 0.24,
+     "render": "library/preview/BBIA/Last Blush/LB_08.webp",
+     "render_sm": "library/preview/BBIA/Last Blush/LB_08_sm.webp"
+    },
+    {
+     "code": "09",
+     "name": "Cherish",
+     "ko": "체리쉬",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Blush/LB_09.glb",
+     "glb_mb": 0.25,
+     "render": "library/preview/BBIA/Last Blush/LB_09.webp",
+     "render_sm": "library/preview/BBIA/Last Blush/LB_09_sm.webp"
+    },
+    {
+     "code": "10",
+     "name": "Juliet Rose",
+     "ko": "줄리엣 로즈",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Blush/LB_10.glb",
+     "glb_mb": 0.24,
+     "render": "library/preview/BBIA/Last Blush/LB_10.webp",
+     "render_sm": "library/preview/BBIA/Last Blush/LB_10_sm.webp"
+    },
+    {
+     "code": "11",
+     "name": "Lily Coral",
+     "ko": "릴리 코랄",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Blush/LB_11.glb",
+     "glb_mb": 0.24,
+     "render": "library/preview/BBIA/Last Blush/LB_11.webp",
+     "render_sm": "library/preview/BBIA/Last Blush/LB_11_sm.webp"
+    },
+    {
+     "code": "12",
+     "name": "Grayish",
+     "ko": "그레이쉬",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Blush/LB_12.glb",
+     "glb_mb": 0.24,
+     "render": "library/preview/BBIA/Last Blush/LB_12.webp",
+     "render_sm": "library/preview/BBIA/Last Blush/LB_12_sm.webp"
+    },
+    {
+     "code": "13",
+     "name": "Toffee",
+     "ko": "토피",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Blush/LB_13.glb",
+     "glb_mb": 0.24,
+     "render": "library/preview/BBIA/Last Blush/LB_13.webp",
+     "render_sm": "library/preview/BBIA/Last Blush/LB_13_sm.webp"
+    },
+    {
+     "code": "14",
+     "name": "Cappuccino",
+     "ko": "카푸치노",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Blush/LB_14.glb",
+     "glb_mb": 0.24,
+     "render": "library/preview/BBIA/Last Blush/LB_14.webp",
+     "render_sm": "library/preview/BBIA/Last Blush/LB_14_sm.webp"
+    },
+    {
+     "code": "15",
+     "name": "Cinnamon Rose",
+     "ko": "시나몬 로즈",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Blush/LB_15.glb",
+     "glb_mb": 0.24,
+     "render": "library/preview/BBIA/Last Blush/LB_15.webp",
+     "render_sm": "library/preview/BBIA/Last Blush/LB_15_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Aegyosal Pencil",
+   "brand": "BBIA",
+   "line": "Aegyosal Pencil",
+   "line_code": "AP",
+   "category": "Eye",
+   "type": "Gel Eyeliner",
+   "status": "open",
+   "slug": "bbia/aegyosal-pencil",
+   "blend": "library/blend/BBIA/BBIA Aegyosal Pencil.blend",
+   "blend_mb": 1.9,
+   "shade_count": 7,
+   "icon": "library/icon/BBIA/Aegyosal Pencil/AP_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Volume White",
+     "ko": "볼륨 화이트",
+     "size_mm": [
+      10,
+      10,
+      130.9
+     ],
+     "clips": [
+      "Cap_Open",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Aegyosal Pencil/AP_01.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Aegyosal Pencil/AP_01.webp",
+     "render_sm": "library/preview/BBIA/Aegyosal Pencil/AP_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Volume Beige",
+     "ko": "볼륨 베이지",
+     "size_mm": [
+      10,
+      10,
+      130.9
+     ],
+     "clips": [
+      "Cap_Open",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Aegyosal Pencil/AP_02.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Aegyosal Pencil/AP_02.webp",
+     "render_sm": "library/preview/BBIA/Aegyosal Pencil/AP_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Volume Peach",
+     "ko": "볼륨 피치",
+     "size_mm": [
+      10,
+      10,
+      130.9
+     ],
+     "clips": [
+      "Cap_Open",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Aegyosal Pencil/AP_03.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Aegyosal Pencil/AP_03.webp",
+     "render_sm": "library/preview/BBIA/Aegyosal Pencil/AP_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Blush Pink",
+     "ko": "생기 핑크",
+     "size_mm": [
+      10,
+      10,
+      130.9
+     ],
+     "clips": [
+      "Cap_Open",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Aegyosal Pencil/AP_04.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Aegyosal Pencil/AP_04.webp",
+     "render_sm": "library/preview/BBIA/Aegyosal Pencil/AP_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Blush Salmon",
+     "ko": "생기 살몬",
+     "size_mm": [
+      10,
+      10,
+      130.9
+     ],
+     "clips": [
+      "Cap_Open",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Aegyosal Pencil/AP_05.glb",
+     "glb_mb": 0.19,
+     "render": "library/preview/BBIA/Aegyosal Pencil/AP_05.webp",
+     "render_sm": "library/preview/BBIA/Aegyosal Pencil/AP_05_sm.webp"
+    },
+    {
+     "code": "06",
+     "name": "Shadow Ginger",
+     "ko": "음영 진저",
+     "size_mm": [
+      10,
+      10,
+      130.9
+     ],
+     "clips": [
+      "Cap_Open",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Aegyosal Pencil/AP_06.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Aegyosal Pencil/AP_06.webp",
+     "render_sm": "library/preview/BBIA/Aegyosal Pencil/AP_06_sm.webp"
+    },
+    {
+     "code": "07",
+     "name": "Shadow Rose",
+     "ko": "음영 로즈",
+     "size_mm": [
+      10,
+      10,
+      130.9
+     ],
+     "clips": [
+      "Cap_Open",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Aegyosal Pencil/AP_07.glb",
+     "glb_mb": 0.19,
+     "render": "library/preview/BBIA/Aegyosal Pencil/AP_07.webp",
+     "render_sm": "library/preview/BBIA/Aegyosal Pencil/AP_07_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Eye & Cheek Primer Balm",
+   "brand": "BBIA",
+   "line": "Eye & Cheek Primer Balm",
+   "line_code": "PB",
+   "category": "Eye",
+   "type": "Primer",
+   "status": "approved",
+   "slug": "bbia/eye-and-cheek-primer-balm",
+   "blend": "library/blend/BBIA/BBIA Eye & Cheek Primer Balm.blend",
+   "blend_mb": 2,
+   "shade_count": 7,
+   "icon": "library/icon/BBIA/Eye & Cheek Primer Balm/PB_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Pure Balm",
+     "ko": "순수밤",
+     "size_mm": [
+      44,
+      44,
+      33.4
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_01.glb",
+     "glb_mb": 0.27,
+     "render": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_01.webp",
+     "render_sm": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Grace Balm",
+     "ko": "단아밤",
+     "size_mm": [
+      44,
+      44,
+      33.4
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_02.glb",
+     "glb_mb": 0.27,
+     "render": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_02.webp",
+     "render_sm": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Moody Balm",
+     "ko": "그윽밤",
+     "size_mm": [
+      44,
+      44,
+      33.4
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_03.glb",
+     "glb_mb": 0.27,
+     "render": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_03.webp",
+     "render_sm": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Innocent Balm",
+     "ko": "청순밤",
+     "size_mm": [
+      44,
+      44,
+      33.4
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_04.glb",
+     "glb_mb": 0.27,
+     "render": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_04.webp",
+     "render_sm": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Mystic Balm",
+     "ko": "오묘밤",
+     "size_mm": [
+      44,
+      44,
+      33.4
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_05.glb",
+     "glb_mb": 0.27,
+     "render": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_05.webp",
+     "render_sm": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_05_sm.webp"
+    },
+    {
+     "code": "06",
+     "name": "Fresh Balm",
+     "ko": "생기밤",
+     "size_mm": [
+      44,
+      44,
+      33.4
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_06.glb",
+     "glb_mb": 0.27,
+     "render": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_06.webp",
+     "render_sm": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_06_sm.webp"
+    },
+    {
+     "code": "07",
+     "name": "Soft Balm",
+     "ko": "여리밤",
+     "size_mm": [
+      44,
+      44,
+      33.4
+     ],
+     "clips": [],
+     "glb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_07.glb",
+     "glb_mb": 0.27,
+     "render": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_07.webp",
+     "render_sm": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_07_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Last Auto Gel Eyeliner",
+   "brand": "BBIA",
+   "line": "Last Auto Gel Eyeliner",
+   "line_code": "LAGE",
+   "category": "Eye",
+   "type": "Gel Eyeliner",
+   "status": "approved",
+   "slug": "bbia/last-auto-gel-eyeliner",
+   "blend": "library/blend/BBIA/BBIA Last Auto Gel Eyeliner.blend",
+   "blend_mb": 7.1,
+   "shade_count": 27,
+   "icon": "library/icon/BBIA/Last Auto Gel Eyeliner/LAGE_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Noir",
+     "ko": "느와르",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_01.glb",
+     "glb_mb": 0.46,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_01.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Jazz",
+     "ko": "재즈",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_02.glb",
+     "glb_mb": 0.47,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_02.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Rose Brown",
+     "ko": "로즈 브라운",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_03.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_03.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Mellow Brown",
+     "ko": "멜로우 브라운",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_04.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_04.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Soul Brown",
+     "ko": "소울 브라운",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_05.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_05.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_05_sm.webp"
+    },
+    {
+     "code": "06",
+     "name": "Choco Mousse",
+     "ko": "초코 무스",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_06.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_06.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_06_sm.webp"
+    },
+    {
+     "code": "07",
+     "name": "Rose Burn",
+     "ko": "로즈 번",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_07.glb",
+     "glb_mb": 0.47,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_07.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_07_sm.webp"
+    },
+    {
+     "code": "08",
+     "name": "Angel",
+     "ko": "엔젤",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_08.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_08.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_08_sm.webp"
+    },
+    {
+     "code": "09",
+     "name": "Rose Gold",
+     "ko": "로즈 골드",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_09.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_09.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_09_sm.webp"
+    },
+    {
+     "code": "10",
+     "name": "Wedding Peach",
+     "ko": "웨딩 피치",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_10.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_10.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_10_sm.webp"
+    },
+    {
+     "code": "11",
+     "name": "Linen Beige",
+     "ko": "리넨 베이지",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_11.glb",
+     "glb_mb": 0.47,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_11.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_11_sm.webp"
+    },
+    {
+     "code": "12",
+     "name": "Cream Beige",
+     "ko": "크림 베이지",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_12.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_12.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_12_sm.webp"
+    },
+    {
+     "code": "13",
+     "name": "Peanut Beige",
+     "ko": "피넛 베이지",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_13.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_13.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_13_sm.webp"
+    },
+    {
+     "code": "14",
+     "name": "Almond Beige",
+     "ko": "아몬드 베이지",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_14.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_14.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_14_sm.webp"
+    },
+    {
+     "code": "15",
+     "name": "Salmon Beige",
+     "ko": "살몬 베이지",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_15.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_15.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_15_sm.webp"
+    },
+    {
+     "code": "16",
+     "name": "Cool Beige",
+     "ko": "쿨 베이지",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_16.glb",
+     "glb_mb": 0.47,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_16.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_16_sm.webp"
+    },
+    {
+     "code": "17",
+     "name": "Pink Quartz",
+     "ko": "핑크 쿼츠",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_17.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_17.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_17_sm.webp"
+    },
+    {
+     "code": "18",
+     "name": "Moon Shower",
+     "ko": "문 샤워",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_18.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_18.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_18_sm.webp"
+    },
+    {
+     "code": "19",
+     "name": "Ginger Burn",
+     "ko": "진저 번",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_19.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_19.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_19_sm.webp"
+    },
+    {
+     "code": "20",
+     "name": "Mauve Burn",
+     "ko": "모브 번",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_20.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_20.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_20_sm.webp"
+    },
+    {
+     "code": "21",
+     "name": "Mute Brown",
+     "ko": "뮤트 브라운",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_21.glb",
+     "glb_mb": 0.47,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_21.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_21_sm.webp"
+    },
+    {
+     "code": "22",
+     "name": "Peach Pastel",
+     "ko": "피치 파스텔",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_22.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_22.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_22_sm.webp"
+    },
+    {
+     "code": "23",
+     "name": "Pink Pastel",
+     "ko": "핑크 파스텔",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_23.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_23.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_23_sm.webp"
+    },
+    {
+     "code": "24",
+     "name": "Rosy Pastel",
+     "ko": "로지 파스텔",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_24.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_24.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_24_sm.webp"
+    },
+    {
+     "code": "25",
+     "name": "Milk Beige",
+     "ko": "밀크 베이지",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_25.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_25.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_25_sm.webp"
+    },
+    {
+     "code": "26",
+     "name": "Maple Beige",
+     "ko": "메이플 베이지",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_26.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_26.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_26_sm.webp"
+    },
+    {
+     "code": "27",
+     "name": "Mocha Burn",
+     "ko": "모카 번",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_27.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_27.webp",
+     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_27_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Last Eye Palette",
+   "brand": "BBIA",
+   "line": "Last Eye Palette",
+   "line_code": "LEP",
+   "category": "Eye",
+   "type": "Eyeshadow",
+   "status": "approved",
+   "slug": "bbia/last-eye-palette",
+   "blend": "library/blend/BBIA/BBIA Last Eye Palette.blend",
+   "blend_mb": 1.9,
+   "shade_count": 5,
+   "icon": "library/icon/BBIA/Last Eye Palette/LEP_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Choco Village",
+     "ko": "초코 마을",
+     "size_mm": [
+      103.4,
+      70.5,
+      10.3
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Eye Palette/LEP_01.glb",
+     "glb_mb": 0.39,
+     "render": "library/preview/BBIA/Last Eye Palette/LEP_01.webp",
+     "render_sm": "library/preview/BBIA/Last Eye Palette/LEP_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Wish List",
+     "ko": "위시 리스트",
+     "size_mm": [
+      103.4,
+      70.5,
+      10.3
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Eye Palette/LEP_02.glb",
+     "glb_mb": 0.37,
+     "render": "library/preview/BBIA/Last Eye Palette/LEP_02.webp",
+     "render_sm": "library/preview/BBIA/Last Eye Palette/LEP_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Bucket List",
+     "ko": "버킷 리스트",
+     "size_mm": [
+      103.4,
+      70.5,
+      10.3
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Eye Palette/LEP_03.glb",
+     "glb_mb": 0.35,
+     "render": "library/preview/BBIA/Last Eye Palette/LEP_03.webp",
+     "render_sm": "library/preview/BBIA/Last Eye Palette/LEP_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Glowing Drawing",
+     "ko": "글로잉 드로잉",
+     "size_mm": [
+      103.4,
+      70.5,
+      10.3
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Eye Palette/LEP_04.glb",
+     "glb_mb": 0.51,
+     "render": "library/preview/BBIA/Last Eye Palette/LEP_04.webp",
+     "render_sm": "library/preview/BBIA/Last Eye Palette/LEP_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Blooming Drawing",
+     "ko": "블루밍 드로잉",
+     "size_mm": [
+      103.4,
+      70.5,
+      10.3
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Last Eye Palette/LEP_05.glb",
+     "glb_mb": 0.5,
+     "render": "library/preview/BBIA/Last Eye Palette/LEP_05.webp",
+     "render_sm": "library/preview/BBIA/Last Eye Palette/LEP_05_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Never Die Mascara",
+   "brand": "BBIA",
+   "line": "Never Die Mascara",
+   "line_code": "NDM",
+   "category": "Eye",
+   "type": "Mascara",
+   "status": "approved",
+   "slug": "bbia/never-die-mascara",
+   "blend": "library/blend/BBIA/BBIA Never Die Mascara.blend",
+   "blend_mb": 1.5,
+   "shade_count": 2,
+   "icon": "library/icon/BBIA/Never Die Mascara/NDM_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Power Black",
+     "ko": "파워 블랙",
+     "size_mm": [
+      16.2,
+      16.2,
+      130
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Never Die Mascara/NDM_01.glb",
+     "glb_mb": 0.4,
+     "render": "library/preview/BBIA/Never Die Mascara/NDM_01.webp",
+     "render_sm": "library/preview/BBIA/Never Die Mascara/NDM_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Power Brown",
+     "ko": "파워 브라운",
+     "size_mm": [
+      16.2,
+      16.2,
+      130
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Never Die Mascara/NDM_02.glb",
+     "glb_mb": 0.41,
+     "render": "library/preview/BBIA/Never Die Mascara/NDM_02.webp",
+     "render_sm": "library/preview/BBIA/Never Die Mascara/NDM_02_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Never Die Mascara Extreme",
+   "brand": "BBIA",
+   "line": "Never Die Mascara Extreme",
+   "line_code": "NDME",
+   "category": "Eye",
+   "type": "Mascara",
+   "status": "approved",
+   "slug": "bbia/never-die-mascara-extreme",
+   "blend": "library/blend/BBIA/BBIA Never Die Mascara Extreme.blend",
+   "blend_mb": 1.5,
+   "shade_count": 2,
+   "icon": "library/icon/BBIA/Never Die Mascara Extreme/NDME_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Super Black",
+     "ko": "슈퍼 블랙",
+     "size_mm": [
+      16.2,
+      16.2,
+      130
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Never Die Mascara Extreme/NDME_01.glb",
+     "glb_mb": 0.41,
+     "render": "library/preview/BBIA/Never Die Mascara Extreme/NDME_01.webp",
+     "render_sm": "library/preview/BBIA/Never Die Mascara Extreme/NDME_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Super Brown",
+     "ko": "슈퍼 브라운",
+     "size_mm": [
+      16.2,
+      16.2,
+      130
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Never Die Mascara Extreme/NDME_02.glb",
+     "glb_mb": 0.41,
+     "render": "library/preview/BBIA/Never Die Mascara Extreme/NDME_02.webp",
+     "render_sm": "library/preview/BBIA/Never Die Mascara Extreme/NDME_02_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Never Die Mascara Slim",
+   "brand": "BBIA",
+   "line": "Never Die Mascara Slim",
+   "line_code": "NDMS",
+   "category": "Eye",
+   "type": "Mascara",
+   "status": "approved",
+   "slug": "bbia/never-die-mascara-slim",
+   "blend": "library/blend/BBIA/BBIA Never Die Mascara Slim.blend",
+   "blend_mb": 1.7,
+   "shade_count": 3,
+   "icon": "library/icon/BBIA/Never Die Mascara Slim/NDMS_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Black Fit",
+     "ko": "블랙 핏",
+     "size_mm": [
+      12.6,
+      12.6,
+      116
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Never Die Mascara Slim/NDMS_01.glb",
+     "glb_mb": 0.49,
+     "render": "library/preview/BBIA/Never Die Mascara Slim/NDMS_01.webp",
+     "render_sm": "library/preview/BBIA/Never Die Mascara Slim/NDMS_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Brown Fit",
+     "ko": "브라운 핏",
+     "size_mm": [
+      12.6,
+      12.6,
+      116
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Never Die Mascara Slim/NDMS_02.glb",
+     "glb_mb": 0.49,
+     "render": "library/preview/BBIA/Never Die Mascara Slim/NDMS_02.webp",
+     "render_sm": "library/preview/BBIA/Never Die Mascara Slim/NDMS_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Rose Fit",
+     "ko": "로즈 핏",
+     "size_mm": [
+      12.6,
+      12.6,
+      116
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Never Die Mascara Slim/NDMS_03.glb",
+     "glb_mb": 0.49,
+     "render": "library/preview/BBIA/Never Die Mascara Slim/NDMS_03.webp",
+     "render_sm": "library/preview/BBIA/Never Die Mascara Slim/NDMS_03_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Nudy Slim Eyeliner",
+   "brand": "BBIA",
+   "line": "Nudy Slim Eyeliner",
+   "line_code": "NSE",
+   "category": "Eye",
+   "type": "Gel Eyeliner",
+   "status": "approved",
+   "slug": "bbia/nudy-slim-eyeliner",
+   "blend": "library/blend/BBIA/BBIA Nudy Slim Eyeliner.blend",
+   "blend_mb": 2.4,
+   "shade_count": 9,
+   "icon": "library/icon/BBIA/Nudy Slim Eyeliner/NSE_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Nu Charcoal",
+     "ko": "누 차콜",
+     "size_mm": [
+      8.1,
+      8.1,
+      131
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ],
+     "glb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_01.glb",
+     "glb_mb": 0.27,
+     "render": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_01.webp",
+     "render_sm": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Nu Mocha",
+     "ko": "누 모카",
+     "size_mm": [
+      8.1,
+      8.1,
+      131
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ],
+     "glb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_02.glb",
+     "glb_mb": 0.27,
+     "render": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_02.webp",
+     "render_sm": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Nu Nutty",
+     "ko": "누 너티",
+     "size_mm": [
+      8.1,
+      8.1,
+      131
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ],
+     "glb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_03.glb",
+     "glb_mb": 0.27,
+     "render": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_03.webp",
+     "render_sm": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Nu Oat",
+     "ko": "누 오트",
+     "size_mm": [
+      8.1,
+      8.1,
+      131
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ],
+     "glb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_04.glb",
+     "glb_mb": 0.27,
+     "render": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_04.webp",
+     "render_sm": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Nu Rose",
+     "ko": "누 로즈",
+     "size_mm": [
+      8.1,
+      8.1,
+      131
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ],
+     "glb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_05.glb",
+     "glb_mb": 0.27,
+     "render": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_05.webp",
+     "render_sm": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_05_sm.webp"
+    },
+    {
+     "code": "06",
+     "name": "Nu Mauve",
+     "ko": "누 모브",
+     "size_mm": [
+      8.1,
+      8.1,
+      131
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ],
+     "glb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_06.glb",
+     "glb_mb": 0.27,
+     "render": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_06.webp",
+     "render_sm": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_06_sm.webp"
+    },
+    {
+     "code": "07",
+     "name": "Nu Fig",
+     "ko": "누 피그",
+     "size_mm": [
+      8.1,
+      8.1,
+      131
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ],
+     "glb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_07.glb",
+     "glb_mb": 0.27,
+     "render": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_07.webp",
+     "render_sm": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_07_sm.webp"
+    },
+    {
+     "code": "08",
+     "name": "Nu Peach",
+     "ko": "누 피치",
+     "size_mm": [
+      8.1,
+      8.1,
+      131
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ],
+     "glb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_08.glb",
+     "glb_mb": 0.27,
+     "render": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_08.webp",
+     "render_sm": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_08_sm.webp"
+    },
+    {
+     "code": "09",
+     "name": "Nu Vanilla",
+     "ko": "누 바닐라",
+     "size_mm": [
+      8.1,
+      8.1,
+      131
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ],
+     "glb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_09.glb",
+     "glb_mb": 0.27,
+     "render": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_09.webp",
+     "render_sm": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_09_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Ready To Wear Eye Palette",
+   "brand": "BBIA",
+   "line": "Ready To Wear Eye Palette",
+   "line_code": "RTWEP",
+   "category": "Eye",
+   "type": "Eyeshadow",
+   "status": "approved",
+   "slug": "bbia/ready-to-wear-eye-palette",
+   "blend": "library/blend/BBIA/BBIA Ready To Wear Eye Palette.blend",
+   "blend_mb": 2.5,
+   "shade_count": 10,
+   "icon": "library/icon/BBIA/Ready To Wear Eye Palette/RTWEP_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Nude Blush",
+     "ko": "누드 블러쉬",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_01.glb",
+     "glb_mb": 0.45,
+     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_01.webp",
+     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Mood Blush",
+     "ko": "무드 블러쉬",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_02.glb",
+     "glb_mb": 0.44,
+     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_02.webp",
+     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Dry Flower",
+     "ko": "드라이 플라워",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_03.glb",
+     "glb_mb": 0.45,
+     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_03.webp",
+     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Vintage Flower",
+     "ko": "빈티지 플라워",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_04.glb",
+     "glb_mb": 0.45,
+     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_04.webp",
+     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Apricot Blush",
+     "ko": "살구 블러쉬",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_05.glb",
+     "glb_mb": 0.45,
+     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_05.webp",
+     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_05_sm.webp"
+    },
+    {
+     "code": "06",
+     "name": "Cool Standard",
+     "ko": "쿨 스탠다드",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_06.glb",
+     "glb_mb": 0.42,
+     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_06.webp",
+     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_06_sm.webp"
+    },
+    {
+     "code": "07",
+     "name": "Warm Beige",
+     "ko": "웜 베이지",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_07.glb",
+     "glb_mb": 0.42,
+     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_07.webp",
+     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_07_sm.webp"
+    },
+    {
+     "code": "08",
+     "name": "Cool Gray",
+     "ko": "쿨 그레이",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_08.glb",
+     "glb_mb": 0.41,
+     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_08.webp",
+     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_08_sm.webp"
+    },
+    {
+     "code": "10",
+     "name": "Custom Coffee",
+     "ko": "커스텀 커피",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_10.glb",
+     "glb_mb": 0.42,
+     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_10.webp",
+     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_10_sm.webp"
+    },
+    {
+     "code": "11",
+     "name": "Apple Blush",
+     "ko": "애플 블러쉬",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_11.glb",
+     "glb_mb": 0.45,
+     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_11.webp",
+     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_11_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Glow Tint",
+   "brand": "BBIA",
+   "line": "Glow Tint",
+   "line_code": "GLT",
+   "category": "Lip",
+   "type": "Lip Tint",
+   "status": "approved",
+   "slug": "bbia/glow-tint",
+   "blend": "library/blend/BBIA/BBIA Glow Tint.blend",
+   "blend_mb": 30.2,
+   "shade_count": 26,
+   "icon": "library/icon/BBIA/Glow Tint/GLT_00.png",
+   "shades": [
+    {
+     "code": "00",
+     "name": "Rosy",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_00.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_00.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_00_sm.webp"
+    },
+    {
+     "code": "01",
+     "name": "Chai",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_01.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_01.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Vintage",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_02.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_02.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Mauve",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_03.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_03.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Cinnamon",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_04.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_04.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Vin Chaud",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_05.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_05.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_05_sm.webp"
+    },
+    {
+     "code": "11",
+     "name": "Nudy",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_11.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_11.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_11_sm.webp"
+    },
+    {
+     "code": "12",
+     "name": "Coco",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_12.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_12.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_12_sm.webp"
+    },
+    {
+     "code": "13",
+     "name": "Maroon",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_13.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_13.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_13_sm.webp"
+    },
+    {
+     "code": "14",
+     "name": "Daily",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_14.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_14.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_14_sm.webp"
+    },
+    {
+     "code": "15",
+     "name": "Spring",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_15.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_15.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_15_sm.webp"
+    },
+    {
+     "code": "16",
+     "name": "Summer",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_16.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_16.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_16_sm.webp"
+    },
+    {
+     "code": "17",
+     "name": "Autumn",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_17.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_17.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_17_sm.webp"
+    },
+    {
+     "code": "18",
+     "name": "Winter",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_18.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_18.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_18_sm.webp"
+    },
+    {
+     "code": "19",
+     "name": "Choco",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_19.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_19.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_19_sm.webp"
+    },
+    {
+     "code": "20",
+     "name": "Petal",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_20.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_20.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_20_sm.webp"
+    },
+    {
+     "code": "21",
+     "name": "Bloom",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_21.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_21.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_21_sm.webp"
+    },
+    {
+     "code": "22",
+     "name": "Blush",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_22.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_22.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_22_sm.webp"
+    },
+    {
+     "code": "23",
+     "name": "Sweet Pomelo",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_23.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_23.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_23_sm.webp"
+    },
+    {
+     "code": "24",
+     "name": "Mellow Lychee",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_24.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_24.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_24_sm.webp"
+    },
+    {
+     "code": "25",
+     "name": "Mystic Plum",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_25.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_25.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_25_sm.webp"
+    },
+    {
+     "code": "26",
+     "name": "Hazel Coconut",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_26.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_26.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_26_sm.webp"
+    },
+    {
+     "code": "27",
+     "name": "Dry Fig",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_27.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_27.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_27_sm.webp"
+    },
+    {
+     "code": "28",
+     "name": "Chilling",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_28.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_28.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_28_sm.webp"
+    },
+    {
+     "code": "29",
+     "name": "Dreamy",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_29.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_29.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_29_sm.webp"
+    },
+    {
+     "code": "30",
+     "name": "Cozy",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Glow Tint/GLT_30.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Glow Tint/GLT_30.webp",
+     "render_sm": "library/preview/BBIA/Glow Tint/GLT_30_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Last Velvet Lip Tint Black Edition",
+   "brand": "BBIA",
+   "line": "Last Velvet Lip Tint Black Edition",
+   "line_code": "LVB",
+   "category": "Lip",
+   "type": "Lip Tint",
+   "status": "open",
+   "slug": "bbia/last-velvet-lip-tint-black-edition",
+   "blend": "library/blend/BBIA/BBIA Last Velvet Lip Tint Black Edition.blend",
+   "blend_mb": 26,
+   "shade_count": 10,
+   "icon": "library/icon/BBIA/Last Velvet Lip Tint Black Edition/LVB_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Extra Pure",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_01.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_01.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Extra Bounce",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_02.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_02.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_02_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Extra Mood",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_04.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_04.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_04_sm.webp"
+    },
+    {
+     "code": "12",
+     "name": "Sweet Boss",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_12.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_12.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_12_sm.webp"
+    },
+    {
+     "code": "14",
+     "name": "Chill Boss",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_14.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_14.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_14_sm.webp"
+    },
+    {
+     "code": "15",
+     "name": "Edge Boss",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_15.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_15.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_15_sm.webp"
+    },
+    {
+     "code": "23",
+     "name": "Romantic Note",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_23.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_23.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_23_sm.webp"
+    },
+    {
+     "code": "24",
+     "name": "Trendy Note",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_24.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_24.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_24_sm.webp"
+    },
+    {
+     "code": "25",
+     "name": "Final Note",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_25.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_25.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_25_sm.webp"
+    },
+    {
+     "code": "39",
+     "name": "Feign Longing",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_39.glb",
+     "glb_mb": 0.14,
+     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_39.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_39_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Last Velvet Tint",
+   "brand": "BBIA",
+   "line": "Last Velvet Tint",
+   "line_code": "LVT",
+   "category": "Lip",
+   "type": "Lip Tint",
+   "status": "approved",
+   "slug": "bbia/last-velvet-tint",
+   "blend": "library/blend/BBIA/BBIA Last Velvet Tint.blend",
+   "blend_mb": 30.2,
+   "shade_count": 32,
+   "icon": "library/icon/BBIA/Last Velvet Tint/LVT_V01.png",
+   "shades": [
+    {
+     "code": "V01",
+     "name": "Extra Pure",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V01.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V01.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V01_sm.webp"
+    },
+    {
+     "code": "V02",
+     "name": "Extra Bounce",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V02.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V02.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V02_sm.webp"
+    },
+    {
+     "code": "V03",
+     "name": "Extra Red",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V03.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V03.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V03_sm.webp"
+    },
+    {
+     "code": "V04",
+     "name": "Extra Mood",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V04.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V04.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V04_sm.webp"
+    },
+    {
+     "code": "V05",
+     "name": "Extra Force",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V05.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V05.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V05_sm.webp"
+    },
+    {
+     "code": "V11",
+     "name": "Calm Boss",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V11.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V11.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V11_sm.webp"
+    },
+    {
+     "code": "V12",
+     "name": "Sweet Boss",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V12.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V12.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V12_sm.webp"
+    },
+    {
+     "code": "V13",
+     "name": "Serious Boss",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V13.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V13.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V13_sm.webp"
+    },
+    {
+     "code": "V14",
+     "name": "Chill Boss",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V14.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V14.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V14_sm.webp"
+    },
+    {
+     "code": "V16",
+     "name": "More Graceful",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V16.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V16.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V16_sm.webp"
+    },
+    {
+     "code": "V17",
+     "name": "More Pleasant",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V17.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V17.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V17_sm.webp"
+    },
+    {
+     "code": "V18",
+     "name": "More Cheerful",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V18.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V18.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V18_sm.webp"
+    },
+    {
+     "code": "V21",
+     "name": "Real Note",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V21.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V21.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V21_sm.webp"
+    },
+    {
+     "code": "V23",
+     "name": "Romantic Note",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V23.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V23.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V23_sm.webp"
+    },
+    {
+     "code": "V24",
+     "name": "Trendy Note",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V24.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V24.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V24_sm.webp"
+    },
+    {
+     "code": "V25",
+     "name": "Final Note",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V25.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V25.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V25_sm.webp"
+    },
+    {
+     "code": "V36",
+     "name": "Feign Cool",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V36.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V36.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V36_sm.webp"
+    },
+    {
+     "code": "V39",
+     "name": "Feign Longing",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V39.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V39.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V39_sm.webp"
+    },
+    {
+     "code": "V40",
+     "name": "Summer Rose",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V40.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V40.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V40_sm.webp"
+    },
+    {
+     "code": "V41",
+     "name": "Summer Berry",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V41.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V41.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V41_sm.webp"
+    },
+    {
+     "code": "V42",
+     "name": "So Good Fig",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V42.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V42.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V42_sm.webp"
+    },
+    {
+     "code": "V43",
+     "name": "So Good Plum",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V43.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V43.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V43_sm.webp"
+    },
+    {
+     "code": "V47",
+     "name": "Sweet Life",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V47.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V47.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V47_sm.webp"
+    },
+    {
+     "code": "V48",
+     "name": "Joyful Life",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V48.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V48.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V48_sm.webp"
+    },
+    {
+     "code": "V49",
+     "name": "Rosy Life",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V49.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V49.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V49_sm.webp"
+    },
+    {
+     "code": "V50",
+     "name": "Lonely Life",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V50.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V50.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V50_sm.webp"
+    },
+    {
+     "code": "V51",
+     "name": "Purple Life",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V51.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V51.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V51_sm.webp"
+    },
+    {
+     "code": "V52",
+     "name": "Choco Life",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V52.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V52.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V52_sm.webp"
+    },
+    {
+     "code": "V53",
+     "name": "Summer Mellow",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V53.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V53.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V53_sm.webp"
+    },
+    {
+     "code": "V54",
+     "name": "Summer Blush",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V54.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V54.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V54_sm.webp"
+    },
+    {
+     "code": "V55",
+     "name": "Cream Shot",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V55.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V55.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V55_sm.webp"
+    },
+    {
+     "code": "V56",
+     "name": "Double Shot",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Last Velvet Tint/LVT_V56.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V56.webp",
+     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V56_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Lip Oil Balm",
+   "brand": "BBIA",
+   "line": "Lip Oil Balm",
+   "line_code": "LOB",
+   "category": "Lip",
+   "type": "Lip Care",
+   "status": "approved",
+   "slug": "bbia/lip-oil-balm",
+   "blend": "library/blend/BBIA/BBIA Lip Oil Balm.blend",
+   "blend_mb": 2.9,
+   "shade_count": 1,
+   "icon": "library/icon/BBIA/Lip Oil Balm/LOB_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Shea Butter",
+     "ko": "시어버터",
+     "size_mm": [
+      44,
+      44,
+      35
+     ],
+     "clips": [
+      "Cap_Open",
+      "InnerLid_Open"
+     ],
+     "glb": "library/web/BBIA/Lip Oil Balm/LOB_01.glb",
+     "glb_mb": 0.45,
+     "render": "library/preview/BBIA/Lip Oil Balm/LOB_01.webp",
+     "render_sm": "library/preview/BBIA/Lip Oil Balm/LOB_01_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Lip Oil Essence",
+   "brand": "BBIA",
+   "line": "Lip Oil Essence",
+   "line_code": "LOE",
+   "category": "Lip",
+   "type": "Lip Care",
+   "status": "approved",
+   "slug": "bbia/lip-oil-essence",
+   "blend": "library/blend/BBIA/BBIA Lip Oil Essence.blend",
+   "blend_mb": 3.8,
+   "shade_count": 2,
+   "icon": "library/icon/BBIA/Lip Oil Essence/LOE_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Butter Essence",
+     "ko": "버터 에센스",
+     "size_mm": [
+      29.8,
+      18.2,
+      95
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Lip Oil Essence/LOE_01.glb",
+     "glb_mb": 0.55,
+     "render": "library/preview/BBIA/Lip Oil Essence/LOE_01.webp",
+     "render_sm": "library/preview/BBIA/Lip Oil Essence/LOE_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Rose Essence",
+     "ko": "로즈 에센스",
+     "size_mm": [
+      29.8,
+      18.2,
+      95
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Lip Oil Essence/LOE_02.glb",
+     "glb_mb": 0.55,
+     "render": "library/preview/BBIA/Lip Oil Essence/LOE_02.webp",
+     "render_sm": "library/preview/BBIA/Lip Oil Essence/LOE_02_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Lucky Shine Tint",
+   "brand": "BBIA",
+   "line": "Lucky Shine Tint",
+   "line_code": "LST",
+   "category": "Lip",
+   "type": "Lip Tint",
+   "status": "approved",
+   "slug": "bbia/lucky-shine-tint",
+   "blend": "library/blend/BBIA/BBIA Lucky Shine Tint.blend",
+   "blend_mb": 29.6,
+   "shade_count": 8,
+   "icon": "library/icon/BBIA/Lucky Shine Tint/LST_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Lucky Nude",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.6
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Lucky Shine Tint/LST_01.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Lucky Shine Tint/LST_01.webp",
+     "render_sm": "library/preview/BBIA/Lucky Shine Tint/LST_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Lucky Pink",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.6
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Lucky Shine Tint/LST_02.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Lucky Shine Tint/LST_02.webp",
+     "render_sm": "library/preview/BBIA/Lucky Shine Tint/LST_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Lucky Peach",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.6
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Lucky Shine Tint/LST_03.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Lucky Shine Tint/LST_03.webp",
+     "render_sm": "library/preview/BBIA/Lucky Shine Tint/LST_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Lucky Mauve",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.6
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Lucky Shine Tint/LST_04.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Lucky Shine Tint/LST_04.webp",
+     "render_sm": "library/preview/BBIA/Lucky Shine Tint/LST_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Lucky Plum",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.6
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Lucky Shine Tint/LST_05.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Lucky Shine Tint/LST_05.webp",
+     "render_sm": "library/preview/BBIA/Lucky Shine Tint/LST_05_sm.webp"
+    },
+    {
+     "code": "06",
+     "name": "Lucky Rosy",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.6
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Lucky Shine Tint/LST_06.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Lucky Shine Tint/LST_06.webp",
+     "render_sm": "library/preview/BBIA/Lucky Shine Tint/LST_06_sm.webp"
+    },
+    {
+     "code": "07",
+     "name": "Lucky Nuts",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.6
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Lucky Shine Tint/LST_07.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Lucky Shine Tint/LST_07.webp",
+     "render_sm": "library/preview/BBIA/Lucky Shine Tint/LST_07_sm.webp"
+    },
+    {
+     "code": "08",
+     "name": "Lucky Fig",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.6
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Lucky Shine Tint/LST_08.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Lucky Shine Tint/LST_08.webp",
+     "render_sm": "library/preview/BBIA/Lucky Shine Tint/LST_08_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Nudy Lip Pencil",
+   "brand": "BBIA",
+   "line": "Nudy Lip Pencil",
+   "line_code": "NP",
+   "category": "Lip",
+   "type": "Lip Pencil",
+   "status": "approved",
+   "slug": "bbia/nudy-lip-pencil",
+   "blend": "library/blend/BBIA/BBIA Nudy Lip Pencil.blend",
+   "blend_mb": 1,
+   "shade_count": 7,
+   "icon": "library/icon/BBIA/Nudy Lip Pencil/NP_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Nudy Beige",
+     "ko": "누디 베이지",
+     "size_mm": [
+      9.9,
+      10,
+      118.2
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ],
+     "glb": "library/web/BBIA/Nudy Lip Pencil/NP_01.glb",
+     "glb_mb": 0.19,
+     "render": "library/preview/BBIA/Nudy Lip Pencil/NP_01.webp",
+     "render_sm": "library/preview/BBIA/Nudy Lip Pencil/NP_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Nudy Salmon",
+     "ko": "누디 살몬",
+     "size_mm": [
+      9.9,
+      10,
+      118.2
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ],
+     "glb": "library/web/BBIA/Nudy Lip Pencil/NP_02.glb",
+     "glb_mb": 0.2,
+     "render": "library/preview/BBIA/Nudy Lip Pencil/NP_02.webp",
+     "render_sm": "library/preview/BBIA/Nudy Lip Pencil/NP_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Nudy Peach",
+     "ko": "누디 피치",
+     "size_mm": [
+      9.9,
+      10,
+      118.2
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ],
+     "glb": "library/web/BBIA/Nudy Lip Pencil/NP_03.glb",
+     "glb_mb": 0.19,
+     "render": "library/preview/BBIA/Nudy Lip Pencil/NP_03.webp",
+     "render_sm": "library/preview/BBIA/Nudy Lip Pencil/NP_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Nudy Pink",
+     "ko": "누디 핑크",
+     "size_mm": [
+      9.9,
+      10,
+      118.2
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ],
+     "glb": "library/web/BBIA/Nudy Lip Pencil/NP_04.glb",
+     "glb_mb": 0.19,
+     "render": "library/preview/BBIA/Nudy Lip Pencil/NP_04.webp",
+     "render_sm": "library/preview/BBIA/Nudy Lip Pencil/NP_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Nudy Fig",
+     "ko": "누디 피그",
+     "size_mm": [
+      9.9,
+      10,
+      118.2
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ],
+     "glb": "library/web/BBIA/Nudy Lip Pencil/NP_05.glb",
+     "glb_mb": 0.19,
+     "render": "library/preview/BBIA/Nudy Lip Pencil/NP_05.webp",
+     "render_sm": "library/preview/BBIA/Nudy Lip Pencil/NP_05_sm.webp"
+    },
+    {
+     "code": "06",
+     "name": "Nudy Rosy",
+     "ko": "누디 로지",
+     "size_mm": [
+      9.9,
+      10,
+      118.2
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ],
+     "glb": "library/web/BBIA/Nudy Lip Pencil/NP_06.glb",
+     "glb_mb": 0.19,
+     "render": "library/preview/BBIA/Nudy Lip Pencil/NP_06.webp",
+     "render_sm": "library/preview/BBIA/Nudy Lip Pencil/NP_06_sm.webp"
+    },
+    {
+     "code": "07",
+     "name": "Nudy Toffee",
+     "ko": "누디 토피",
+     "size_mm": [
+      9.9,
+      10,
+      118.2
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ],
+     "glb": "library/web/BBIA/Nudy Lip Pencil/NP_07.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Nudy Lip Pencil/NP_07.webp",
+     "render_sm": "library/preview/BBIA/Nudy Lip Pencil/NP_07_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Over Glaze",
+   "brand": "BBIA",
+   "line": "Over Glaze",
+   "line_code": "OGT",
+   "category": "Lip",
+   "type": "Lip Tint",
+   "status": "approved",
+   "slug": "bbia/over-glaze",
+   "blend": "library/blend/BBIA/BBIA Over Glaze.blend",
+   "blend_mb": 29.8,
+   "shade_count": 22,
+   "icon": "library/icon/BBIA/Over Glaze/OGT_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Peach Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_01.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_01.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Fig Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_02.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_02.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Grape Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_03.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_03.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Cherry Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_04.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_04.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Grapefruit Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_05.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_05.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_05_sm.webp"
+    },
+    {
+     "code": "06",
+     "name": "Peanut Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_06.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_06.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_06_sm.webp"
+    },
+    {
+     "code": "07",
+     "name": "Walnut Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_07.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_07.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_07_sm.webp"
+    },
+    {
+     "code": "08",
+     "name": "Jujube Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_08.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_08.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_08_sm.webp"
+    },
+    {
+     "code": "09",
+     "name": "Apricot Plop",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_09.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_09.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_09_sm.webp"
+    },
+    {
+     "code": "10",
+     "name": "Strawberry Plop",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_10.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_10.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_10_sm.webp"
+    },
+    {
+     "code": "11",
+     "name": "Cherry Plop",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_11.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_11.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_11_sm.webp"
+    },
+    {
+     "code": "12",
+     "name": "Apple Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_12.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_12.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_12_sm.webp"
+    },
+    {
+     "code": "13",
+     "name": "Latte Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_13.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_13.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_13_sm.webp"
+    },
+    {
+     "code": "14",
+     "name": "Maple Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_14.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_14.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_14_sm.webp"
+    },
+    {
+     "code": "15",
+     "name": "Espresso Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_15.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_15.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_15_sm.webp"
+    },
+    {
+     "code": "16",
+     "name": "Pink Apple Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_16.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_16.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_16_sm.webp"
+    },
+    {
+     "code": "17",
+     "name": "Red Apple Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_17.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_17.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_17_sm.webp"
+    },
+    {
+     "code": "19",
+     "name": "Vanilla Caramel",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_19.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_19.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_19_sm.webp"
+    },
+    {
+     "code": "20",
+     "name": "Cream Caramel",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_20.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_20.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_20_sm.webp"
+    },
+    {
+     "code": "21",
+     "name": "Plum Caramel",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_21.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_21.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_21_sm.webp"
+    },
+    {
+     "code": "22",
+     "name": "Berry Caramel",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_22.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_22.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_22_sm.webp"
+    },
+    {
+     "code": "23",
+     "name": "Toffee Caramel",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Over Glaze/OGT_23.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/BBIA/Over Glaze/OGT_23.webp",
+     "render_sm": "library/preview/BBIA/Over Glaze/OGT_23_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "BBIA Ready To Wear Water Lipstick",
+   "brand": "BBIA",
+   "line": "Ready To Wear Water Lipstick",
+   "line_code": "RWWL",
+   "category": "Lip",
+   "type": "Lipstick",
+   "status": "approved",
+   "slug": "bbia/ready-to-wear-water-lipstick",
+   "blend": "library/blend/BBIA/BBIA Ready To Wear Water Lipstick.blend",
+   "blend_mb": 2.7,
+   "shade_count": 5,
+   "icon": "library/icon/BBIA/Ready To Wear Water Lipstick/RWWL_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Wet Mandarine",
+     "ko": "웻 만다린",
+     "size_mm": [
+      20.5,
+      20.5,
+      83
+     ],
+     "clips": [
+      "Bullet_TwistUp",
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Ready To Wear Water Lipstick/RWWL_01.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_01.webp",
+     "render_sm": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Wet Rose",
+     "ko": "웻 로즈",
+     "size_mm": [
+      20.5,
+      20.5,
+      83
+     ],
+     "clips": [
+      "Bullet_TwistUp",
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Ready To Wear Water Lipstick/RWWL_02.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_02.webp",
+     "render_sm": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Wet Camellia",
+     "ko": "웻 카멜리아",
+     "size_mm": [
+      20.5,
+      20.5,
+      83
+     ],
+     "clips": [
+      "Bullet_TwistUp",
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Ready To Wear Water Lipstick/RWWL_03.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_03.webp",
+     "render_sm": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Wet Apricot",
+     "ko": "웻 애프리콧",
+     "size_mm": [
+      20.5,
+      20.5,
+      83
+     ],
+     "clips": [
+      "Bullet_TwistUp",
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Ready To Wear Water Lipstick/RWWL_04.glb",
+     "glb_mb": 0.48,
+     "render": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_04.webp",
+     "render_sm": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Wet Plum",
+     "ko": "웻 플럼",
+     "size_mm": [
+      20.5,
+      20.5,
+      83
+     ],
+     "clips": [
+      "Bullet_TwistUp",
+      "Cap_Open"
+     ],
+     "glb": "library/web/BBIA/Ready To Wear Water Lipstick/RWWL_05.glb",
+     "glb_mb": 0.47,
+     "render": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_05.webp",
+     "render_sm": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_05_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "hince Cover Master Pink Cushion",
+   "brand": "hince",
+   "line": "Cover Master Pink Cushion",
+   "line_code": "CMP",
+   "category": "Base",
+   "type": "Cushion",
+   "status": "approved",
+   "slug": "hince/cover-master-pink-cushion",
+   "blend": "library/blend/hince/hince Cover Master Pink Cushion.blend",
+   "blend_mb": 2.5,
+   "shade_count": 5,
+   "icon": "library/icon/hince/Cover Master Pink Cushion/CMP_15.png",
+   "shades": [
+    {
+     "code": "15",
+     "name": "Fair",
+     "ko": "페어",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Cover Master Pink Cushion/CMP_15.glb",
+     "glb_mb": 1.02,
+     "render": "library/preview/hince/Cover Master Pink Cushion/CMP_15.webp",
+     "render_sm": "library/preview/hince/Cover Master Pink Cushion/CMP_15_sm.webp"
+    },
+    {
+     "code": "17",
+     "name": "Light",
+     "ko": "라이트",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Cover Master Pink Cushion/CMP_17.glb",
+     "glb_mb": 1.02,
+     "render": "library/preview/hince/Cover Master Pink Cushion/CMP_17.webp",
+     "render_sm": "library/preview/hince/Cover Master Pink Cushion/CMP_17_sm.webp"
+    },
+    {
+     "code": "21",
+     "name": "Pure Ivory",
+     "ko": "퓨어 아이보리",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Cover Master Pink Cushion/CMP_21.glb",
+     "glb_mb": 1.02,
+     "render": "library/preview/hince/Cover Master Pink Cushion/CMP_21.webp",
+     "render_sm": "library/preview/hince/Cover Master Pink Cushion/CMP_21_sm.webp"
+    },
+    {
+     "code": "22",
+     "name": "Natural",
+     "ko": "내추럴",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Cover Master Pink Cushion/CMP_22.glb",
+     "glb_mb": 1.01,
+     "render": "library/preview/hince/Cover Master Pink Cushion/CMP_22.webp",
+     "render_sm": "library/preview/hince/Cover Master Pink Cushion/CMP_22_sm.webp"
+    },
+    {
+     "code": "23",
+     "name": "Beige",
+     "ko": "베이지",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Cover Master Pink Cushion/CMP_23.glb",
+     "glb_mb": 1.01,
+     "render": "library/preview/hince/Cover Master Pink Cushion/CMP_23.webp",
+     "render_sm": "library/preview/hince/Cover Master Pink Cushion/CMP_23_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "hince Nu Glow White Cushion",
+   "brand": "hince",
+   "line": "Nu Glow White Cushion",
+   "line_code": "NGC",
+   "category": "Base",
+   "type": "Cushion",
+   "status": "approved",
+   "slug": "hince/nu-glow-white-cushion",
+   "blend": "library/blend/hince/hince Nu Glow White Cushion.blend",
+   "blend_mb": 2.5,
+   "shade_count": 6,
+   "icon": "library/icon/hince/Nu Glow White Cushion/NGC_15.png",
+   "shades": [
+    {
+     "code": "15",
+     "name": "Fair",
+     "ko": "페어",
+     "size_mm": [
+      78,
+      87.8,
+      26.1
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Nu Glow White Cushion/NGC_15.glb",
+     "glb_mb": 1,
+     "render": "library/preview/hince/Nu Glow White Cushion/NGC_15.webp",
+     "render_sm": "library/preview/hince/Nu Glow White Cushion/NGC_15_sm.webp"
+    },
+    {
+     "code": "17",
+     "name": "Light",
+     "ko": "라이트",
+     "size_mm": [
+      78,
+      87.8,
+      26.1
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Nu Glow White Cushion/NGC_17.glb",
+     "glb_mb": 1,
+     "render": "library/preview/hince/Nu Glow White Cushion/NGC_17.webp",
+     "render_sm": "library/preview/hince/Nu Glow White Cushion/NGC_17_sm.webp"
+    },
+    {
+     "code": "21",
+     "name": "Pure Ivory",
+     "ko": "퓨어 아이보리",
+     "size_mm": [
+      78,
+      87.8,
+      26.1
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Nu Glow White Cushion/NGC_21.glb",
+     "glb_mb": 1.01,
+     "render": "library/preview/hince/Nu Glow White Cushion/NGC_21.webp",
+     "render_sm": "library/preview/hince/Nu Glow White Cushion/NGC_21_sm.webp"
+    },
+    {
+     "code": "21H",
+     "name": "Pure Ivory Holiday",
+     "ko": "퓨어 아이보리 홀리데이",
+     "size_mm": [
+      78,
+      87.8,
+      26.1
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Nu Glow White Cushion/NGC_21H.glb",
+     "glb_mb": 1.3,
+     "render": "library/preview/hince/Nu Glow White Cushion/NGC_21H.webp",
+     "render_sm": "library/preview/hince/Nu Glow White Cushion/NGC_21H_sm.webp"
+    },
+    {
+     "code": "22",
+     "name": "Natural",
+     "ko": "내추럴",
+     "size_mm": [
+      78,
+      87.8,
+      26.1
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Nu Glow White Cushion/NGC_22.glb",
+     "glb_mb": 1.01,
+     "render": "library/preview/hince/Nu Glow White Cushion/NGC_22.webp",
+     "render_sm": "library/preview/hince/Nu Glow White Cushion/NGC_22_sm.webp"
+    },
+    {
+     "code": "23",
+     "name": "Beige",
+     "ko": "베이지",
+     "size_mm": [
+      78,
+      87.8,
+      26.1
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Nu Glow White Cushion/NGC_23.glb",
+     "glb_mb": 1,
+     "render": "library/preview/hince/Nu Glow White Cushion/NGC_23.webp",
+     "render_sm": "library/preview/hince/Nu Glow White Cushion/NGC_23_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "hince Nu Glow White Cushion Mini",
+   "brand": "hince",
+   "line": "Nu Glow White Cushion Mini",
+   "line_code": "NGCM",
+   "category": "Base",
+   "type": "Cushion",
+   "status": "approved",
+   "slug": "hince/nu-glow-white-cushion-mini",
+   "blend": "library/blend/hince/hince Nu Glow White Cushion Mini.blend",
+   "blend_mb": 3.1,
+   "shade_count": 5,
+   "icon": "library/icon/hince/Nu Glow White Cushion Mini/NGCM_15.png",
+   "shades": [
+    {
+     "code": "15",
+     "name": "Fair",
+     "ko": "페어",
+     "size_mm": [
+      54,
+      54.9,
+      21
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Nu Glow White Cushion Mini/NGCM_15.glb",
+     "glb_mb": 0.54,
+     "render": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_15.webp",
+     "render_sm": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_15_sm.webp"
+    },
+    {
+     "code": "17",
+     "name": "Light",
+     "ko": "라이트",
+     "size_mm": [
+      54,
+      54.9,
+      21
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Nu Glow White Cushion Mini/NGCM_17.glb",
+     "glb_mb": 0.54,
+     "render": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_17.webp",
+     "render_sm": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_17_sm.webp"
+    },
+    {
+     "code": "21",
+     "name": "Pure Ivory",
+     "ko": "퓨어 아이보리",
+     "size_mm": [
+      54,
+      54.9,
+      21
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Nu Glow White Cushion Mini/NGCM_21.glb",
+     "glb_mb": 0.54,
+     "render": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_21.webp",
+     "render_sm": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_21_sm.webp"
+    },
+    {
+     "code": "22",
+     "name": "Natural",
+     "ko": "내추럴",
+     "size_mm": [
+      54,
+      54.9,
+      21
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Nu Glow White Cushion Mini/NGCM_22.glb",
+     "glb_mb": 0.54,
+     "render": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_22.webp",
+     "render_sm": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_22_sm.webp"
+    },
+    {
+     "code": "23",
+     "name": "Beige",
+     "ko": "베이지",
+     "size_mm": [
+      54,
+      54.9,
+      21
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Nu Glow White Cushion Mini/NGCM_23.glb",
+     "glb_mb": 0.54,
+     "render": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_23.webp",
+     "render_sm": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_23_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "hince Second Skin Airy Powder",
+   "brand": "hince",
+   "line": "Second Skin Airy Powder",
+   "line_code": "SSAP",
+   "category": "Base",
+   "type": "Powder",
+   "status": "approved",
+   "slug": "hince/second-skin-airy-powder",
+   "blend": "library/blend/hince/hince Second Skin Airy Powder.blend",
+   "blend_mb": 11.3,
+   "shade_count": 2,
+   "icon": "library/icon/hince/Second Skin Airy Powder/SSAP_AP001.png",
+   "shades": [
+    {
+     "code": "AP001",
+     "name": "Lavender",
+     "ko": "라벤더",
+     "size_mm": [
+      75,
+      75.4,
+      23.4
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Second Skin Airy Powder/SSAP_AP001.glb",
+     "glb_mb": 3.17,
+     "render": "library/preview/hince/Second Skin Airy Powder/SSAP_AP001.webp",
+     "render_sm": "library/preview/hince/Second Skin Airy Powder/SSAP_AP001_sm.webp"
+    },
+    {
+     "code": "AP002",
+     "name": "Beige",
+     "ko": "베이지",
+     "size_mm": [
+      75,
+      75.4,
+      23.4
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Second Skin Airy Powder/SSAP_AP002.glb",
+     "glb_mb": 3.17,
+     "render": "library/preview/hince/Second Skin Airy Powder/SSAP_AP002.webp",
+     "render_sm": "library/preview/hince/Second Skin Airy Powder/SSAP_AP002_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "hince Second Skin Glow Cushion",
+   "brand": "hince",
+   "line": "Second Skin Glow Cushion",
+   "line_code": "SSG",
+   "category": "Base",
+   "type": "Cushion",
+   "status": "approved",
+   "slug": "hince/second-skin-glow-cushion",
+   "blend": "library/blend/hince/hince Second Skin Glow Cushion.blend",
+   "blend_mb": 2.3,
+   "shade_count": 4,
+   "icon": "library/icon/hince/Second Skin Glow Cushion/SSG_15.png",
+   "shades": [
+    {
+     "code": "15",
+     "name": "Rosy",
+     "ko": "로지",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Second Skin Glow Cushion/SSG_15.glb",
+     "glb_mb": 1.03,
+     "render": "library/preview/hince/Second Skin Glow Cushion/SSG_15.webp",
+     "render_sm": "library/preview/hince/Second Skin Glow Cushion/SSG_15_sm.webp"
+    },
+    {
+     "code": "17",
+     "name": "Porcelain",
+     "ko": "포슬린",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Second Skin Glow Cushion/SSG_17.glb",
+     "glb_mb": 1.05,
+     "render": "library/preview/hince/Second Skin Glow Cushion/SSG_17.webp",
+     "render_sm": "library/preview/hince/Second Skin Glow Cushion/SSG_17_sm.webp"
+    },
+    {
+     "code": "21",
+     "name": "Ivory",
+     "ko": "아이보리",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Second Skin Glow Cushion/SSG_21.glb",
+     "glb_mb": 1.05,
+     "render": "library/preview/hince/Second Skin Glow Cushion/SSG_21.webp",
+     "render_sm": "library/preview/hince/Second Skin Glow Cushion/SSG_21_sm.webp"
+    },
+    {
+     "code": "23",
+     "name": "Sand",
+     "ko": "샌드",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Second Skin Glow Cushion/SSG_23.glb",
+     "glb_mb": 1.04,
+     "render": "library/preview/hince/Second Skin Glow Cushion/SSG_23.webp",
+     "render_sm": "library/preview/hince/Second Skin Glow Cushion/SSG_23_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "hince Second Skin Mesh & Matte Cushion",
+   "brand": "hince",
+   "line": "Second Skin Mesh & Matte Cushion",
+   "line_code": "SSM",
+   "category": "Base",
+   "type": "Cushion",
+   "status": "approved",
+   "slug": "hince/second-skin-mesh-and-matte-cushion",
+   "blend": "library/blend/hince/hince Second Skin Mesh & Matte Cushion.blend",
+   "blend_mb": 2.3,
+   "shade_count": 4,
+   "icon": "library/icon/hince/Second Skin Mesh & Matte Cushion/SSM_15.png",
+   "shades": [
+    {
+     "code": "15",
+     "name": "Rosy",
+     "ko": "로지",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Second Skin Mesh & Matte Cushion/SSM_15.glb",
+     "glb_mb": 0.88,
+     "render": "library/preview/hince/Second Skin Mesh & Matte Cushion/SSM_15.webp",
+     "render_sm": "library/preview/hince/Second Skin Mesh & Matte Cushion/SSM_15_sm.webp"
+    },
+    {
+     "code": "17",
+     "name": "Porcelain",
+     "ko": "포슬린",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Second Skin Mesh & Matte Cushion/SSM_17.glb",
+     "glb_mb": 0.88,
+     "render": "library/preview/hince/Second Skin Mesh & Matte Cushion/SSM_17.webp",
+     "render_sm": "library/preview/hince/Second Skin Mesh & Matte Cushion/SSM_17_sm.webp"
+    },
+    {
+     "code": "21",
+     "name": "Ivory",
+     "ko": "아이보리",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Second Skin Mesh & Matte Cushion/SSM_21.glb",
+     "glb_mb": 0.87,
+     "render": "library/preview/hince/Second Skin Mesh & Matte Cushion/SSM_21.webp",
+     "render_sm": "library/preview/hince/Second Skin Mesh & Matte Cushion/SSM_21_sm.webp"
+    },
+    {
+     "code": "23",
+     "name": "Sand",
+     "ko": "샌드",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ],
+     "glb": "library/web/hince/Second Skin Mesh & Matte Cushion/SSM_23.glb",
+     "glb_mb": 0.86,
+     "render": "library/preview/hince/Second Skin Mesh & Matte Cushion/SSM_23.webp",
+     "render_sm": "library/preview/hince/Second Skin Mesh & Matte Cushion/SSM_23_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "hince Half-Moon Cheek",
+   "brand": "hince",
+   "line": "Half-Moon Cheek",
+   "line_code": "HMC",
+   "category": "Cheek",
+   "type": "Cream Cheek",
+   "status": "approved",
+   "slug": "hince/half-moon-cheek",
+   "blend": "library/blend/hince/hince Half-Moon Cheek.blend",
+   "blend_mb": 4.1,
+   "shade_count": 9,
+   "icon": "library/icon/hince/Half-Moon Cheek/HMC_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Freckle",
+     "ko": "프레클",
+     "size_mm": [
+      54,
+      37.2,
+      16
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Half-Moon Cheek/HMC_01.glb",
+     "glb_mb": 0.33,
+     "render": "library/preview/hince/Half-Moon Cheek/HMC_01.webp",
+     "render_sm": "library/preview/hince/Half-Moon Cheek/HMC_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Sweets",
+     "ko": "스윗츠",
+     "size_mm": [
+      54,
+      37.2,
+      16
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Half-Moon Cheek/HMC_02.glb",
+     "glb_mb": 0.33,
+     "render": "library/preview/hince/Half-Moon Cheek/HMC_02.webp",
+     "render_sm": "library/preview/hince/Half-Moon Cheek/HMC_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Lilac Moon",
+     "ko": "라일락 문",
+     "size_mm": [
+      54,
+      37.2,
+      16
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Half-Moon Cheek/HMC_03.glb",
+     "glb_mb": 0.34,
+     "render": "library/preview/hince/Half-Moon Cheek/HMC_03.webp",
+     "render_sm": "library/preview/hince/Half-Moon Cheek/HMC_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Ribbon",
+     "ko": "리본",
+     "size_mm": [
+      54,
+      37.2,
+      16
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Half-Moon Cheek/HMC_04.glb",
+     "glb_mb": 0.33,
+     "render": "library/preview/hince/Half-Moon Cheek/HMC_04.webp",
+     "render_sm": "library/preview/hince/Half-Moon Cheek/HMC_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Rosy Moon",
+     "ko": "로지 문",
+     "size_mm": [
+      54,
+      37.2,
+      16
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Half-Moon Cheek/HMC_05.glb",
+     "glb_mb": 0.34,
+     "render": "library/preview/hince/Half-Moon Cheek/HMC_05.webp",
+     "render_sm": "library/preview/hince/Half-Moon Cheek/HMC_05_sm.webp"
+    },
+    {
+     "code": "06",
+     "name": "Allure Moon",
+     "ko": "얼루어 문",
+     "size_mm": [
+      54,
+      37.2,
+      16
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Half-Moon Cheek/HMC_06.glb",
+     "glb_mb": 0.34,
+     "render": "library/preview/hince/Half-Moon Cheek/HMC_06.webp",
+     "render_sm": "library/preview/hince/Half-Moon Cheek/HMC_06_sm.webp"
+    },
+    {
+     "code": "07",
+     "name": "Trench",
+     "ko": "트렌치",
+     "size_mm": [
+      54,
+      37.2,
+      16
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Half-Moon Cheek/HMC_07.glb",
+     "glb_mb": 0.33,
+     "render": "library/preview/hince/Half-Moon Cheek/HMC_07.webp",
+     "render_sm": "library/preview/hince/Half-Moon Cheek/HMC_07_sm.webp"
+    },
+    {
+     "code": "08",
+     "name": "Dolce",
+     "ko": "돌체",
+     "size_mm": [
+      54,
+      37.2,
+      16
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Half-Moon Cheek/HMC_08.glb",
+     "glb_mb": 0.33,
+     "render": "library/preview/hince/Half-Moon Cheek/HMC_08.webp",
+     "render_sm": "library/preview/hince/Half-Moon Cheek/HMC_08_sm.webp"
+    },
+    {
+     "code": "09",
+     "name": "Bubble",
+     "ko": "버블",
+     "size_mm": [
+      54,
+      37.2,
+      16
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Half-Moon Cheek/HMC_09.glb",
+     "glb_mb": 0.33,
+     "render": "library/preview/hince/Half-Moon Cheek/HMC_09.webp",
+     "render_sm": "library/preview/hince/Half-Moon Cheek/HMC_09_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "hince True Dimension Radiance Balm",
+   "brand": "hince",
+   "line": "True Dimension Radiance Balm",
+   "line_code": "RB",
+   "category": "Cheek",
+   "type": "Radiance Balm",
+   "status": "open",
+   "slug": "hince/true-dimension-radiance-balm",
+   "blend": "library/blend/hince/hince True Dimension Radiance Balm.blend",
+   "blend_mb": 2.5,
+   "shade_count": 12,
+   "icon": "library/icon/hince/True Dimension Radiance Balm/RB_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "LT001 Light",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/True Dimension Radiance Balm/RB_01.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/hince/True Dimension Radiance Balm/RB_01.webp",
+     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "TP001 Clear",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/True Dimension Radiance Balm/RB_02.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/hince/True Dimension Radiance Balm/RB_02.webp",
+     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "TP002 Dawn Ray",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/True Dimension Radiance Balm/RB_03.glb",
+     "glb_mb": 0.19,
+     "render": "library/preview/hince/True Dimension Radiance Balm/RB_03.webp",
+     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "TP003 Tender Room",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/True Dimension Radiance Balm/RB_04.glb",
+     "glb_mb": 0.19,
+     "render": "library/preview/hince/True Dimension Radiance Balm/RB_04.webp",
+     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "LT003 Gleaming",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/True Dimension Radiance Balm/RB_05.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/hince/True Dimension Radiance Balm/RB_05.webp",
+     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_05_sm.webp"
+    },
+    {
+     "code": "06",
+     "name": "TP005 Shelly Pink",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/True Dimension Radiance Balm/RB_06.glb",
+     "glb_mb": 0.19,
+     "render": "library/preview/hince/True Dimension Radiance Balm/RB_06.webp",
+     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_06_sm.webp"
+    },
+    {
+     "code": "07",
+     "name": "TP006 Lil Mauve",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/True Dimension Radiance Balm/RB_07.glb",
+     "glb_mb": 0.19,
+     "render": "library/preview/hince/True Dimension Radiance Balm/RB_07.webp",
+     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_07_sm.webp"
+    },
+    {
+     "code": "08",
+     "name": "TP001 Clear Chill Voyage",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/True Dimension Radiance Balm/RB_08.glb",
+     "glb_mb": 0.18,
+     "render": "library/preview/hince/True Dimension Radiance Balm/RB_08.webp",
+     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_08_sm.webp"
+    },
+    {
+     "code": "09",
+     "name": "TP005 Shelly Pink Chill Voyage",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/True Dimension Radiance Balm/RB_09.glb",
+     "glb_mb": 0.19,
+     "render": "library/preview/hince/True Dimension Radiance Balm/RB_09.webp",
+     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_09_sm.webp"
+    },
+    {
+     "code": "10",
+     "name": "LT004 Bitter Rose",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/True Dimension Radiance Balm/RB_10.glb",
+     "glb_mb": 0.19,
+     "render": "library/preview/hince/True Dimension Radiance Balm/RB_10.webp",
+     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_10_sm.webp"
+    },
+    {
+     "code": "11",
+     "name": "LT005 Bronze",
+     "ko": "브론즈",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/True Dimension Radiance Balm/RB_11.glb",
+     "glb_mb": 0.19,
+     "render": "library/preview/hince/True Dimension Radiance Balm/RB_11.webp",
+     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_11_sm.webp"
+    },
+    {
+     "code": "12",
+     "name": "TP008 Harsh",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/True Dimension Radiance Balm/RB_12.glb",
+     "glb_mb": 0.19,
+     "render": "library/preview/hince/True Dimension Radiance Balm/RB_12.webp",
+     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_12_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "hince All-Round Eye Palette",
+   "brand": "hince",
+   "line": "All-Round Eye Palette",
+   "line_code": "AREP",
+   "category": "Eye",
+   "type": "Eyeshadow",
+   "status": "approved",
+   "slug": "hince/all-round-eye-palette",
+   "blend": "library/blend/hince/hince All-Round Eye Palette.blend",
+   "blend_mb": 1.3,
+   "shade_count": 5,
+   "icon": "library/icon/hince/All-Round Eye Palette/AREP_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "September",
+     "ko": "셉템버",
+     "size_mm": [
+      76,
+      56.6,
+      12.7
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/All-Round Eye Palette/AREP_01.glb",
+     "glb_mb": 0.35,
+     "render": "library/preview/hince/All-Round Eye Palette/AREP_01.webp",
+     "render_sm": "library/preview/hince/All-Round Eye Palette/AREP_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Late Autumn",
+     "ko": "레이트 어텀",
+     "size_mm": [
+      76,
+      56.6,
+      12.7
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/All-Round Eye Palette/AREP_02.glb",
+     "glb_mb": 0.3,
+     "render": "library/preview/hince/All-Round Eye Palette/AREP_02.webp",
+     "render_sm": "library/preview/hince/All-Round Eye Palette/AREP_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Fall In Rose",
+     "ko": "폴 인 로즈",
+     "size_mm": [
+      76,
+      56.6,
+      12.7
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/All-Round Eye Palette/AREP_03.glb",
+     "glb_mb": 0.34,
+     "render": "library/preview/hince/All-Round Eye Palette/AREP_03.webp",
+     "render_sm": "library/preview/hince/All-Round Eye Palette/AREP_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Heather Blue",
+     "ko": "헤더 블루",
+     "size_mm": [
+      76,
+      56.6,
+      12.7
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/All-Round Eye Palette/AREP_04.glb",
+     "glb_mb": 0.32,
+     "render": "library/preview/hince/All-Round Eye Palette/AREP_04.webp",
+     "render_sm": "library/preview/hince/All-Round Eye Palette/AREP_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Rose Fuzz",
+     "ko": "로즈 퍼즈",
+     "size_mm": [
+      76,
+      56.6,
+      12.7
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/All-Round Eye Palette/AREP_05.glb",
+     "glb_mb": 0.31,
+     "render": "library/preview/hince/All-Round Eye Palette/AREP_05.webp",
+     "render_sm": "library/preview/hince/All-Round Eye Palette/AREP_05_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "hince Single Eyeshadow",
+   "brand": "hince",
+   "line": "Single Eyeshadow",
+   "line_code": "SE",
+   "category": "Eye",
+   "type": "Eyeshadow",
+   "status": "approved",
+   "slug": "hince/single-eyeshadow",
+   "blend": "library/blend/hince/hince Single Eyeshadow.blend",
+   "blend_mb": 8.2,
+   "shade_count": 5,
+   "icon": "library/icon/hince/Single Eyeshadow/SE_23.png",
+   "shades": [
+    {
+     "code": "23",
+     "name": "Sweetner",
+     "ko": "스위트너",
+     "size_mm": [
+      42.9,
+      42.4,
+      15
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Single Eyeshadow/SE_23.glb",
+     "glb_mb": 2,
+     "render": "library/preview/hince/Single Eyeshadow/SE_23.webp",
+     "render_sm": "library/preview/hince/Single Eyeshadow/SE_23_sm.webp"
+    },
+    {
+     "code": "24",
+     "name": "Salty Cocoa",
+     "ko": "솔티 코코아",
+     "size_mm": [
+      42.9,
+      42.4,
+      15
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Single Eyeshadow/SE_24.glb",
+     "glb_mb": 2.01,
+     "render": "library/preview/hince/Single Eyeshadow/SE_24.webp",
+     "render_sm": "library/preview/hince/Single Eyeshadow/SE_24_sm.webp"
+    },
+    {
+     "code": "BV",
+     "name": "Blue Voyage",
+     "ko": "블루 보야지",
+     "size_mm": [
+      42.9,
+      42.4,
+      15
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Single Eyeshadow/SE_BV.glb",
+     "glb_mb": 0.87,
+     "render": "library/preview/hince/Single Eyeshadow/SE_BV.webp",
+     "render_sm": "library/preview/hince/Single Eyeshadow/SE_BV_sm.webp"
+    },
+    {
+     "code": "CW",
+     "name": "Chill Wave",
+     "ko": "칠 웨이브",
+     "size_mm": [
+      42.9,
+      42.4,
+      15
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Single Eyeshadow/SE_CW.glb",
+     "glb_mb": 0.91,
+     "render": "library/preview/hince/Single Eyeshadow/SE_CW.webp",
+     "render_sm": "library/preview/hince/Single Eyeshadow/SE_CW_sm.webp"
+    },
+    {
+     "code": "SV",
+     "name": "Sand Vibe",
+     "ko": "샌드 바이브",
+     "size_mm": [
+      42.9,
+      42.4,
+      15
+     ],
+     "clips": [
+      "Lid_Open"
+     ],
+     "glb": "library/web/hince/Single Eyeshadow/SE_SV.glb",
+     "glb_mb": 0.87,
+     "render": "library/preview/hince/Single Eyeshadow/SE_SV.webp",
+     "render_sm": "library/preview/hince/Single Eyeshadow/SE_SV_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "hince Jam to Glide Lip Balm",
+   "brand": "hince",
+   "line": "Jam to Glide Lip Balm",
+   "line_code": "JGL",
+   "category": "Lip",
+   "type": "Lip Care",
+   "status": "approved",
+   "slug": "hince/jam-to-glide-lip-balm",
+   "blend": "library/blend/hince/hince Jam to Glide Lip Balm.blend",
+   "blend_mb": 4.6,
+   "shade_count": 9,
+   "icon": "library/icon/hince/Jam to Glide Lip Balm/JGL_00.png",
+   "shades": [
+    {
+     "code": "00",
+     "name": "Clear",
+     "ko": "클리어",
+     "size_mm": [
+      19,
+      19,
+      105.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Jam to Glide Lip Balm/JGL_00.glb",
+     "glb_mb": 0.55,
+     "render": "library/preview/hince/Jam to Glide Lip Balm/JGL_00.webp",
+     "render_sm": "library/preview/hince/Jam to Glide Lip Balm/JGL_00_sm.webp"
+    },
+    {
+     "code": "01",
+     "name": "Berry Chou",
+     "ko": "베리 슈",
+     "size_mm": [
+      19,
+      19,
+      105.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Jam to Glide Lip Balm/JGL_01.glb",
+     "glb_mb": 0.57,
+     "render": "library/preview/hince/Jam to Glide Lip Balm/JGL_01.webp",
+     "render_sm": "library/preview/hince/Jam to Glide Lip Balm/JGL_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Raw Rose Jam",
+     "ko": "로 로즈 잼",
+     "size_mm": [
+      19,
+      19,
+      105.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Jam to Glide Lip Balm/JGL_02.glb",
+     "glb_mb": 0.58,
+     "render": "library/preview/hince/Jam to Glide Lip Balm/JGL_02.webp",
+     "render_sm": "library/preview/hince/Jam to Glide Lip Balm/JGL_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Fig Puree",
+     "ko": "휘그 퓨레",
+     "size_mm": [
+      19,
+      19,
+      105.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Jam to Glide Lip Balm/JGL_03.glb",
+     "glb_mb": 0.57,
+     "render": "library/preview/hince/Jam to Glide Lip Balm/JGL_03.webp",
+     "render_sm": "library/preview/hince/Jam to Glide Lip Balm/JGL_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Currant Jam",
+     "ko": "커런트 잼",
+     "size_mm": [
+      19,
+      19,
+      105.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Jam to Glide Lip Balm/JGL_04.glb",
+     "glb_mb": 0.58,
+     "render": "library/preview/hince/Jam to Glide Lip Balm/JGL_04.webp",
+     "render_sm": "library/preview/hince/Jam to Glide Lip Balm/JGL_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Grapy",
+     "ko": "그레이피",
+     "size_mm": [
+      19,
+      19,
+      105.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Jam to Glide Lip Balm/JGL_05.glb",
+     "glb_mb": 0.57,
+     "render": "library/preview/hince/Jam to Glide Lip Balm/JGL_05.webp",
+     "render_sm": "library/preview/hince/Jam to Glide Lip Balm/JGL_05_sm.webp"
+    },
+    {
+     "code": "06",
+     "name": "Taro",
+     "ko": "타로",
+     "size_mm": [
+      19,
+      19,
+      105.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Jam to Glide Lip Balm/JGL_06.glb",
+     "glb_mb": 0.56,
+     "render": "library/preview/hince/Jam to Glide Lip Balm/JGL_06.webp",
+     "render_sm": "library/preview/hince/Jam to Glide Lip Balm/JGL_06_sm.webp"
+    },
+    {
+     "code": "07",
+     "name": "Dark Cocoa",
+     "ko": "다크 코코아",
+     "size_mm": [
+      19,
+      19,
+      105.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Jam to Glide Lip Balm/JGL_07.glb",
+     "glb_mb": 0.58,
+     "render": "library/preview/hince/Jam to Glide Lip Balm/JGL_07.webp",
+     "render_sm": "library/preview/hince/Jam to Glide Lip Balm/JGL_07_sm.webp"
+    },
+    {
+     "code": "08",
+     "name": "Pumpkin Spice",
+     "ko": "펌킨 스파이스",
+     "size_mm": [
+      19,
+      19,
+      105.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Jam to Glide Lip Balm/JGL_08.glb",
+     "glb_mb": 0.6,
+     "render": "library/preview/hince/Jam to Glide Lip Balm/JGL_08.webp",
+     "render_sm": "library/preview/hince/Jam to Glide Lip Balm/JGL_08_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "hince Mirror Dew Gloss",
+   "brand": "hince",
+   "line": "Mirror Dew Gloss",
+   "line_code": "MDG",
+   "category": "Lip",
+   "type": "Lip Gloss",
+   "status": "approved",
+   "slug": "hince/mirror-dew-gloss",
+   "blend": "library/blend/hince/hince Mirror Dew Gloss.blend",
+   "blend_mb": 21.4,
+   "shade_count": 10,
+   "icon": "library/icon/hince/Mirror Dew Gloss/MDG_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Nu Dew",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Mirror Dew Gloss/MDG_01.glb",
+     "glb_mb": 2.28,
+     "render": "library/preview/hince/Mirror Dew Gloss/MDG_01.webp",
+     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Kind",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Mirror Dew Gloss/MDG_02.glb",
+     "glb_mb": 2.35,
+     "render": "library/preview/hince/Mirror Dew Gloss/MDG_02.webp",
+     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Dew Peach",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Mirror Dew Gloss/MDG_03.glb",
+     "glb_mb": 2.28,
+     "render": "library/preview/hince/Mirror Dew Gloss/MDG_03.webp",
+     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Youth",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Mirror Dew Gloss/MDG_04.glb",
+     "glb_mb": 2.28,
+     "render": "library/preview/hince/Mirror Dew Gloss/MDG_04.webp",
+     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Posy",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Mirror Dew Gloss/MDG_05.glb",
+     "glb_mb": 2.28,
+     "render": "library/preview/hince/Mirror Dew Gloss/MDG_05.webp",
+     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_05_sm.webp"
+    },
+    {
+     "code": "06",
+     "name": "Dew Rose",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Mirror Dew Gloss/MDG_06.glb",
+     "glb_mb": 2.28,
+     "render": "library/preview/hince/Mirror Dew Gloss/MDG_06.webp",
+     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_06_sm.webp"
+    },
+    {
+     "code": "07",
+     "name": "Soul",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Mirror Dew Gloss/MDG_07.glb",
+     "glb_mb": 2.28,
+     "render": "library/preview/hince/Mirror Dew Gloss/MDG_07.webp",
+     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_07_sm.webp"
+    },
+    {
+     "code": "08",
+     "name": "Unknown",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Mirror Dew Gloss/MDG_08.glb",
+     "glb_mb": 2.28,
+     "render": "library/preview/hince/Mirror Dew Gloss/MDG_08.webp",
+     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_08_sm.webp"
+    },
+    {
+     "code": "09",
+     "name": "Sand Kiss",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Mirror Dew Gloss/MDG_09.glb",
+     "glb_mb": 2.29,
+     "render": "library/preview/hince/Mirror Dew Gloss/MDG_09.webp",
+     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_09_sm.webp"
+    },
+    {
+     "code": "10",
+     "name": "Sand Pink",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Mirror Dew Gloss/MDG_10.glb",
+     "glb_mb": 2.29,
+     "render": "library/preview/hince/Mirror Dew Gloss/MDG_10.webp",
+     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_10_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "hince Nu Blur Tint",
+   "brand": "hince",
+   "line": "Nu Blur Tint",
+   "line_code": "NBT",
+   "category": "Lip",
+   "type": "Lip Tint",
+   "status": "approved",
+   "slug": "hince/nu-blur-tint",
+   "blend": "library/blend/hince/hince Nu Blur Tint.blend",
+   "blend_mb": 5.5,
+   "shade_count": 13,
+   "icon": "library/icon/hince/Nu Blur Tint/NBT_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Near",
+     "ko": "니어",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint/NBT_01.glb",
+     "glb_mb": 0.45,
+     "render": "library/preview/hince/Nu Blur Tint/NBT_01.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_01_sm.webp"
+    },
+    {
+     "code": "011",
+     "name": "Blow",
+     "ko": "블로우",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint/NBT_011.glb",
+     "glb_mb": 0.46,
+     "render": "library/preview/hince/Nu Blur Tint/NBT_011.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_011_sm.webp"
+    },
+    {
+     "code": "012",
+     "name": "Rose Pepper",
+     "ko": "로즈 페퍼",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint/NBT_012.glb",
+     "glb_mb": 0.46,
+     "render": "library/preview/hince/Nu Blur Tint/NBT_012.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_012_sm.webp"
+    },
+    {
+     "code": "013",
+     "name": "Spice",
+     "ko": "스파이스",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint/NBT_013.glb",
+     "glb_mb": 0.46,
+     "render": "library/preview/hince/Nu Blur Tint/NBT_013.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_013_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Dear",
+     "ko": "디어",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint/NBT_02.glb",
+     "glb_mb": 0.46,
+     "render": "library/preview/hince/Nu Blur Tint/NBT_02.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Nu Allure",
+     "ko": "누 얼루어",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint/NBT_03.glb",
+     "glb_mb": 0.46,
+     "render": "library/preview/hince/Nu Blur Tint/NBT_03.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Figray",
+     "ko": "피그레이",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint/NBT_04.glb",
+     "glb_mb": 0.46,
+     "render": "library/preview/hince/Nu Blur Tint/NBT_04.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Hug",
+     "ko": "허그",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint/NBT_05.glb",
+     "glb_mb": 0.45,
+     "render": "library/preview/hince/Nu Blur Tint/NBT_05.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_05_sm.webp"
+    },
+    {
+     "code": "06",
+     "name": "Nu Rose",
+     "ko": "누 로즈",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint/NBT_06.glb",
+     "glb_mb": 0.46,
+     "render": "library/preview/hince/Nu Blur Tint/NBT_06.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_06_sm.webp"
+    },
+    {
+     "code": "07",
+     "name": "Heart",
+     "ko": "하트",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint/NBT_07.glb",
+     "glb_mb": 0.45,
+     "render": "library/preview/hince/Nu Blur Tint/NBT_07.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_07_sm.webp"
+    },
+    {
+     "code": "08",
+     "name": "Wild",
+     "ko": "와일드",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint/NBT_08.glb",
+     "glb_mb": 0.46,
+     "render": "library/preview/hince/Nu Blur Tint/NBT_08.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_08_sm.webp"
+    },
+    {
+     "code": "09",
+     "name": "Cold",
+     "ko": "콜드",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint/NBT_09.glb",
+     "glb_mb": 0.46,
+     "render": "library/preview/hince/Nu Blur Tint/NBT_09.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_09_sm.webp"
+    },
+    {
+     "code": "10",
+     "name": "Leather",
+     "ko": "레더",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint/NBT_10.glb",
+     "glb_mb": 0.45,
+     "render": "library/preview/hince/Nu Blur Tint/NBT_10.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_10_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "hince Nu Blur Tint Mini",
+   "brand": "hince",
+   "line": "Nu Blur Tint Mini",
+   "line_code": "NBTM",
+   "category": "Lip",
+   "type": "Lip Tint",
+   "status": "approved",
+   "slug": "hince/nu-blur-tint-mini",
+   "blend": "library/blend/hince/hince Nu Blur Tint Mini.blend",
+   "blend_mb": 5,
+   "shade_count": 10,
+   "icon": "library/icon/hince/Nu Blur Tint Mini/NBTM_01.png",
+   "shades": [
+    {
+     "code": "01",
+     "name": "Near",
+     "ko": "니어",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_01.glb",
+     "glb_mb": 0.44,
+     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_01.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_01_sm.webp"
+    },
+    {
+     "code": "02",
+     "name": "Dear",
+     "ko": "디어",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_02.glb",
+     "glb_mb": 0.45,
+     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_02.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_02_sm.webp"
+    },
+    {
+     "code": "03",
+     "name": "Nu Allure",
+     "ko": "누 얼루어",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_03.glb",
+     "glb_mb": 0.45,
+     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_03.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_03_sm.webp"
+    },
+    {
+     "code": "04",
+     "name": "Figray",
+     "ko": "피그레이",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_04.glb",
+     "glb_mb": 0.45,
+     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_04.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_04_sm.webp"
+    },
+    {
+     "code": "05",
+     "name": "Hug",
+     "ko": "허그",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_05.glb",
+     "glb_mb": 0.44,
+     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_05.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_05_sm.webp"
+    },
+    {
+     "code": "06",
+     "name": "Nu Rose",
+     "ko": "누 로즈",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_06.glb",
+     "glb_mb": 0.45,
+     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_06.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_06_sm.webp"
+    },
+    {
+     "code": "07",
+     "name": "Heart",
+     "ko": "하트",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_07.glb",
+     "glb_mb": 0.44,
+     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_07.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_07_sm.webp"
+    },
+    {
+     "code": "08",
+     "name": "Wild",
+     "ko": "와일드",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_08.glb",
+     "glb_mb": 0.45,
+     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_08.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_08_sm.webp"
+    },
+    {
+     "code": "09",
+     "name": "Cold",
+     "ko": "콜드",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_09.glb",
+     "glb_mb": 0.45,
+     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_09.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_09_sm.webp"
+    },
+    {
+     "code": "10",
+     "name": "Leather",
+     "ko": "레더",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_10.glb",
+     "glb_mb": 0.44,
+     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_10.webp",
+     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_10_sm.webp"
+    }
+   ]
+  },
+  {
+   "name": "hince Raw Glow Gel Tint",
+   "brand": "hince",
+   "line": "Raw Glow Gel Tint",
+   "line_code": "RGGT",
+   "category": "Lip",
+   "type": "Lip Tint",
+   "status": "approved",
+   "slug": "hince/raw-glow-gel-tint",
+   "blend": "library/blend/hince/hince Raw Glow Gel Tint.blend",
+   "blend_mb": 24,
+   "shade_count": 27,
+   "icon": "library/icon/hince/Raw Glow Gel Tint/RGGT_R001.png",
+   "shades": [
+    {
+     "code": "R001",
+     "name": "Bare",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R001.glb",
+     "glb_mb": 0.78,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R001.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R001_sm.webp"
+    },
+    {
+     "code": "R002",
+     "name": "Raw Rose",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R002.glb",
+     "glb_mb": 0.78,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R002.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R002_sm.webp"
+    },
+    {
+     "code": "R003",
+     "name": "Rawpricot",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R003.glb",
+     "glb_mb": 0.78,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R003.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R003_sm.webp"
+    },
+    {
+     "code": "R004",
+     "name": "Fever",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R004.glb",
+     "glb_mb": 0.78,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R004.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R004_sm.webp"
+    },
+    {
+     "code": "R005",
+     "name": "Hibiscus",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R005.glb",
+     "glb_mb": 0.78,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R005.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R005_sm.webp"
+    },
+    {
+     "code": "R006",
+     "name": "Raw Grape",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R006.glb",
+     "glb_mb": 0.78,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R006.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R006_sm.webp"
+    },
+    {
+     "code": "R007",
+     "name": "Chill",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R007.glb",
+     "glb_mb": 0.78,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R007.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R007_sm.webp"
+    },
+    {
+     "code": "R008",
+     "name": "Rare",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R008.glb",
+     "glb_mb": 0.78,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R008.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R008_sm.webp"
+    },
+    {
+     "code": "R009",
+     "name": "Raw Lilac",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R009.glb",
+     "glb_mb": 0.78,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R009.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R009_sm.webp"
+    },
+    {
+     "code": "R010",
+     "name": "Raw Cherry",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R010.glb",
+     "glb_mb": 0.78,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R010.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R010_sm.webp"
+    },
+    {
+     "code": "R011",
+     "name": "Chai",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R011.glb",
+     "glb_mb": 0.77,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R011.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R011_sm.webp"
+    },
+    {
+     "code": "R012",
+     "name": "Raw Fig",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R012.glb",
+     "glb_mb": 0.77,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R012.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R012_sm.webp"
+    },
+    {
+     "code": "R013",
+     "name": "Pink Pepper",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R013.glb",
+     "glb_mb": 0.77,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R013.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R013_sm.webp"
+    },
+    {
+     "code": "R014",
+     "name": "Raw Coco",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R014.glb",
+     "glb_mb": 0.77,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R014.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R014_sm.webp"
+    },
+    {
+     "code": "R015",
+     "name": "Bite",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R015.glb",
+     "glb_mb": 0.77,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R015.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R015_sm.webp"
+    },
+    {
+     "code": "R016",
+     "name": "Raw Berry",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R016.glb",
+     "glb_mb": 0.78,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R016.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R016_sm.webp"
+    },
+    {
+     "code": "R017",
+     "name": "Raw Peach",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R017.glb",
+     "glb_mb": 0.78,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R017.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R017_sm.webp"
+    },
+    {
+     "code": "R026",
+     "name": "Rose Presso",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R026.glb",
+     "glb_mb": 0.77,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R026.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R026_sm.webp"
+    },
+    {
+     "code": "R027",
+     "name": "Allure Rose",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R027.glb",
+     "glb_mb": 0.77,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R027.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R027_sm.webp"
+    },
+    {
+     "code": "R031",
+     "name": "Vague",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R031.glb",
+     "glb_mb": 0.78,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R031.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R031_sm.webp"
+    },
+    {
+     "code": "R032",
+     "name": "Dim Allure",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R032.glb",
+     "glb_mb": 0.78,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R032.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R032_sm.webp"
+    },
+    {
+     "code": "R033",
+     "name": "Depth",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R033.glb",
+     "glb_mb": 0.78,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R033.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R033_sm.webp"
+    },
+    {
+     "code": "R037",
+     "name": "Chilling Rose",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R037.glb",
+     "glb_mb": 0.79,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R037.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R037_sm.webp"
+    },
+    {
+     "code": "R038",
+     "name": "Chilling Mauve",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R038.glb",
+     "glb_mb": 0.79,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R038.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R038_sm.webp"
+    },
+    {
+     "code": "R039",
+     "name": "Roselle",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R039.glb",
+     "glb_mb": 0.79,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R039.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R039_sm.webp"
+    },
+    {
+     "code": "R040",
+     "name": "Vanilla Bean",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R040.glb",
+     "glb_mb": 0.79,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R040.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R040_sm.webp"
+    },
+    {
+     "code": "R041",
+     "name": "Cinnamon",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ],
+     "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R041.glb",
+     "glb_mb": 0.79,
+     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R041.webp",
+     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R041_sm.webp"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "lines": 40,
+  "shades": 364,
+  "glb_mb": 169.2
+ }
+}

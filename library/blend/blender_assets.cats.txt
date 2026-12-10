@@ -1,0 +1,54 @@
+# Asset catalogs for Assets/: Brand / Category / Line (written by standardize_library.py)
+
+VERSION 1
+
+d468498d-580c-582d-a3a0-881828c4672a:BBIA:BBIA
+d0c94af5-b4b7-51d3-a27b-0b9d7b3b824a:BBIA/Base:BBIA-Base
+f40df8cd-eafa-5c2a-a46b-2e4685aa12b4:BBIA/Base/Eau Glow Cushion:BBIA-Base-Eau Glow Cushion
+301ce857-0767-5564-8b7e-bbfd8b844d8c:BBIA/Base/Eau Matte Cushion:BBIA-Base-Eau Matte Cushion
+e2cc10b5-cdf2-52aa-a906-e24a55903eca:BBIA/Base/Eau Powder Pact:BBIA-Base-Eau Powder Pact
+7310df81-198d-5481-8789-ec7ed72005cc:BBIA/Base/Eau Stay Concealer:BBIA-Base-Eau Stay Concealer
+22bbda6e-b3f9-5620-b477-0b2da9316f31:BBIA/Cheek:BBIA-Cheek
+8669e7c8-21ed-5ca2-b7ba-31b2250f10ab:BBIA/Cheek/Chaltteok Blush:BBIA-Cheek-Chaltteok Blush
+a0004dc4-80d6-54fb-ba9c-b30de717fd81:BBIA/Cheek/Downy Cheek:BBIA-Cheek-Downy Cheek
+545e6be8-9835-51f5-b74c-d2bca920f4dc:BBIA/Cheek/Last Blush:BBIA-Cheek-Last Blush
+d53c1cd1-b5ac-58bb-bc68-65816041afb6:BBIA/Eye:BBIA-Eye
+5f3a5f42-3359-55d4-ae70-52b09c933cf5:BBIA/Eye/Aegyosal Pencil:BBIA-Eye-Aegyosal Pencil
+78209c1d-8fcc-59d6-8cc3-733008da8a8a:BBIA/Eye/Eye & Cheek Primer Balm:BBIA-Eye-Eye & Cheek Primer Balm
+7ede86f7-db16-58f3-87ed-350fb53c95c5:BBIA/Eye/Last Auto Gel Eyeliner:BBIA-Eye-Last Auto Gel Eyeliner
+92993102-f300-598e-8051-fb2a815fd832:BBIA/Eye/Last Eye Palette:BBIA-Eye-Last Eye Palette
+8722f207-d822-5e20-9ef6-68711e5e3a91:BBIA/Eye/Never Die Mascara:BBIA-Eye-Never Die Mascara
+93e63b62-d684-5d2e-bcdc-43f3a1c8e90a:BBIA/Eye/Never Die Mascara Extreme:BBIA-Eye-Never Die Mascara Extreme
+aad61d8a-6747-5dea-a314-252b3bebd18f:BBIA/Eye/Never Die Mascara Slim:BBIA-Eye-Never Die Mascara Slim
+0c246028-ad26-5486-b371-6e75d5807c8f:BBIA/Eye/Nudy Slim Eyeliner:BBIA-Eye-Nudy Slim Eyeliner
+54eabb67-7e30-5437-a26b-dcb78eeac8f2:BBIA/Eye/Ready To Wear Eye Palette:BBIA-Eye-Ready To Wear Eye Palette
+12a78356-6601-5456-a738-e1ef13b58a61:BBIA/Lip:BBIA-Lip
+32ba7d15-13eb-5e52-aa0d-c1e960a345b8:BBIA/Lip/Glow Tint:BBIA-Lip-Glow Tint
+43ecc924-824e-5165-883a-35dbd5683cd2:BBIA/Lip/Last Velvet Lip Tint Black Edition:BBIA-Lip-Last Velvet Lip Tint Black Edition
+f55d7686-61bc-5b44-bd2d-1b211dcdbef8:BBIA/Lip/Last Velvet Tint:BBIA-Lip-Last Velvet Tint
+beba023c-5a8c-502a-a300-6f17360eb475:BBIA/Lip/Lip Oil Balm:BBIA-Lip-Lip Oil Balm
+759c2df8-7ea4-5373-bf99-8992866bb886:BBIA/Lip/Lip Oil Essence:BBIA-Lip-Lip Oil Essence
+c387e0bb-46e4-522e-af5a-ac05f6c44347:BBIA/Lip/Lucky Shine Tint:BBIA-Lip-Lucky Shine Tint
+7b6133f1-750e-5759-a13b-288eff2dafe2:BBIA/Lip/Nudy Lip Pencil:BBIA-Lip-Nudy Lip Pencil
+7cb85e41-6177-57b2-b8f4-2afeca51ce15:BBIA/Lip/Over Glaze:BBIA-Lip-Over Glaze
+f70dc27d-654f-5ab5-87f9-78237bc8c0e0:BBIA/Lip/Ready To Wear Water Lipstick:BBIA-Lip-Ready To Wear Water Lipstick
+d02f0911-c472-53df-8642-0c03c959e115:hince:hince
+ebf10ae0-cc19-5a26-82f6-ee29f8d89576:hince/Base:hince-Base
+d42be036-6961-58ac-a771-70dbce0c560b:hince/Base/Cover Master Pink Cushion:hince-Base-Cover Master Pink Cushion
+808d9c35-720f-5577-8ff7-df62a664a289:hince/Base/Nu Glow White Cushion:hince-Base-Nu Glow White Cushion
+70336f9b-2158-5383-afd1-4e4188301048:hince/Base/Nu Glow White Cushion Mini:hince-Base-Nu Glow White Cushion Mini
+834ca628-8a77-52d1-88ac-00b8f7e032ab:hince/Base/Second Skin Airy Powder:hince-Base-Second Skin Airy Powder
+d411ba22-7972-5f4e-9a44-1bf84c36f5a8:hince/Base/Second Skin Glow Cushion:hince-Base-Second Skin Glow Cushion
+6953e0c3-2796-55e8-80a4-f5f7fec03a61:hince/Base/Second Skin Mesh & Matte Cushion:hince-Base-Second Skin Mesh & Matte Cushion
+0448f2aa-ef23-581c-a399-3c85b99d77b6:hince/Cheek:hince-Cheek
+5f198e1c-25a3-5e25-8034-21c71cac0a1a:hince/Cheek/Half-Moon Cheek:hince-Cheek-Half-Moon Cheek
+2725315d-84c7-5787-80b4-b7ee51c05db5:hince/Cheek/True Dimension Radiance Balm:hince-Cheek-True Dimension Radiance Balm
+2e2289fb-62a4-58b6-a0e1-3ec165effb37:hince/Eye:hince-Eye
+8a232fa2-1073-5659-adac-a687aa1206f0:hince/Eye/All-Round Eye Palette:hince-Eye-All-Round Eye Palette
+4ee89440-8d1e-561e-9d56-a36b56f9e13b:hince/Eye/Single Eyeshadow:hince-Eye-Single Eyeshadow
+34ea03e8-542c-5217-80c5-c4ba71080639:hince/Lip:hince-Lip
+ccfc5239-30f6-5272-aa30-1c509faac696:hince/Lip/Jam to Glide Lip Balm:hince-Lip-Jam to Glide Lip Balm
+11e48c56-051e-5f97-b36f-3ea7da54f55e:hince/Lip/Mirror Dew Gloss:hince-Lip-Mirror Dew Gloss
+e5bd978f-edc3-5fcb-9033-f70e11c41a77:hince/Lip/Nu Blur Tint:hince-Lip-Nu Blur Tint
+075c0593-0001-529a-b356-69189f0eb765:hince/Lip/Nu Blur Tint Mini:hince-Lip-Nu Blur Tint Mini
+9eac480d-874a-5cf7-bbf8-8d2b42bff969:hince/Lip/Raw Glow Gel Tint:hince-Lip-Raw Glow Gel Tint
