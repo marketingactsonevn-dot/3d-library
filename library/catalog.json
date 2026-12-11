@@ -1,11 +1,10 @@
 {
  "schema": "bcpp-3d-library-v1",
  "std": "1.0",
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "paths": "relative to the app root",
  "glb": "metres, Y-up, origin = base centre, product closed; animations = clip names (Cap_Open...)",
- "icon": "official nukki of the first shade, transparent PNG, per line",
- "render": "studio preview render per shade (Blender Cycles, real materials, same frame/light/background for all): render 1200 px, render_sm 320 px",
+ "thumb": "official product nukki thumbnail per shade (transparent PNG, from Blender asset browser)",
  "blend": "Blender 5.2 file per line: every shade as an asset collection, textures packed, real-world scale",
  "lines": [
   {
@@ -20,7 +19,7 @@
    "blend": "library/blend/BBIA/BBIA Eau Glow Cushion.blend",
    "blend_mb": 1.6,
    "shade_count": 3,
-   "icon": "library/icon/BBIA/Eau Glow Cushion/EGC_17.png",
+   "icon": "library/web/BBIA/Eau Glow Cushion/EGC_17.png",
    "shades": [
     {
      "code": "17",
@@ -38,8 +37,7 @@
      ],
      "glb": "library/web/BBIA/Eau Glow Cushion/EGC_17.glb",
      "glb_mb": 0.51,
-     "render": "library/preview/BBIA/Eau Glow Cushion/EGC_17.webp",
-     "render_sm": "library/preview/BBIA/Eau Glow Cushion/EGC_17_sm.webp"
+     "thumb": "library/web/BBIA/Eau Glow Cushion/EGC_17.png"
     },
     {
      "code": "21",
@@ -57,8 +55,7 @@
      ],
      "glb": "library/web/BBIA/Eau Glow Cushion/EGC_21.glb",
      "glb_mb": 0.51,
-     "render": "library/preview/BBIA/Eau Glow Cushion/EGC_21.webp",
-     "render_sm": "library/preview/BBIA/Eau Glow Cushion/EGC_21_sm.webp"
+     "thumb": "library/web/BBIA/Eau Glow Cushion/EGC_21.png"
     },
     {
      "code": "23",
@@ -76,8 +73,7 @@
      ],
      "glb": "library/web/BBIA/Eau Glow Cushion/EGC_23.glb",
      "glb_mb": 0.51,
-     "render": "library/preview/BBIA/Eau Glow Cushion/EGC_23.webp",
-     "render_sm": "library/preview/BBIA/Eau Glow Cushion/EGC_23_sm.webp"
+     "thumb": "library/web/BBIA/Eau Glow Cushion/EGC_23.png"
     }
    ]
   },
@@ -93,7 +89,7 @@
    "blend": "library/blend/BBIA/BBIA Eau Matte Cushion.blend",
    "blend_mb": 1.8,
    "shade_count": 3,
-   "icon": "library/icon/BBIA/Eau Matte Cushion/EMC_17.png",
+   "icon": "library/web/BBIA/Eau Matte Cushion/EMC_17.png",
    "shades": [
     {
      "code": "17",
@@ -111,8 +107,7 @@
      ],
      "glb": "library/web/BBIA/Eau Matte Cushion/EMC_17.glb",
      "glb_mb": 0.93,
-     "render": "library/preview/BBIA/Eau Matte Cushion/EMC_17.webp",
-     "render_sm": "library/preview/BBIA/Eau Matte Cushion/EMC_17_sm.webp"
+     "thumb": "library/web/BBIA/Eau Matte Cushion/EMC_17.png"
     },
     {
      "code": "21",
@@ -130,8 +125,7 @@
      ],
      "glb": "library/web/BBIA/Eau Matte Cushion/EMC_21.glb",
      "glb_mb": 0.93,
-     "render": "library/preview/BBIA/Eau Matte Cushion/EMC_21.webp",
-     "render_sm": "library/preview/BBIA/Eau Matte Cushion/EMC_21_sm.webp"
+     "thumb": "library/web/BBIA/Eau Matte Cushion/EMC_21.png"
     },
     {
      "code": "23",
@@ -149,8 +143,7 @@
      ],
      "glb": "library/web/BBIA/Eau Matte Cushion/EMC_23.glb",
      "glb_mb": 0.93,
-     "render": "library/preview/BBIA/Eau Matte Cushion/EMC_23.webp",
-     "render_sm": "library/preview/BBIA/Eau Matte Cushion/EMC_23_sm.webp"
+     "thumb": "library/web/BBIA/Eau Matte Cushion/EMC_23.png"
     }
    ]
   },
@@ -166,7 +159,7 @@
    "blend": "library/blend/BBIA/BBIA Eau Powder Pact.blend",
    "blend_mb": 3,
    "shade_count": 4,
-   "icon": "library/icon/BBIA/Eau Powder Pact/EPP_01.png",
+   "icon": "library/web/BBIA/Eau Powder Pact/EPP_01.png",
    "shades": [
     {
      "code": "01",
@@ -184,8 +177,7 @@
      ],
      "glb": "library/web/BBIA/Eau Powder Pact/EPP_01.glb",
      "glb_mb": 0.54,
-     "render": "library/preview/BBIA/Eau Powder Pact/EPP_01.webp",
-     "render_sm": "library/preview/BBIA/Eau Powder Pact/EPP_01_sm.webp"
+     "thumb": "library/web/BBIA/Eau Powder Pact/EPP_01.png"
     },
     {
      "code": "02",
@@ -203,8 +195,7 @@
      ],
      "glb": "library/web/BBIA/Eau Powder Pact/EPP_02.glb",
      "glb_mb": 0.61,
-     "render": "library/preview/BBIA/Eau Powder Pact/EPP_02.webp",
-     "render_sm": "library/preview/BBIA/Eau Powder Pact/EPP_02_sm.webp"
+     "thumb": "library/web/BBIA/Eau Powder Pact/EPP_02.png"
     },
     {
      "code": "03",
@@ -222,8 +213,7 @@
      ],
      "glb": "library/web/BBIA/Eau Powder Pact/EPP_03.glb",
      "glb_mb": 0.61,
-     "render": "library/preview/BBIA/Eau Powder Pact/EPP_03.webp",
-     "render_sm": "library/preview/BBIA/Eau Powder Pact/EPP_03_sm.webp"
+     "thumb": "library/web/BBIA/Eau Powder Pact/EPP_03.png"
     },
     {
      "code": "04",
@@ -241,8 +231,7 @@
      ],
      "glb": "library/web/BBIA/Eau Powder Pact/EPP_04.glb",
      "glb_mb": 0.61,
-     "render": "library/preview/BBIA/Eau Powder Pact/EPP_04.webp",
-     "render_sm": "library/preview/BBIA/Eau Powder Pact/EPP_04_sm.webp"
+     "thumb": "library/web/BBIA/Eau Powder Pact/EPP_04.png"
     }
    ]
   },
@@ -258,7 +247,7 @@
    "blend": "library/blend/BBIA/BBIA Eau Stay Concealer.blend",
    "blend_mb": 1,
    "shade_count": 6,
-   "icon": "library/icon/BBIA/Eau Stay Concealer/ESC_00.png",
+   "icon": "library/web/BBIA/Eau Stay Concealer/ESC_00.png",
    "shades": [
     {
      "code": "00",
@@ -274,8 +263,7 @@
      ],
      "glb": "library/web/BBIA/Eau Stay Concealer/ESC_00.glb",
      "glb_mb": 0.19,
-     "render": "library/preview/BBIA/Eau Stay Concealer/ESC_00.webp",
-     "render_sm": "library/preview/BBIA/Eau Stay Concealer/ESC_00_sm.webp"
+     "thumb": "library/web/BBIA/Eau Stay Concealer/ESC_00.png"
     },
     {
      "code": "17",
@@ -291,8 +279,7 @@
      ],
      "glb": "library/web/BBIA/Eau Stay Concealer/ESC_17.glb",
      "glb_mb": 0.19,
-     "render": "library/preview/BBIA/Eau Stay Concealer/ESC_17.webp",
-     "render_sm": "library/preview/BBIA/Eau Stay Concealer/ESC_17_sm.webp"
+     "thumb": "library/web/BBIA/Eau Stay Concealer/ESC_17.png"
     },
     {
      "code": "19",
@@ -308,8 +295,7 @@
      ],
      "glb": "library/web/BBIA/Eau Stay Concealer/ESC_19.glb",
      "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Eau Stay Concealer/ESC_19.webp",
-     "render_sm": "library/preview/BBIA/Eau Stay Concealer/ESC_19_sm.webp"
+     "thumb": "library/web/BBIA/Eau Stay Concealer/ESC_19.png"
     },
     {
      "code": "21",
@@ -325,8 +311,7 @@
      ],
      "glb": "library/web/BBIA/Eau Stay Concealer/ESC_21.glb",
      "glb_mb": 0.19,
-     "render": "library/preview/BBIA/Eau Stay Concealer/ESC_21.webp",
-     "render_sm": "library/preview/BBIA/Eau Stay Concealer/ESC_21_sm.webp"
+     "thumb": "library/web/BBIA/Eau Stay Concealer/ESC_21.png"
     },
     {
      "code": "22",
@@ -342,8 +327,7 @@
      ],
      "glb": "library/web/BBIA/Eau Stay Concealer/ESC_22.glb",
      "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Eau Stay Concealer/ESC_22.webp",
-     "render_sm": "library/preview/BBIA/Eau Stay Concealer/ESC_22_sm.webp"
+     "thumb": "library/web/BBIA/Eau Stay Concealer/ESC_22.png"
     },
     {
      "code": "23",
@@ -359,8 +343,7 @@
      ],
      "glb": "library/web/BBIA/Eau Stay Concealer/ESC_23.glb",
      "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Eau Stay Concealer/ESC_23.webp",
-     "render_sm": "library/preview/BBIA/Eau Stay Concealer/ESC_23_sm.webp"
+     "thumb": "library/web/BBIA/Eau Stay Concealer/ESC_23.png"
     }
    ]
   },
@@ -376,7 +359,7 @@
    "blend": "library/blend/BBIA/BBIA Chaltteok Blush.blend",
    "blend_mb": 3.2,
    "shade_count": 8,
-   "icon": "library/icon/BBIA/Chaltteok Blush/CTB_01.png",
+   "icon": "library/web/BBIA/Chaltteok Blush/CTB_01.png",
    "shades": [
     {
      "code": "01",
@@ -394,8 +377,7 @@
      ],
      "glb": "library/web/BBIA/Chaltteok Blush/CTB_01.glb",
      "glb_mb": 0.3,
-     "render": "library/preview/BBIA/Chaltteok Blush/CTB_01.webp",
-     "render_sm": "library/preview/BBIA/Chaltteok Blush/CTB_01_sm.webp"
+     "thumb": "library/web/BBIA/Chaltteok Blush/CTB_01.png"
     },
     {
      "code": "02",
@@ -413,8 +395,7 @@
      ],
      "glb": "library/web/BBIA/Chaltteok Blush/CTB_02.glb",
      "glb_mb": 0.35,
-     "render": "library/preview/BBIA/Chaltteok Blush/CTB_02.webp",
-     "render_sm": "library/preview/BBIA/Chaltteok Blush/CTB_02_sm.webp"
+     "thumb": "library/web/BBIA/Chaltteok Blush/CTB_02.png"
     },
     {
      "code": "03",
@@ -432,8 +413,7 @@
      ],
      "glb": "library/web/BBIA/Chaltteok Blush/CTB_03.glb",
      "glb_mb": 0.35,
-     "render": "library/preview/BBIA/Chaltteok Blush/CTB_03.webp",
-     "render_sm": "library/preview/BBIA/Chaltteok Blush/CTB_03_sm.webp"
+     "thumb": "library/web/BBIA/Chaltteok Blush/CTB_03.png"
     },
     {
      "code": "04",
@@ -451,8 +431,7 @@
      ],
      "glb": "library/web/BBIA/Chaltteok Blush/CTB_04.glb",
      "glb_mb": 0.35,
-     "render": "library/preview/BBIA/Chaltteok Blush/CTB_04.webp",
-     "render_sm": "library/preview/BBIA/Chaltteok Blush/CTB_04_sm.webp"
+     "thumb": "library/web/BBIA/Chaltteok Blush/CTB_04.png"
     },
     {
      "code": "05",
@@ -470,8 +449,7 @@
      ],
      "glb": "library/web/BBIA/Chaltteok Blush/CTB_05.glb",
      "glb_mb": 0.34,
-     "render": "library/preview/BBIA/Chaltteok Blush/CTB_05.webp",
-     "render_sm": "library/preview/BBIA/Chaltteok Blush/CTB_05_sm.webp"
+     "thumb": "library/web/BBIA/Chaltteok Blush/CTB_05.png"
     },
     {
      "code": "06",
@@ -489,8 +467,7 @@
      ],
      "glb": "library/web/BBIA/Chaltteok Blush/CTB_06.glb",
      "glb_mb": 0.34,
-     "render": "library/preview/BBIA/Chaltteok Blush/CTB_06.webp",
-     "render_sm": "library/preview/BBIA/Chaltteok Blush/CTB_06_sm.webp"
+     "thumb": "library/web/BBIA/Chaltteok Blush/CTB_06.png"
     },
     {
      "code": "07",
@@ -508,8 +485,7 @@
      ],
      "glb": "library/web/BBIA/Chaltteok Blush/CTB_07.glb",
      "glb_mb": 0.34,
-     "render": "library/preview/BBIA/Chaltteok Blush/CTB_07.webp",
-     "render_sm": "library/preview/BBIA/Chaltteok Blush/CTB_07_sm.webp"
+     "thumb": "library/web/BBIA/Chaltteok Blush/CTB_07.png"
     },
     {
      "code": "08",
@@ -527,8 +503,7 @@
      ],
      "glb": "library/web/BBIA/Chaltteok Blush/CTB_08.glb",
      "glb_mb": 0.34,
-     "render": "library/preview/BBIA/Chaltteok Blush/CTB_08.webp",
-     "render_sm": "library/preview/BBIA/Chaltteok Blush/CTB_08_sm.webp"
+     "thumb": "library/web/BBIA/Chaltteok Blush/CTB_08.png"
     }
    ]
   },
@@ -544,7 +519,7 @@
    "blend": "library/blend/BBIA/BBIA Downy Cheek.blend",
    "blend_mb": 1.3,
    "shade_count": 14,
-   "icon": "library/icon/BBIA/Downy Cheek/DC_01.png",
+   "icon": "library/web/BBIA/Downy Cheek/DC_01.png",
    "shades": [
     {
      "code": "01",
@@ -557,9 +532,8 @@
      ],
      "clips": [],
      "glb": "library/web/BBIA/Downy Cheek/DC_01.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Downy Cheek/DC_01.webp",
-     "render_sm": "library/preview/BBIA/Downy Cheek/DC_01_sm.webp"
+     "glb_mb": 0.92,
+     "thumb": "library/web/BBIA/Downy Cheek/DC_01.png"
     },
     {
      "code": "02",
@@ -572,9 +546,8 @@
      ],
      "clips": [],
      "glb": "library/web/BBIA/Downy Cheek/DC_02.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Downy Cheek/DC_02.webp",
-     "render_sm": "library/preview/BBIA/Downy Cheek/DC_02_sm.webp"
+     "glb_mb": 0.92,
+     "thumb": "library/web/BBIA/Downy Cheek/DC_02.png"
     },
     {
      "code": "03",
@@ -587,9 +560,8 @@
      ],
      "clips": [],
      "glb": "library/web/BBIA/Downy Cheek/DC_03.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Downy Cheek/DC_03.webp",
-     "render_sm": "library/preview/BBIA/Downy Cheek/DC_03_sm.webp"
+     "glb_mb": 0.92,
+     "thumb": "library/web/BBIA/Downy Cheek/DC_03.png"
     },
     {
      "code": "04",
@@ -602,9 +574,8 @@
      ],
      "clips": [],
      "glb": "library/web/BBIA/Downy Cheek/DC_04.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Downy Cheek/DC_04.webp",
-     "render_sm": "library/preview/BBIA/Downy Cheek/DC_04_sm.webp"
+     "glb_mb": 0.92,
+     "thumb": "library/web/BBIA/Downy Cheek/DC_04.png"
     },
     {
      "code": "05",
@@ -617,9 +588,8 @@
      ],
      "clips": [],
      "glb": "library/web/BBIA/Downy Cheek/DC_05.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Downy Cheek/DC_05.webp",
-     "render_sm": "library/preview/BBIA/Downy Cheek/DC_05_sm.webp"
+     "glb_mb": 0.92,
+     "thumb": "library/web/BBIA/Downy Cheek/DC_05.png"
     },
     {
      "code": "06",
@@ -632,9 +602,8 @@
      ],
      "clips": [],
      "glb": "library/web/BBIA/Downy Cheek/DC_06.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Downy Cheek/DC_06.webp",
-     "render_sm": "library/preview/BBIA/Downy Cheek/DC_06_sm.webp"
+     "glb_mb": 0.91,
+     "thumb": "library/web/BBIA/Downy Cheek/DC_06.png"
     },
     {
      "code": "07",
@@ -647,9 +616,8 @@
      ],
      "clips": [],
      "glb": "library/web/BBIA/Downy Cheek/DC_07.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Downy Cheek/DC_07.webp",
-     "render_sm": "library/preview/BBIA/Downy Cheek/DC_07_sm.webp"
+     "glb_mb": 0.92,
+     "thumb": "library/web/BBIA/Downy Cheek/DC_07.png"
     },
     {
      "code": "08",
@@ -662,9 +630,8 @@
      ],
      "clips": [],
      "glb": "library/web/BBIA/Downy Cheek/DC_08.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Downy Cheek/DC_08.webp",
-     "render_sm": "library/preview/BBIA/Downy Cheek/DC_08_sm.webp"
+     "glb_mb": 0.92,
+     "thumb": "library/web/BBIA/Downy Cheek/DC_08.png"
     },
     {
      "code": "09",
@@ -677,9 +644,8 @@
      ],
      "clips": [],
      "glb": "library/web/BBIA/Downy Cheek/DC_09.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Downy Cheek/DC_09.webp",
-     "render_sm": "library/preview/BBIA/Downy Cheek/DC_09_sm.webp"
+     "glb_mb": 0.92,
+     "thumb": "library/web/BBIA/Downy Cheek/DC_09.png"
     },
     {
      "code": "10",
@@ -692,9 +658,8 @@
      ],
      "clips": [],
      "glb": "library/web/BBIA/Downy Cheek/DC_10.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Downy Cheek/DC_10.webp",
-     "render_sm": "library/preview/BBIA/Downy Cheek/DC_10_sm.webp"
+     "glb_mb": 0.92,
+     "thumb": "library/web/BBIA/Downy Cheek/DC_10.png"
     },
     {
      "code": "11",
@@ -707,9 +672,8 @@
      ],
      "clips": [],
      "glb": "library/web/BBIA/Downy Cheek/DC_11.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Downy Cheek/DC_11.webp",
-     "render_sm": "library/preview/BBIA/Downy Cheek/DC_11_sm.webp"
+     "glb_mb": 0.91,
+     "thumb": "library/web/BBIA/Downy Cheek/DC_11.png"
     },
     {
      "code": "12",
@@ -722,9 +686,8 @@
      ],
      "clips": [],
      "glb": "library/web/BBIA/Downy Cheek/DC_12.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Downy Cheek/DC_12.webp",
-     "render_sm": "library/preview/BBIA/Downy Cheek/DC_12_sm.webp"
+     "glb_mb": 0.92,
+     "thumb": "library/web/BBIA/Downy Cheek/DC_12.png"
     },
     {
      "code": "13",
@@ -737,9 +700,8 @@
      ],
      "clips": [],
      "glb": "library/web/BBIA/Downy Cheek/DC_13.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Downy Cheek/DC_13.webp",
-     "render_sm": "library/preview/BBIA/Downy Cheek/DC_13_sm.webp"
+     "glb_mb": 0.92,
+     "thumb": "library/web/BBIA/Downy Cheek/DC_13.png"
     },
     {
      "code": "14",
@@ -752,9 +714,8 @@
      ],
      "clips": [],
      "glb": "library/web/BBIA/Downy Cheek/DC_14.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Downy Cheek/DC_14.webp",
-     "render_sm": "library/preview/BBIA/Downy Cheek/DC_14_sm.webp"
+     "glb_mb": 0.92,
+     "thumb": "library/web/BBIA/Downy Cheek/DC_14.png"
     }
    ]
   },
@@ -770,7 +731,7 @@
    "blend": "library/blend/BBIA/BBIA Last Blush.blend",
    "blend_mb": 1.6,
    "shade_count": 15,
-   "icon": "library/icon/BBIA/Last Blush/LB_01.png",
+   "icon": "library/web/BBIA/Last Blush/LB_01.png",
    "shades": [
     {
      "code": "01",
@@ -785,9 +746,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Blush/LB_01.glb",
-     "glb_mb": 0.25,
-     "render": "library/preview/BBIA/Last Blush/LB_01.webp",
-     "render_sm": "library/preview/BBIA/Last Blush/LB_01_sm.webp"
+     "glb_mb": 1.05,
+     "thumb": "library/web/BBIA/Last Blush/LB_01.png"
     },
     {
      "code": "02",
@@ -802,9 +762,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Blush/LB_02.glb",
-     "glb_mb": 0.24,
-     "render": "library/preview/BBIA/Last Blush/LB_02.webp",
-     "render_sm": "library/preview/BBIA/Last Blush/LB_02_sm.webp"
+     "glb_mb": 1.04,
+     "thumb": "library/web/BBIA/Last Blush/LB_02.png"
     },
     {
      "code": "03",
@@ -819,9 +778,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Blush/LB_03.glb",
-     "glb_mb": 0.25,
-     "render": "library/preview/BBIA/Last Blush/LB_03.webp",
-     "render_sm": "library/preview/BBIA/Last Blush/LB_03_sm.webp"
+     "glb_mb": 1.04,
+     "thumb": "library/web/BBIA/Last Blush/LB_03.png"
     },
     {
      "code": "04",
@@ -836,9 +794,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Blush/LB_04.glb",
-     "glb_mb": 0.24,
-     "render": "library/preview/BBIA/Last Blush/LB_04.webp",
-     "render_sm": "library/preview/BBIA/Last Blush/LB_04_sm.webp"
+     "glb_mb": 1.04,
+     "thumb": "library/web/BBIA/Last Blush/LB_04.png"
     },
     {
      "code": "05",
@@ -853,9 +810,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Blush/LB_05.glb",
-     "glb_mb": 0.25,
-     "render": "library/preview/BBIA/Last Blush/LB_05.webp",
-     "render_sm": "library/preview/BBIA/Last Blush/LB_05_sm.webp"
+     "glb_mb": 1.04,
+     "thumb": "library/web/BBIA/Last Blush/LB_05.png"
     },
     {
      "code": "06",
@@ -870,9 +826,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Blush/LB_06.glb",
-     "glb_mb": 0.25,
-     "render": "library/preview/BBIA/Last Blush/LB_06.webp",
-     "render_sm": "library/preview/BBIA/Last Blush/LB_06_sm.webp"
+     "glb_mb": 1.04,
+     "thumb": "library/web/BBIA/Last Blush/LB_06.png"
     },
     {
      "code": "07",
@@ -887,9 +842,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Blush/LB_07.glb",
-     "glb_mb": 0.25,
-     "render": "library/preview/BBIA/Last Blush/LB_07.webp",
-     "render_sm": "library/preview/BBIA/Last Blush/LB_07_sm.webp"
+     "glb_mb": 1.04,
+     "thumb": "library/web/BBIA/Last Blush/LB_07.png"
     },
     {
      "code": "08",
@@ -904,9 +858,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Blush/LB_08.glb",
-     "glb_mb": 0.24,
-     "render": "library/preview/BBIA/Last Blush/LB_08.webp",
-     "render_sm": "library/preview/BBIA/Last Blush/LB_08_sm.webp"
+     "glb_mb": 1.04,
+     "thumb": "library/web/BBIA/Last Blush/LB_08.png"
     },
     {
      "code": "09",
@@ -921,9 +874,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Blush/LB_09.glb",
-     "glb_mb": 0.25,
-     "render": "library/preview/BBIA/Last Blush/LB_09.webp",
-     "render_sm": "library/preview/BBIA/Last Blush/LB_09_sm.webp"
+     "glb_mb": 1.04,
+     "thumb": "library/web/BBIA/Last Blush/LB_09.png"
     },
     {
      "code": "10",
@@ -938,9 +890,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Blush/LB_10.glb",
-     "glb_mb": 0.24,
-     "render": "library/preview/BBIA/Last Blush/LB_10.webp",
-     "render_sm": "library/preview/BBIA/Last Blush/LB_10_sm.webp"
+     "glb_mb": 1.04,
+     "thumb": "library/web/BBIA/Last Blush/LB_10.png"
     },
     {
      "code": "11",
@@ -955,9 +906,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Blush/LB_11.glb",
-     "glb_mb": 0.24,
-     "render": "library/preview/BBIA/Last Blush/LB_11.webp",
-     "render_sm": "library/preview/BBIA/Last Blush/LB_11_sm.webp"
+     "glb_mb": 1.03,
+     "thumb": "library/web/BBIA/Last Blush/LB_11.png"
     },
     {
      "code": "12",
@@ -972,9 +922,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Blush/LB_12.glb",
-     "glb_mb": 0.24,
-     "render": "library/preview/BBIA/Last Blush/LB_12.webp",
-     "render_sm": "library/preview/BBIA/Last Blush/LB_12_sm.webp"
+     "glb_mb": 1.04,
+     "thumb": "library/web/BBIA/Last Blush/LB_12.png"
     },
     {
      "code": "13",
@@ -989,9 +938,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Blush/LB_13.glb",
-     "glb_mb": 0.24,
-     "render": "library/preview/BBIA/Last Blush/LB_13.webp",
-     "render_sm": "library/preview/BBIA/Last Blush/LB_13_sm.webp"
+     "glb_mb": 1.03,
+     "thumb": "library/web/BBIA/Last Blush/LB_13.png"
     },
     {
      "code": "14",
@@ -1006,9 +954,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Blush/LB_14.glb",
-     "glb_mb": 0.24,
-     "render": "library/preview/BBIA/Last Blush/LB_14.webp",
-     "render_sm": "library/preview/BBIA/Last Blush/LB_14_sm.webp"
+     "glb_mb": 1.04,
+     "thumb": "library/web/BBIA/Last Blush/LB_14.png"
     },
     {
      "code": "15",
@@ -1023,9 +970,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Blush/LB_15.glb",
-     "glb_mb": 0.24,
-     "render": "library/preview/BBIA/Last Blush/LB_15.webp",
-     "render_sm": "library/preview/BBIA/Last Blush/LB_15_sm.webp"
+     "glb_mb": 1.04,
+     "thumb": "library/web/BBIA/Last Blush/LB_15.png"
     }
    ]
   },
@@ -1041,7 +987,7 @@
    "blend": "library/blend/BBIA/BBIA Aegyosal Pencil.blend",
    "blend_mb": 1.9,
    "shade_count": 7,
-   "icon": "library/icon/BBIA/Aegyosal Pencil/AP_01.png",
+   "icon": "library/web/BBIA/Aegyosal Pencil/AP_01.png",
    "shades": [
     {
      "code": "01",
@@ -1058,8 +1004,7 @@
      ],
      "glb": "library/web/BBIA/Aegyosal Pencil/AP_01.glb",
      "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Aegyosal Pencil/AP_01.webp",
-     "render_sm": "library/preview/BBIA/Aegyosal Pencil/AP_01_sm.webp"
+     "thumb": "library/web/BBIA/Aegyosal Pencil/AP_01.png"
     },
     {
      "code": "02",
@@ -1076,8 +1021,7 @@
      ],
      "glb": "library/web/BBIA/Aegyosal Pencil/AP_02.glb",
      "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Aegyosal Pencil/AP_02.webp",
-     "render_sm": "library/preview/BBIA/Aegyosal Pencil/AP_02_sm.webp"
+     "thumb": "library/web/BBIA/Aegyosal Pencil/AP_02.png"
     },
     {
      "code": "03",
@@ -1094,8 +1038,7 @@
      ],
      "glb": "library/web/BBIA/Aegyosal Pencil/AP_03.glb",
      "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Aegyosal Pencil/AP_03.webp",
-     "render_sm": "library/preview/BBIA/Aegyosal Pencil/AP_03_sm.webp"
+     "thumb": "library/web/BBIA/Aegyosal Pencil/AP_03.png"
     },
     {
      "code": "04",
@@ -1112,8 +1055,7 @@
      ],
      "glb": "library/web/BBIA/Aegyosal Pencil/AP_04.glb",
      "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Aegyosal Pencil/AP_04.webp",
-     "render_sm": "library/preview/BBIA/Aegyosal Pencil/AP_04_sm.webp"
+     "thumb": "library/web/BBIA/Aegyosal Pencil/AP_04.png"
     },
     {
      "code": "05",
@@ -1130,8 +1072,7 @@
      ],
      "glb": "library/web/BBIA/Aegyosal Pencil/AP_05.glb",
      "glb_mb": 0.19,
-     "render": "library/preview/BBIA/Aegyosal Pencil/AP_05.webp",
-     "render_sm": "library/preview/BBIA/Aegyosal Pencil/AP_05_sm.webp"
+     "thumb": "library/web/BBIA/Aegyosal Pencil/AP_05.png"
     },
     {
      "code": "06",
@@ -1148,8 +1089,7 @@
      ],
      "glb": "library/web/BBIA/Aegyosal Pencil/AP_06.glb",
      "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Aegyosal Pencil/AP_06.webp",
-     "render_sm": "library/preview/BBIA/Aegyosal Pencil/AP_06_sm.webp"
+     "thumb": "library/web/BBIA/Aegyosal Pencil/AP_06.png"
     },
     {
      "code": "07",
@@ -1166,8 +1106,7 @@
      ],
      "glb": "library/web/BBIA/Aegyosal Pencil/AP_07.glb",
      "glb_mb": 0.19,
-     "render": "library/preview/BBIA/Aegyosal Pencil/AP_07.webp",
-     "render_sm": "library/preview/BBIA/Aegyosal Pencil/AP_07_sm.webp"
+     "thumb": "library/web/BBIA/Aegyosal Pencil/AP_07.png"
     }
    ]
   },
@@ -1183,7 +1122,7 @@
    "blend": "library/blend/BBIA/BBIA Eye & Cheek Primer Balm.blend",
    "blend_mb": 2,
    "shade_count": 7,
-   "icon": "library/icon/BBIA/Eye & Cheek Primer Balm/PB_01.png",
+   "icon": "library/web/BBIA/Eye & Cheek Primer Balm/PB_01.png",
    "shades": [
     {
      "code": "01",
@@ -1194,11 +1133,12 @@
       44,
       33.4
      ],
-     "clips": [],
+     "clips": [
+      "Cap_Open"
+     ],
      "glb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_01.glb",
-     "glb_mb": 0.27,
-     "render": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_01.webp",
-     "render_sm": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_01_sm.webp"
+     "glb_mb": 0.31,
+     "thumb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_01.png"
     },
     {
      "code": "02",
@@ -1209,11 +1149,12 @@
       44,
       33.4
      ],
-     "clips": [],
+     "clips": [
+      "Cap_Open"
+     ],
      "glb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_02.glb",
-     "glb_mb": 0.27,
-     "render": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_02.webp",
-     "render_sm": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_02_sm.webp"
+     "glb_mb": 0.31,
+     "thumb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_02.png"
     },
     {
      "code": "03",
@@ -1224,11 +1165,12 @@
       44,
       33.4
      ],
-     "clips": [],
+     "clips": [
+      "Cap_Open"
+     ],
      "glb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_03.glb",
-     "glb_mb": 0.27,
-     "render": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_03.webp",
-     "render_sm": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_03_sm.webp"
+     "glb_mb": 0.31,
+     "thumb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_03.png"
     },
     {
      "code": "04",
@@ -1239,11 +1181,12 @@
       44,
       33.4
      ],
-     "clips": [],
+     "clips": [
+      "Cap_Open"
+     ],
      "glb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_04.glb",
-     "glb_mb": 0.27,
-     "render": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_04.webp",
-     "render_sm": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_04_sm.webp"
+     "glb_mb": 0.31,
+     "thumb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_04.png"
     },
     {
      "code": "05",
@@ -1254,11 +1197,12 @@
       44,
       33.4
      ],
-     "clips": [],
+     "clips": [
+      "Cap_Open"
+     ],
      "glb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_05.glb",
-     "glb_mb": 0.27,
-     "render": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_05.webp",
-     "render_sm": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_05_sm.webp"
+     "glb_mb": 0.31,
+     "thumb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_05.png"
     },
     {
      "code": "06",
@@ -1269,11 +1213,12 @@
       44,
       33.4
      ],
-     "clips": [],
+     "clips": [
+      "Cap_Open"
+     ],
      "glb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_06.glb",
-     "glb_mb": 0.27,
-     "render": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_06.webp",
-     "render_sm": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_06_sm.webp"
+     "glb_mb": 0.31,
+     "thumb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_06.png"
     },
     {
      "code": "07",
@@ -1284,11 +1229,12 @@
       44,
       33.4
      ],
-     "clips": [],
+     "clips": [
+      "Cap_Open"
+     ],
      "glb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_07.glb",
-     "glb_mb": 0.27,
-     "render": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_07.webp",
-     "render_sm": "library/preview/BBIA/Eye & Cheek Primer Balm/PB_07_sm.webp"
+     "glb_mb": 0.31,
+     "thumb": "library/web/BBIA/Eye & Cheek Primer Balm/PB_07.png"
     }
    ]
   },
@@ -1304,7 +1250,7 @@
    "blend": "library/blend/BBIA/BBIA Last Auto Gel Eyeliner.blend",
    "blend_mb": 7.1,
    "shade_count": 27,
-   "icon": "library/icon/BBIA/Last Auto Gel Eyeliner/LAGE_01.png",
+   "icon": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_01.png",
    "shades": [
     {
      "code": "01",
@@ -1321,9 +1267,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_01.glb",
-     "glb_mb": 0.46,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_01.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_01_sm.webp"
+     "glb_mb": 1.03,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_01.png"
     },
     {
      "code": "02",
@@ -1340,9 +1285,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_02.glb",
-     "glb_mb": 0.47,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_02.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_02_sm.webp"
+     "glb_mb": 1.05,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_02.png"
     },
     {
      "code": "03",
@@ -1359,9 +1303,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_03.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_03.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_03_sm.webp"
+     "glb_mb": 1.09,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_03.png"
     },
     {
      "code": "04",
@@ -1378,9 +1321,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_04.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_04.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_04_sm.webp"
+     "glb_mb": 1.1,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_04.png"
     },
     {
      "code": "05",
@@ -1397,9 +1339,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_05.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_05.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_05_sm.webp"
+     "glb_mb": 1.1,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_05.png"
     },
     {
      "code": "06",
@@ -1416,9 +1357,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_06.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_06.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_06_sm.webp"
+     "glb_mb": 1.1,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_06.png"
     },
     {
      "code": "07",
@@ -1435,9 +1375,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_07.glb",
-     "glb_mb": 0.47,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_07.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_07_sm.webp"
+     "glb_mb": 1.08,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_07.png"
     },
     {
      "code": "08",
@@ -1454,9 +1393,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_08.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_08.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_08_sm.webp"
+     "glb_mb": 1.01,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_08.png"
     },
     {
      "code": "09",
@@ -1473,9 +1411,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_09.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_09.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_09_sm.webp"
+     "glb_mb": 1.08,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_09.png"
     },
     {
      "code": "10",
@@ -1492,9 +1429,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_10.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_10.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_10_sm.webp"
+     "glb_mb": 1.06,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_10.png"
     },
     {
      "code": "11",
@@ -1511,9 +1447,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_11.glb",
-     "glb_mb": 0.47,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_11.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_11_sm.webp"
+     "glb_mb": 1,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_11.png"
     },
     {
      "code": "12",
@@ -1530,9 +1465,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_12.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_12.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_12_sm.webp"
+     "glb_mb": 1.05,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_12.png"
     },
     {
      "code": "13",
@@ -1549,9 +1483,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_13.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_13.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_13_sm.webp"
+     "glb_mb": 1.04,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_13.png"
     },
     {
      "code": "14",
@@ -1568,9 +1501,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_14.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_14.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_14_sm.webp"
+     "glb_mb": 1.05,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_14.png"
     },
     {
      "code": "15",
@@ -1587,9 +1519,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_15.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_15.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_15_sm.webp"
+     "glb_mb": 1.03,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_15.png"
     },
     {
      "code": "16",
@@ -1606,9 +1537,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_16.glb",
-     "glb_mb": 0.47,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_16.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_16_sm.webp"
+     "glb_mb": 1.01,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_16.png"
     },
     {
      "code": "17",
@@ -1625,9 +1555,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_17.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_17.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_17_sm.webp"
+     "glb_mb": 1.02,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_17.png"
     },
     {
      "code": "18",
@@ -1644,9 +1573,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_18.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_18.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_18_sm.webp"
+     "glb_mb": 1.05,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_18.png"
     },
     {
      "code": "19",
@@ -1663,9 +1591,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_19.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_19.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_19_sm.webp"
+     "glb_mb": 1.06,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_19.png"
     },
     {
      "code": "20",
@@ -1682,9 +1609,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_20.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_20.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_20_sm.webp"
+     "glb_mb": 1.06,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_20.png"
     },
     {
      "code": "21",
@@ -1701,9 +1627,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_21.glb",
-     "glb_mb": 0.47,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_21.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_21_sm.webp"
+     "glb_mb": 1.05,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_21.png"
     },
     {
      "code": "22",
@@ -1720,9 +1645,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_22.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_22.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_22_sm.webp"
+     "glb_mb": 1.05,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_22.png"
     },
     {
      "code": "23",
@@ -1739,9 +1663,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_23.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_23.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_23_sm.webp"
+     "glb_mb": 1.03,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_23.png"
     },
     {
      "code": "24",
@@ -1758,9 +1681,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_24.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_24.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_24_sm.webp"
+     "glb_mb": 1.06,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_24.png"
     },
     {
      "code": "25",
@@ -1777,9 +1699,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_25.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_25.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_25_sm.webp"
+     "glb_mb": 1.04,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_25.png"
     },
     {
      "code": "26",
@@ -1796,9 +1717,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_26.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_26.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_26_sm.webp"
+     "glb_mb": 1.06,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_26.png"
     },
     {
      "code": "27",
@@ -1815,9 +1735,8 @@
       "EndCap_Open"
      ],
      "glb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_27.glb",
-     "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_27.webp",
-     "render_sm": "library/preview/BBIA/Last Auto Gel Eyeliner/LAGE_27_sm.webp"
+     "glb_mb": 1.05,
+     "thumb": "library/web/BBIA/Last Auto Gel Eyeliner/LAGE_27.png"
     }
    ]
   },
@@ -1833,7 +1752,7 @@
    "blend": "library/blend/BBIA/BBIA Last Eye Palette.blend",
    "blend_mb": 1.9,
    "shade_count": 5,
-   "icon": "library/icon/BBIA/Last Eye Palette/LEP_01.png",
+   "icon": "library/web/BBIA/Last Eye Palette/LEP_01.png",
    "shades": [
     {
      "code": "01",
@@ -1848,9 +1767,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Eye Palette/LEP_01.glb",
-     "glb_mb": 0.39,
-     "render": "library/preview/BBIA/Last Eye Palette/LEP_01.webp",
-     "render_sm": "library/preview/BBIA/Last Eye Palette/LEP_01_sm.webp"
+     "glb_mb": 0.37,
+     "thumb": "library/web/BBIA/Last Eye Palette/LEP_01.png"
     },
     {
      "code": "02",
@@ -1865,9 +1783,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Eye Palette/LEP_02.glb",
-     "glb_mb": 0.37,
-     "render": "library/preview/BBIA/Last Eye Palette/LEP_02.webp",
-     "render_sm": "library/preview/BBIA/Last Eye Palette/LEP_02_sm.webp"
+     "glb_mb": 0.36,
+     "thumb": "library/web/BBIA/Last Eye Palette/LEP_02.png"
     },
     {
      "code": "03",
@@ -1882,9 +1799,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Eye Palette/LEP_03.glb",
-     "glb_mb": 0.35,
-     "render": "library/preview/BBIA/Last Eye Palette/LEP_03.webp",
-     "render_sm": "library/preview/BBIA/Last Eye Palette/LEP_03_sm.webp"
+     "glb_mb": 0.33,
+     "thumb": "library/web/BBIA/Last Eye Palette/LEP_03.png"
     },
     {
      "code": "04",
@@ -1899,9 +1815,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Eye Palette/LEP_04.glb",
-     "glb_mb": 0.51,
-     "render": "library/preview/BBIA/Last Eye Palette/LEP_04.webp",
-     "render_sm": "library/preview/BBIA/Last Eye Palette/LEP_04_sm.webp"
+     "glb_mb": 0.63,
+     "thumb": "library/web/BBIA/Last Eye Palette/LEP_04.png"
     },
     {
      "code": "05",
@@ -1916,9 +1831,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Last Eye Palette/LEP_05.glb",
-     "glb_mb": 0.5,
-     "render": "library/preview/BBIA/Last Eye Palette/LEP_05.webp",
-     "render_sm": "library/preview/BBIA/Last Eye Palette/LEP_05_sm.webp"
+     "glb_mb": 0.64,
+     "thumb": "library/web/BBIA/Last Eye Palette/LEP_05.png"
     }
    ]
   },
@@ -1934,7 +1848,7 @@
    "blend": "library/blend/BBIA/BBIA Never Die Mascara.blend",
    "blend_mb": 1.5,
    "shade_count": 2,
-   "icon": "library/icon/BBIA/Never Die Mascara/NDM_01.png",
+   "icon": "library/web/BBIA/Never Die Mascara/NDM_01.png",
    "shades": [
     {
      "code": "01",
@@ -1950,8 +1864,7 @@
      ],
      "glb": "library/web/BBIA/Never Die Mascara/NDM_01.glb",
      "glb_mb": 0.4,
-     "render": "library/preview/BBIA/Never Die Mascara/NDM_01.webp",
-     "render_sm": "library/preview/BBIA/Never Die Mascara/NDM_01_sm.webp"
+     "thumb": "library/web/BBIA/Never Die Mascara/NDM_01.png"
     },
     {
      "code": "02",
@@ -1967,8 +1880,7 @@
      ],
      "glb": "library/web/BBIA/Never Die Mascara/NDM_02.glb",
      "glb_mb": 0.41,
-     "render": "library/preview/BBIA/Never Die Mascara/NDM_02.webp",
-     "render_sm": "library/preview/BBIA/Never Die Mascara/NDM_02_sm.webp"
+     "thumb": "library/web/BBIA/Never Die Mascara/NDM_02.png"
     }
    ]
   },
@@ -1984,7 +1896,7 @@
    "blend": "library/blend/BBIA/BBIA Never Die Mascara Extreme.blend",
    "blend_mb": 1.5,
    "shade_count": 2,
-   "icon": "library/icon/BBIA/Never Die Mascara Extreme/NDME_01.png",
+   "icon": "library/web/BBIA/Never Die Mascara Extreme/NDME_01.png",
    "shades": [
     {
      "code": "01",
@@ -2000,8 +1912,7 @@
      ],
      "glb": "library/web/BBIA/Never Die Mascara Extreme/NDME_01.glb",
      "glb_mb": 0.41,
-     "render": "library/preview/BBIA/Never Die Mascara Extreme/NDME_01.webp",
-     "render_sm": "library/preview/BBIA/Never Die Mascara Extreme/NDME_01_sm.webp"
+     "thumb": "library/web/BBIA/Never Die Mascara Extreme/NDME_01.png"
     },
     {
      "code": "02",
@@ -2017,8 +1928,7 @@
      ],
      "glb": "library/web/BBIA/Never Die Mascara Extreme/NDME_02.glb",
      "glb_mb": 0.41,
-     "render": "library/preview/BBIA/Never Die Mascara Extreme/NDME_02.webp",
-     "render_sm": "library/preview/BBIA/Never Die Mascara Extreme/NDME_02_sm.webp"
+     "thumb": "library/web/BBIA/Never Die Mascara Extreme/NDME_02.png"
     }
    ]
   },
@@ -2034,7 +1944,7 @@
    "blend": "library/blend/BBIA/BBIA Never Die Mascara Slim.blend",
    "blend_mb": 1.7,
    "shade_count": 3,
-   "icon": "library/icon/BBIA/Never Die Mascara Slim/NDMS_01.png",
+   "icon": "library/web/BBIA/Never Die Mascara Slim/NDMS_01.png",
    "shades": [
     {
      "code": "01",
@@ -2050,8 +1960,7 @@
      ],
      "glb": "library/web/BBIA/Never Die Mascara Slim/NDMS_01.glb",
      "glb_mb": 0.49,
-     "render": "library/preview/BBIA/Never Die Mascara Slim/NDMS_01.webp",
-     "render_sm": "library/preview/BBIA/Never Die Mascara Slim/NDMS_01_sm.webp"
+     "thumb": "library/web/BBIA/Never Die Mascara Slim/NDMS_01.png"
     },
     {
      "code": "02",
@@ -2067,8 +1976,7 @@
      ],
      "glb": "library/web/BBIA/Never Die Mascara Slim/NDMS_02.glb",
      "glb_mb": 0.49,
-     "render": "library/preview/BBIA/Never Die Mascara Slim/NDMS_02.webp",
-     "render_sm": "library/preview/BBIA/Never Die Mascara Slim/NDMS_02_sm.webp"
+     "thumb": "library/web/BBIA/Never Die Mascara Slim/NDMS_02.png"
     },
     {
      "code": "03",
@@ -2084,8 +1992,7 @@
      ],
      "glb": "library/web/BBIA/Never Die Mascara Slim/NDMS_03.glb",
      "glb_mb": 0.49,
-     "render": "library/preview/BBIA/Never Die Mascara Slim/NDMS_03.webp",
-     "render_sm": "library/preview/BBIA/Never Die Mascara Slim/NDMS_03_sm.webp"
+     "thumb": "library/web/BBIA/Never Die Mascara Slim/NDMS_03.png"
     }
    ]
   },
@@ -2101,7 +2008,7 @@
    "blend": "library/blend/BBIA/BBIA Nudy Slim Eyeliner.blend",
    "blend_mb": 2.4,
    "shade_count": 9,
-   "icon": "library/icon/BBIA/Nudy Slim Eyeliner/NSE_01.png",
+   "icon": "library/web/BBIA/Nudy Slim Eyeliner/NSE_01.png",
    "shades": [
     {
      "code": "01",
@@ -2118,8 +2025,7 @@
      ],
      "glb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_01.glb",
      "glb_mb": 0.27,
-     "render": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_01.webp",
-     "render_sm": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_01_sm.webp"
+     "thumb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_01.png"
     },
     {
      "code": "02",
@@ -2136,8 +2042,7 @@
      ],
      "glb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_02.glb",
      "glb_mb": 0.27,
-     "render": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_02.webp",
-     "render_sm": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_02_sm.webp"
+     "thumb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_02.png"
     },
     {
      "code": "03",
@@ -2154,8 +2059,7 @@
      ],
      "glb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_03.glb",
      "glb_mb": 0.27,
-     "render": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_03.webp",
-     "render_sm": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_03_sm.webp"
+     "thumb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_03.png"
     },
     {
      "code": "04",
@@ -2172,8 +2076,7 @@
      ],
      "glb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_04.glb",
      "glb_mb": 0.27,
-     "render": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_04.webp",
-     "render_sm": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_04_sm.webp"
+     "thumb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_04.png"
     },
     {
      "code": "05",
@@ -2190,8 +2093,7 @@
      ],
      "glb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_05.glb",
      "glb_mb": 0.27,
-     "render": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_05.webp",
-     "render_sm": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_05_sm.webp"
+     "thumb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_05.png"
     },
     {
      "code": "06",
@@ -2208,8 +2110,7 @@
      ],
      "glb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_06.glb",
      "glb_mb": 0.27,
-     "render": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_06.webp",
-     "render_sm": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_06_sm.webp"
+     "thumb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_06.png"
     },
     {
      "code": "07",
@@ -2226,8 +2127,7 @@
      ],
      "glb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_07.glb",
      "glb_mb": 0.27,
-     "render": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_07.webp",
-     "render_sm": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_07_sm.webp"
+     "thumb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_07.png"
     },
     {
      "code": "08",
@@ -2244,8 +2144,7 @@
      ],
      "glb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_08.glb",
      "glb_mb": 0.27,
-     "render": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_08.webp",
-     "render_sm": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_08_sm.webp"
+     "thumb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_08.png"
     },
     {
      "code": "09",
@@ -2262,8 +2161,7 @@
      ],
      "glb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_09.glb",
      "glb_mb": 0.27,
-     "render": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_09.webp",
-     "render_sm": "library/preview/BBIA/Nudy Slim Eyeliner/NSE_09_sm.webp"
+     "thumb": "library/web/BBIA/Nudy Slim Eyeliner/NSE_09.png"
     }
    ]
   },
@@ -2279,7 +2177,7 @@
    "blend": "library/blend/BBIA/BBIA Ready To Wear Eye Palette.blend",
    "blend_mb": 2.5,
    "shade_count": 10,
-   "icon": "library/icon/BBIA/Ready To Wear Eye Palette/RTWEP_01.png",
+   "icon": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_01.png",
    "shades": [
     {
      "code": "01",
@@ -2294,9 +2192,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_01.glb",
-     "glb_mb": 0.45,
-     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_01.webp",
-     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_01_sm.webp"
+     "glb_mb": 0.78,
+     "thumb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_01.png"
     },
     {
      "code": "02",
@@ -2311,9 +2208,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_02.glb",
-     "glb_mb": 0.44,
-     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_02.webp",
-     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_02_sm.webp"
+     "glb_mb": 0.77,
+     "thumb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_02.png"
     },
     {
      "code": "03",
@@ -2328,9 +2224,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_03.glb",
-     "glb_mb": 0.45,
-     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_03.webp",
-     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_03_sm.webp"
+     "glb_mb": 0.78,
+     "thumb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_03.png"
     },
     {
      "code": "04",
@@ -2345,9 +2240,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_04.glb",
-     "glb_mb": 0.45,
-     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_04.webp",
-     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_04_sm.webp"
+     "glb_mb": 0.78,
+     "thumb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_04.png"
     },
     {
      "code": "05",
@@ -2362,9 +2256,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_05.glb",
-     "glb_mb": 0.45,
-     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_05.webp",
-     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_05_sm.webp"
+     "glb_mb": 0.78,
+     "thumb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_05.png"
     },
     {
      "code": "06",
@@ -2379,9 +2272,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_06.glb",
-     "glb_mb": 0.42,
-     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_06.webp",
-     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_06_sm.webp"
+     "glb_mb": 0.74,
+     "thumb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_06.png"
     },
     {
      "code": "07",
@@ -2396,9 +2288,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_07.glb",
-     "glb_mb": 0.42,
-     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_07.webp",
-     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_07_sm.webp"
+     "glb_mb": 0.74,
+     "thumb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_07.png"
     },
     {
      "code": "08",
@@ -2413,9 +2304,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_08.glb",
-     "glb_mb": 0.41,
-     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_08.webp",
-     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_08_sm.webp"
+     "glb_mb": 0.73,
+     "thumb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_08.png"
     },
     {
      "code": "10",
@@ -2430,9 +2320,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_10.glb",
-     "glb_mb": 0.42,
-     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_10.webp",
-     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_10_sm.webp"
+     "glb_mb": 0.74,
+     "thumb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_10.png"
     },
     {
      "code": "11",
@@ -2447,9 +2336,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_11.glb",
-     "glb_mb": 0.45,
-     "render": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_11.webp",
-     "render_sm": "library/preview/BBIA/Ready To Wear Eye Palette/RTWEP_11_sm.webp"
+     "glb_mb": 0.78,
+     "thumb": "library/web/BBIA/Ready To Wear Eye Palette/RTWEP_11.png"
     }
    ]
   },
@@ -2463,9 +2351,9 @@
    "status": "approved",
    "slug": "bbia/glow-tint",
    "blend": "library/blend/BBIA/BBIA Glow Tint.blend",
-   "blend_mb": 30.2,
+   "blend_mb": 30.9,
    "shade_count": 26,
-   "icon": "library/icon/BBIA/Glow Tint/GLT_00.png",
+   "icon": "library/web/BBIA/Glow Tint/GLT_00.png",
    "shades": [
     {
      "code": "00",
@@ -2480,9 +2368,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_00.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_00.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_00_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_00.png"
     },
     {
      "code": "01",
@@ -2497,9 +2384,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_01.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_01.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_01_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_01.png"
     },
     {
      "code": "02",
@@ -2514,9 +2400,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_02.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_02.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_02_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_02.png"
     },
     {
      "code": "03",
@@ -2531,9 +2416,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_03.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_03.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_03_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_03.png"
     },
     {
      "code": "04",
@@ -2548,9 +2432,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_04.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_04.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_04_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_04.png"
     },
     {
      "code": "05",
@@ -2565,9 +2448,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_05.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_05.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_05_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_05.png"
     },
     {
      "code": "11",
@@ -2582,9 +2464,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_11.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_11.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_11_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_11.png"
     },
     {
      "code": "12",
@@ -2599,9 +2480,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_12.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_12.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_12_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_12.png"
     },
     {
      "code": "13",
@@ -2616,9 +2496,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_13.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_13.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_13_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_13.png"
     },
     {
      "code": "14",
@@ -2633,9 +2512,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_14.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_14.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_14_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_14.png"
     },
     {
      "code": "15",
@@ -2650,9 +2528,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_15.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_15.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_15_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_15.png"
     },
     {
      "code": "16",
@@ -2667,9 +2544,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_16.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_16.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_16_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_16.png"
     },
     {
      "code": "17",
@@ -2684,9 +2560,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_17.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_17.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_17_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_17.png"
     },
     {
      "code": "18",
@@ -2701,9 +2576,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_18.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_18.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_18_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_18.png"
     },
     {
      "code": "19",
@@ -2718,9 +2592,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_19.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_19.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_19_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_19.png"
     },
     {
      "code": "20",
@@ -2735,9 +2608,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_20.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_20.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_20_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_20.png"
     },
     {
      "code": "21",
@@ -2752,9 +2624,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_21.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_21.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_21_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_21.png"
     },
     {
      "code": "22",
@@ -2769,9 +2640,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_22.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_22.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_22_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_22.png"
     },
     {
      "code": "23",
@@ -2786,9 +2656,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_23.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_23.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_23_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_23.png"
     },
     {
      "code": "24",
@@ -2803,9 +2672,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_24.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_24.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_24_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_24.png"
     },
     {
      "code": "25",
@@ -2820,9 +2688,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_25.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_25.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_25_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_25.png"
     },
     {
      "code": "26",
@@ -2837,9 +2704,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_26.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_26.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_26_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_26.png"
     },
     {
      "code": "27",
@@ -2854,9 +2720,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_27.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_27.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_27_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_27.png"
     },
     {
      "code": "28",
@@ -2871,9 +2736,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_28.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_28.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_28_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_28.png"
     },
     {
      "code": "29",
@@ -2888,9 +2752,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_29.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_29.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_29_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_29.png"
     },
     {
      "code": "30",
@@ -2905,9 +2768,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_30.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Glow Tint/GLT_30.webp",
-     "render_sm": "library/preview/BBIA/Glow Tint/GLT_30_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Glow Tint/GLT_30.png"
     }
    ]
   },
@@ -2921,9 +2783,9 @@
    "status": "open",
    "slug": "bbia/last-velvet-lip-tint-black-edition",
    "blend": "library/blend/BBIA/BBIA Last Velvet Lip Tint Black Edition.blend",
-   "blend_mb": 26,
+   "blend_mb": 33.2,
    "shade_count": 10,
-   "icon": "library/icon/BBIA/Last Velvet Lip Tint Black Edition/LVB_01.png",
+   "icon": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_01.png",
    "shades": [
     {
      "code": "01",
@@ -2938,9 +2800,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_01.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_01.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_01_sm.webp"
+     "glb_mb": 0.86,
+     "thumb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_01.png"
     },
     {
      "code": "02",
@@ -2955,9 +2816,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_02.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_02.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_02_sm.webp"
+     "glb_mb": 0.86,
+     "thumb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_02.png"
     },
     {
      "code": "04",
@@ -2972,9 +2832,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_04.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_04.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_04_sm.webp"
+     "glb_mb": 0.86,
+     "thumb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_04.png"
     },
     {
      "code": "12",
@@ -2989,9 +2848,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_12.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_12.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_12_sm.webp"
+     "glb_mb": 0.86,
+     "thumb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_12.png"
     },
     {
      "code": "14",
@@ -3006,9 +2864,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_14.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_14.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_14_sm.webp"
+     "glb_mb": 0.86,
+     "thumb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_14.png"
     },
     {
      "code": "15",
@@ -3023,9 +2880,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_15.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_15.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_15_sm.webp"
+     "glb_mb": 0.86,
+     "thumb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_15.png"
     },
     {
      "code": "23",
@@ -3040,9 +2896,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_23.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_23.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_23_sm.webp"
+     "glb_mb": 0.86,
+     "thumb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_23.png"
     },
     {
      "code": "24",
@@ -3057,9 +2912,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_24.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_24.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_24_sm.webp"
+     "glb_mb": 0.86,
+     "thumb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_24.png"
     },
     {
      "code": "25",
@@ -3074,9 +2928,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_25.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_25.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_25_sm.webp"
+     "glb_mb": 0.86,
+     "thumb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_25.png"
     },
     {
      "code": "39",
@@ -3091,9 +2944,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_39.glb",
-     "glb_mb": 0.14,
-     "render": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_39.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Lip Tint Black Edition/LVB_39_sm.webp"
+     "glb_mb": 0.86,
+     "thumb": "library/web/BBIA/Last Velvet Lip Tint Black Edition/LVB_39.png"
     }
    ]
   },
@@ -3107,9 +2959,9 @@
    "status": "approved",
    "slug": "bbia/last-velvet-tint",
    "blend": "library/blend/BBIA/BBIA Last Velvet Tint.blend",
-   "blend_mb": 30.2,
+   "blend_mb": 46.4,
    "shade_count": 32,
-   "icon": "library/icon/BBIA/Last Velvet Tint/LVT_V01.png",
+   "icon": "library/web/BBIA/Last Velvet Tint/LVT_V01.png",
    "shades": [
     {
      "code": "V01",
@@ -3124,9 +2976,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V01.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V01.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V01_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V01.png"
     },
     {
      "code": "V02",
@@ -3141,9 +2992,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V02.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V02.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V02_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V02.png"
     },
     {
      "code": "V03",
@@ -3158,9 +3008,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V03.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V03.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V03_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V03.png"
     },
     {
      "code": "V04",
@@ -3175,9 +3024,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V04.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V04.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V04_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V04.png"
     },
     {
      "code": "V05",
@@ -3192,9 +3040,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V05.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V05.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V05_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V05.png"
     },
     {
      "code": "V11",
@@ -3209,9 +3056,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V11.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V11.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V11_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V11.png"
     },
     {
      "code": "V12",
@@ -3226,9 +3072,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V12.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V12.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V12_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V12.png"
     },
     {
      "code": "V13",
@@ -3243,9 +3088,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V13.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V13.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V13_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V13.png"
     },
     {
      "code": "V14",
@@ -3260,9 +3104,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V14.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V14.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V14_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V14.png"
     },
     {
      "code": "V16",
@@ -3277,9 +3120,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V16.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V16.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V16_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V16.png"
     },
     {
      "code": "V17",
@@ -3294,9 +3136,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V17.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V17.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V17_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V17.png"
     },
     {
      "code": "V18",
@@ -3311,9 +3152,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V18.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V18.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V18_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V18.png"
     },
     {
      "code": "V21",
@@ -3328,9 +3168,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V21.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V21.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V21_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V21.png"
     },
     {
      "code": "V23",
@@ -3345,9 +3184,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V23.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V23.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V23_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V23.png"
     },
     {
      "code": "V24",
@@ -3362,9 +3200,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V24.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V24.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V24_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V24.png"
     },
     {
      "code": "V25",
@@ -3379,9 +3216,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V25.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V25.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V25_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V25.png"
     },
     {
      "code": "V36",
@@ -3396,9 +3232,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V36.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V36.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V36_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V36.png"
     },
     {
      "code": "V39",
@@ -3413,9 +3248,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V39.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V39.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V39_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V39.png"
     },
     {
      "code": "V40",
@@ -3430,9 +3264,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V40.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V40.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V40_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V40.png"
     },
     {
      "code": "V41",
@@ -3447,9 +3280,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V41.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V41.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V41_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V41.png"
     },
     {
      "code": "V42",
@@ -3464,9 +3296,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V42.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V42.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V42_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V42.png"
     },
     {
      "code": "V43",
@@ -3481,9 +3312,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V43.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V43.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V43_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V43.png"
     },
     {
      "code": "V47",
@@ -3498,9 +3328,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V47.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V47.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V47_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V47.png"
     },
     {
      "code": "V48",
@@ -3515,9 +3344,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V48.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V48.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V48_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V48.png"
     },
     {
      "code": "V49",
@@ -3532,9 +3360,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V49.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V49.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V49_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V49.png"
     },
     {
      "code": "V50",
@@ -3549,9 +3376,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V50.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V50.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V50_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V50.png"
     },
     {
      "code": "V51",
@@ -3566,9 +3392,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V51.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V51.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V51_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V51.png"
     },
     {
      "code": "V52",
@@ -3583,9 +3408,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V52.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V52.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V52_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V52.png"
     },
     {
      "code": "V53",
@@ -3600,9 +3424,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V53.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V53.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V53_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V53.png"
     },
     {
      "code": "V54",
@@ -3617,9 +3440,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V54.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V54.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V54_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V54.png"
     },
     {
      "code": "V55",
@@ -3634,9 +3456,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V55.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V55.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V55_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V55.png"
     },
     {
      "code": "V56",
@@ -3651,9 +3472,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Last Velvet Tint/LVT_V56.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Last Velvet Tint/LVT_V56.webp",
-     "render_sm": "library/preview/BBIA/Last Velvet Tint/LVT_V56_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/BBIA/Last Velvet Tint/LVT_V56.png"
     }
    ]
   },
@@ -3669,7 +3489,7 @@
    "blend": "library/blend/BBIA/BBIA Lip Oil Balm.blend",
    "blend_mb": 2.9,
    "shade_count": 1,
-   "icon": "library/icon/BBIA/Lip Oil Balm/LOB_01.png",
+   "icon": "library/web/BBIA/Lip Oil Balm/LOB_01.png",
    "shades": [
     {
      "code": "01",
@@ -3685,9 +3505,8 @@
       "InnerLid_Open"
      ],
      "glb": "library/web/BBIA/Lip Oil Balm/LOB_01.glb",
-     "glb_mb": 0.45,
-     "render": "library/preview/BBIA/Lip Oil Balm/LOB_01.webp",
-     "render_sm": "library/preview/BBIA/Lip Oil Balm/LOB_01_sm.webp"
+     "glb_mb": 0.53,
+     "thumb": "library/web/BBIA/Lip Oil Balm/LOB_01.png"
     }
    ]
   },
@@ -3703,7 +3522,7 @@
    "blend": "library/blend/BBIA/BBIA Lip Oil Essence.blend",
    "blend_mb": 3.8,
    "shade_count": 2,
-   "icon": "library/icon/BBIA/Lip Oil Essence/LOE_01.png",
+   "icon": "library/web/BBIA/Lip Oil Essence/LOE_01.png",
    "shades": [
     {
      "code": "01",
@@ -3718,9 +3537,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Lip Oil Essence/LOE_01.glb",
-     "glb_mb": 0.55,
-     "render": "library/preview/BBIA/Lip Oil Essence/LOE_01.webp",
-     "render_sm": "library/preview/BBIA/Lip Oil Essence/LOE_01_sm.webp"
+     "glb_mb": 0.58,
+     "thumb": "library/web/BBIA/Lip Oil Essence/LOE_01.png"
     },
     {
      "code": "02",
@@ -3735,9 +3553,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Lip Oil Essence/LOE_02.glb",
-     "glb_mb": 0.55,
-     "render": "library/preview/BBIA/Lip Oil Essence/LOE_02.webp",
-     "render_sm": "library/preview/BBIA/Lip Oil Essence/LOE_02_sm.webp"
+     "glb_mb": 0.57,
+     "thumb": "library/web/BBIA/Lip Oil Essence/LOE_02.png"
     }
    ]
   },
@@ -3751,9 +3568,9 @@
    "status": "approved",
    "slug": "bbia/lucky-shine-tint",
    "blend": "library/blend/BBIA/BBIA Lucky Shine Tint.blend",
-   "blend_mb": 29.6,
+   "blend_mb": 29.9,
    "shade_count": 8,
-   "icon": "library/icon/BBIA/Lucky Shine Tint/LST_01.png",
+   "icon": "library/web/BBIA/Lucky Shine Tint/LST_01.png",
    "shades": [
     {
      "code": "01",
@@ -3768,9 +3585,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Lucky Shine Tint/LST_01.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Lucky Shine Tint/LST_01.webp",
-     "render_sm": "library/preview/BBIA/Lucky Shine Tint/LST_01_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Lucky Shine Tint/LST_01.png"
     },
     {
      "code": "02",
@@ -3785,9 +3601,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Lucky Shine Tint/LST_02.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Lucky Shine Tint/LST_02.webp",
-     "render_sm": "library/preview/BBIA/Lucky Shine Tint/LST_02_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Lucky Shine Tint/LST_02.png"
     },
     {
      "code": "03",
@@ -3802,9 +3617,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Lucky Shine Tint/LST_03.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Lucky Shine Tint/LST_03.webp",
-     "render_sm": "library/preview/BBIA/Lucky Shine Tint/LST_03_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Lucky Shine Tint/LST_03.png"
     },
     {
      "code": "04",
@@ -3819,9 +3633,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Lucky Shine Tint/LST_04.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Lucky Shine Tint/LST_04.webp",
-     "render_sm": "library/preview/BBIA/Lucky Shine Tint/LST_04_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Lucky Shine Tint/LST_04.png"
     },
     {
      "code": "05",
@@ -3836,9 +3649,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Lucky Shine Tint/LST_05.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Lucky Shine Tint/LST_05.webp",
-     "render_sm": "library/preview/BBIA/Lucky Shine Tint/LST_05_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Lucky Shine Tint/LST_05.png"
     },
     {
      "code": "06",
@@ -3853,9 +3665,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Lucky Shine Tint/LST_06.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Lucky Shine Tint/LST_06.webp",
-     "render_sm": "library/preview/BBIA/Lucky Shine Tint/LST_06_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Lucky Shine Tint/LST_06.png"
     },
     {
      "code": "07",
@@ -3870,9 +3681,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Lucky Shine Tint/LST_07.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Lucky Shine Tint/LST_07.webp",
-     "render_sm": "library/preview/BBIA/Lucky Shine Tint/LST_07_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Lucky Shine Tint/LST_07.png"
     },
     {
      "code": "08",
@@ -3887,9 +3697,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Lucky Shine Tint/LST_08.glb",
-     "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Lucky Shine Tint/LST_08.webp",
-     "render_sm": "library/preview/BBIA/Lucky Shine Tint/LST_08_sm.webp"
+     "glb_mb": 0.23,
+     "thumb": "library/web/BBIA/Lucky Shine Tint/LST_08.png"
     }
    ]
   },
@@ -3905,7 +3714,7 @@
    "blend": "library/blend/BBIA/BBIA Nudy Lip Pencil.blend",
    "blend_mb": 1,
    "shade_count": 7,
-   "icon": "library/icon/BBIA/Nudy Lip Pencil/NP_01.png",
+   "icon": "library/web/BBIA/Nudy Lip Pencil/NP_01.png",
    "shades": [
     {
      "code": "01",
@@ -3922,8 +3731,7 @@
      ],
      "glb": "library/web/BBIA/Nudy Lip Pencil/NP_01.glb",
      "glb_mb": 0.19,
-     "render": "library/preview/BBIA/Nudy Lip Pencil/NP_01.webp",
-     "render_sm": "library/preview/BBIA/Nudy Lip Pencil/NP_01_sm.webp"
+     "thumb": "library/web/BBIA/Nudy Lip Pencil/NP_01.png"
     },
     {
      "code": "02",
@@ -3940,8 +3748,7 @@
      ],
      "glb": "library/web/BBIA/Nudy Lip Pencil/NP_02.glb",
      "glb_mb": 0.2,
-     "render": "library/preview/BBIA/Nudy Lip Pencil/NP_02.webp",
-     "render_sm": "library/preview/BBIA/Nudy Lip Pencil/NP_02_sm.webp"
+     "thumb": "library/web/BBIA/Nudy Lip Pencil/NP_02.png"
     },
     {
      "code": "03",
@@ -3958,8 +3765,7 @@
      ],
      "glb": "library/web/BBIA/Nudy Lip Pencil/NP_03.glb",
      "glb_mb": 0.19,
-     "render": "library/preview/BBIA/Nudy Lip Pencil/NP_03.webp",
-     "render_sm": "library/preview/BBIA/Nudy Lip Pencil/NP_03_sm.webp"
+     "thumb": "library/web/BBIA/Nudy Lip Pencil/NP_03.png"
     },
     {
      "code": "04",
@@ -3976,8 +3782,7 @@
      ],
      "glb": "library/web/BBIA/Nudy Lip Pencil/NP_04.glb",
      "glb_mb": 0.19,
-     "render": "library/preview/BBIA/Nudy Lip Pencil/NP_04.webp",
-     "render_sm": "library/preview/BBIA/Nudy Lip Pencil/NP_04_sm.webp"
+     "thumb": "library/web/BBIA/Nudy Lip Pencil/NP_04.png"
     },
     {
      "code": "05",
@@ -3994,8 +3799,7 @@
      ],
      "glb": "library/web/BBIA/Nudy Lip Pencil/NP_05.glb",
      "glb_mb": 0.19,
-     "render": "library/preview/BBIA/Nudy Lip Pencil/NP_05.webp",
-     "render_sm": "library/preview/BBIA/Nudy Lip Pencil/NP_05_sm.webp"
+     "thumb": "library/web/BBIA/Nudy Lip Pencil/NP_05.png"
     },
     {
      "code": "06",
@@ -4012,8 +3816,7 @@
      ],
      "glb": "library/web/BBIA/Nudy Lip Pencil/NP_06.glb",
      "glb_mb": 0.19,
-     "render": "library/preview/BBIA/Nudy Lip Pencil/NP_06.webp",
-     "render_sm": "library/preview/BBIA/Nudy Lip Pencil/NP_06_sm.webp"
+     "thumb": "library/web/BBIA/Nudy Lip Pencil/NP_06.png"
     },
     {
      "code": "07",
@@ -4030,8 +3833,7 @@
      ],
      "glb": "library/web/BBIA/Nudy Lip Pencil/NP_07.glb",
      "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Nudy Lip Pencil/NP_07.webp",
-     "render_sm": "library/preview/BBIA/Nudy Lip Pencil/NP_07_sm.webp"
+     "thumb": "library/web/BBIA/Nudy Lip Pencil/NP_07.png"
     }
    ]
   },
@@ -4045,9 +3847,9 @@
    "status": "approved",
    "slug": "bbia/over-glaze",
    "blend": "library/blend/BBIA/BBIA Over Glaze.blend",
-   "blend_mb": 29.8,
+   "blend_mb": 30.6,
    "shade_count": 22,
-   "icon": "library/icon/BBIA/Over Glaze/OGT_01.png",
+   "icon": "library/web/BBIA/Over Glaze/OGT_01.png",
    "shades": [
     {
      "code": "01",
@@ -4062,9 +3864,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_01.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_01.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_01_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_01.png"
     },
     {
      "code": "02",
@@ -4079,9 +3880,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_02.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_02.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_02_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_02.png"
     },
     {
      "code": "03",
@@ -4096,9 +3896,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_03.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_03.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_03_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_03.png"
     },
     {
      "code": "04",
@@ -4113,9 +3912,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_04.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_04.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_04_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_04.png"
     },
     {
      "code": "05",
@@ -4130,9 +3928,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_05.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_05.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_05_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_05.png"
     },
     {
      "code": "06",
@@ -4147,9 +3944,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_06.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_06.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_06_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_06.png"
     },
     {
      "code": "07",
@@ -4164,9 +3960,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_07.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_07.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_07_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_07.png"
     },
     {
      "code": "08",
@@ -4181,9 +3976,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_08.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_08.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_08_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_08.png"
     },
     {
      "code": "09",
@@ -4198,9 +3992,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_09.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_09.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_09_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_09.png"
     },
     {
      "code": "10",
@@ -4215,9 +4008,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_10.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_10.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_10_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_10.png"
     },
     {
      "code": "11",
@@ -4232,9 +4024,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_11.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_11.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_11_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_11.png"
     },
     {
      "code": "12",
@@ -4249,9 +4040,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_12.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_12.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_12_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_12.png"
     },
     {
      "code": "13",
@@ -4266,9 +4056,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_13.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_13.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_13_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_13.png"
     },
     {
      "code": "14",
@@ -4283,9 +4072,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_14.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_14.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_14_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_14.png"
     },
     {
      "code": "15",
@@ -4300,9 +4088,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_15.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_15.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_15_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_15.png"
     },
     {
      "code": "16",
@@ -4317,9 +4104,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_16.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_16.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_16_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_16.png"
     },
     {
      "code": "17",
@@ -4334,9 +4120,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_17.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_17.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_17_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_17.png"
     },
     {
      "code": "19",
@@ -4351,9 +4136,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_19.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_19.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_19_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_19.png"
     },
     {
      "code": "20",
@@ -4368,9 +4152,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_20.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_20.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_20_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_20.png"
     },
     {
      "code": "21",
@@ -4385,9 +4168,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_21.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_21.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_21_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_21.png"
     },
     {
      "code": "22",
@@ -4402,9 +4184,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_22.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_22.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_22_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_22.png"
     },
     {
      "code": "23",
@@ -4419,9 +4200,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Over Glaze/OGT_23.glb",
-     "glb_mb": 0.18,
-     "render": "library/preview/BBIA/Over Glaze/OGT_23.webp",
-     "render_sm": "library/preview/BBIA/Over Glaze/OGT_23_sm.webp"
+     "glb_mb": 0.24,
+     "thumb": "library/web/BBIA/Over Glaze/OGT_23.png"
     }
    ]
   },
@@ -4437,7 +4217,7 @@
    "blend": "library/blend/BBIA/BBIA Ready To Wear Water Lipstick.blend",
    "blend_mb": 2.7,
    "shade_count": 5,
-   "icon": "library/icon/BBIA/Ready To Wear Water Lipstick/RWWL_01.png",
+   "icon": "library/web/BBIA/Ready To Wear Water Lipstick/RWWL_01.png",
    "shades": [
     {
      "code": "01",
@@ -4454,8 +4234,7 @@
      ],
      "glb": "library/web/BBIA/Ready To Wear Water Lipstick/RWWL_01.glb",
      "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_01.webp",
-     "render_sm": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_01_sm.webp"
+     "thumb": "library/web/BBIA/Ready To Wear Water Lipstick/RWWL_01.png"
     },
     {
      "code": "02",
@@ -4472,8 +4251,7 @@
      ],
      "glb": "library/web/BBIA/Ready To Wear Water Lipstick/RWWL_02.glb",
      "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_02.webp",
-     "render_sm": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_02_sm.webp"
+     "thumb": "library/web/BBIA/Ready To Wear Water Lipstick/RWWL_02.png"
     },
     {
      "code": "03",
@@ -4490,8 +4268,7 @@
      ],
      "glb": "library/web/BBIA/Ready To Wear Water Lipstick/RWWL_03.glb",
      "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_03.webp",
-     "render_sm": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_03_sm.webp"
+     "thumb": "library/web/BBIA/Ready To Wear Water Lipstick/RWWL_03.png"
     },
     {
      "code": "04",
@@ -4508,8 +4285,7 @@
      ],
      "glb": "library/web/BBIA/Ready To Wear Water Lipstick/RWWL_04.glb",
      "glb_mb": 0.48,
-     "render": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_04.webp",
-     "render_sm": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_04_sm.webp"
+     "thumb": "library/web/BBIA/Ready To Wear Water Lipstick/RWWL_04.png"
     },
     {
      "code": "05",
@@ -4526,8 +4302,7 @@
      ],
      "glb": "library/web/BBIA/Ready To Wear Water Lipstick/RWWL_05.glb",
      "glb_mb": 0.47,
-     "render": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_05.webp",
-     "render_sm": "library/preview/BBIA/Ready To Wear Water Lipstick/RWWL_05_sm.webp"
+     "thumb": "library/web/BBIA/Ready To Wear Water Lipstick/RWWL_05.png"
     }
    ]
   },
@@ -4543,7 +4318,7 @@
    "blend": "library/blend/hince/hince Cover Master Pink Cushion.blend",
    "blend_mb": 2.5,
    "shade_count": 5,
-   "icon": "library/icon/hince/Cover Master Pink Cushion/CMP_15.png",
+   "icon": "library/web/hince/Cover Master Pink Cushion/CMP_15.png",
    "shades": [
     {
      "code": "15",
@@ -4561,8 +4336,7 @@
      ],
      "glb": "library/web/hince/Cover Master Pink Cushion/CMP_15.glb",
      "glb_mb": 1.02,
-     "render": "library/preview/hince/Cover Master Pink Cushion/CMP_15.webp",
-     "render_sm": "library/preview/hince/Cover Master Pink Cushion/CMP_15_sm.webp"
+     "thumb": "library/web/hince/Cover Master Pink Cushion/CMP_15.png"
     },
     {
      "code": "17",
@@ -4580,8 +4354,7 @@
      ],
      "glb": "library/web/hince/Cover Master Pink Cushion/CMP_17.glb",
      "glb_mb": 1.02,
-     "render": "library/preview/hince/Cover Master Pink Cushion/CMP_17.webp",
-     "render_sm": "library/preview/hince/Cover Master Pink Cushion/CMP_17_sm.webp"
+     "thumb": "library/web/hince/Cover Master Pink Cushion/CMP_17.png"
     },
     {
      "code": "21",
@@ -4599,8 +4372,7 @@
      ],
      "glb": "library/web/hince/Cover Master Pink Cushion/CMP_21.glb",
      "glb_mb": 1.02,
-     "render": "library/preview/hince/Cover Master Pink Cushion/CMP_21.webp",
-     "render_sm": "library/preview/hince/Cover Master Pink Cushion/CMP_21_sm.webp"
+     "thumb": "library/web/hince/Cover Master Pink Cushion/CMP_21.png"
     },
     {
      "code": "22",
@@ -4618,8 +4390,7 @@
      ],
      "glb": "library/web/hince/Cover Master Pink Cushion/CMP_22.glb",
      "glb_mb": 1.01,
-     "render": "library/preview/hince/Cover Master Pink Cushion/CMP_22.webp",
-     "render_sm": "library/preview/hince/Cover Master Pink Cushion/CMP_22_sm.webp"
+     "thumb": "library/web/hince/Cover Master Pink Cushion/CMP_22.png"
     },
     {
      "code": "23",
@@ -4637,8 +4408,7 @@
      ],
      "glb": "library/web/hince/Cover Master Pink Cushion/CMP_23.glb",
      "glb_mb": 1.01,
-     "render": "library/preview/hince/Cover Master Pink Cushion/CMP_23.webp",
-     "render_sm": "library/preview/hince/Cover Master Pink Cushion/CMP_23_sm.webp"
+     "thumb": "library/web/hince/Cover Master Pink Cushion/CMP_23.png"
     }
    ]
   },
@@ -4654,7 +4424,7 @@
    "blend": "library/blend/hince/hince Nu Glow White Cushion.blend",
    "blend_mb": 2.5,
    "shade_count": 6,
-   "icon": "library/icon/hince/Nu Glow White Cushion/NGC_15.png",
+   "icon": "library/web/hince/Nu Glow White Cushion/NGC_15.png",
    "shades": [
     {
      "code": "15",
@@ -4666,12 +4436,13 @@
       26.1
      ],
      "clips": [
-      "Lid_Open"
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
      ],
      "glb": "library/web/hince/Nu Glow White Cushion/NGC_15.glb",
-     "glb_mb": 1,
-     "render": "library/preview/hince/Nu Glow White Cushion/NGC_15.webp",
-     "render_sm": "library/preview/hince/Nu Glow White Cushion/NGC_15_sm.webp"
+     "glb_mb": 0.97,
+     "thumb": "library/web/hince/Nu Glow White Cushion/NGC_15.png"
     },
     {
      "code": "17",
@@ -4683,12 +4454,13 @@
       26.1
      ],
      "clips": [
-      "Lid_Open"
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
      ],
      "glb": "library/web/hince/Nu Glow White Cushion/NGC_17.glb",
-     "glb_mb": 1,
-     "render": "library/preview/hince/Nu Glow White Cushion/NGC_17.webp",
-     "render_sm": "library/preview/hince/Nu Glow White Cushion/NGC_17_sm.webp"
+     "glb_mb": 0.97,
+     "thumb": "library/web/hince/Nu Glow White Cushion/NGC_17.png"
     },
     {
      "code": "21",
@@ -4700,12 +4472,13 @@
       26.1
      ],
      "clips": [
-      "Lid_Open"
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
      ],
      "glb": "library/web/hince/Nu Glow White Cushion/NGC_21.glb",
-     "glb_mb": 1.01,
-     "render": "library/preview/hince/Nu Glow White Cushion/NGC_21.webp",
-     "render_sm": "library/preview/hince/Nu Glow White Cushion/NGC_21_sm.webp"
+     "glb_mb": 0.98,
+     "thumb": "library/web/hince/Nu Glow White Cushion/NGC_21.png"
     },
     {
      "code": "21H",
@@ -4717,12 +4490,13 @@
       26.1
      ],
      "clips": [
-      "Lid_Open"
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
      ],
      "glb": "library/web/hince/Nu Glow White Cushion/NGC_21H.glb",
-     "glb_mb": 1.3,
-     "render": "library/preview/hince/Nu Glow White Cushion/NGC_21H.webp",
-     "render_sm": "library/preview/hince/Nu Glow White Cushion/NGC_21H_sm.webp"
+     "glb_mb": 2.32,
+     "thumb": "library/web/hince/Nu Glow White Cushion/NGC_21H.png"
     },
     {
      "code": "22",
@@ -4734,12 +4508,13 @@
       26.1
      ],
      "clips": [
-      "Lid_Open"
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
      ],
      "glb": "library/web/hince/Nu Glow White Cushion/NGC_22.glb",
-     "glb_mb": 1.01,
-     "render": "library/preview/hince/Nu Glow White Cushion/NGC_22.webp",
-     "render_sm": "library/preview/hince/Nu Glow White Cushion/NGC_22_sm.webp"
+     "glb_mb": 0.97,
+     "thumb": "library/web/hince/Nu Glow White Cushion/NGC_22.png"
     },
     {
      "code": "23",
@@ -4751,12 +4526,13 @@
       26.1
      ],
      "clips": [
-      "Lid_Open"
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
      ],
      "glb": "library/web/hince/Nu Glow White Cushion/NGC_23.glb",
-     "glb_mb": 1,
-     "render": "library/preview/hince/Nu Glow White Cushion/NGC_23.webp",
-     "render_sm": "library/preview/hince/Nu Glow White Cushion/NGC_23_sm.webp"
+     "glb_mb": 0.97,
+     "thumb": "library/web/hince/Nu Glow White Cushion/NGC_23.png"
     }
    ]
   },
@@ -4772,7 +4548,7 @@
    "blend": "library/blend/hince/hince Nu Glow White Cushion Mini.blend",
    "blend_mb": 3.1,
    "shade_count": 5,
-   "icon": "library/icon/hince/Nu Glow White Cushion Mini/NGCM_15.png",
+   "icon": "library/web/hince/Nu Glow White Cushion Mini/NGCM_15.png",
    "shades": [
     {
      "code": "15",
@@ -4790,8 +4566,7 @@
      ],
      "glb": "library/web/hince/Nu Glow White Cushion Mini/NGCM_15.glb",
      "glb_mb": 0.54,
-     "render": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_15.webp",
-     "render_sm": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_15_sm.webp"
+     "thumb": "library/web/hince/Nu Glow White Cushion Mini/NGCM_15.png"
     },
     {
      "code": "17",
@@ -4809,8 +4584,7 @@
      ],
      "glb": "library/web/hince/Nu Glow White Cushion Mini/NGCM_17.glb",
      "glb_mb": 0.54,
-     "render": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_17.webp",
-     "render_sm": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_17_sm.webp"
+     "thumb": "library/web/hince/Nu Glow White Cushion Mini/NGCM_17.png"
     },
     {
      "code": "21",
@@ -4828,8 +4602,7 @@
      ],
      "glb": "library/web/hince/Nu Glow White Cushion Mini/NGCM_21.glb",
      "glb_mb": 0.54,
-     "render": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_21.webp",
-     "render_sm": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_21_sm.webp"
+     "thumb": "library/web/hince/Nu Glow White Cushion Mini/NGCM_21.png"
     },
     {
      "code": "22",
@@ -4847,8 +4620,7 @@
      ],
      "glb": "library/web/hince/Nu Glow White Cushion Mini/NGCM_22.glb",
      "glb_mb": 0.54,
-     "render": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_22.webp",
-     "render_sm": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_22_sm.webp"
+     "thumb": "library/web/hince/Nu Glow White Cushion Mini/NGCM_22.png"
     },
     {
      "code": "23",
@@ -4866,8 +4638,7 @@
      ],
      "glb": "library/web/hince/Nu Glow White Cushion Mini/NGCM_23.glb",
      "glb_mb": 0.54,
-     "render": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_23.webp",
-     "render_sm": "library/preview/hince/Nu Glow White Cushion Mini/NGCM_23_sm.webp"
+     "thumb": "library/web/hince/Nu Glow White Cushion Mini/NGCM_23.png"
     }
    ]
   },
@@ -4883,7 +4654,7 @@
    "blend": "library/blend/hince/hince Second Skin Airy Powder.blend",
    "blend_mb": 11.3,
    "shade_count": 2,
-   "icon": "library/icon/hince/Second Skin Airy Powder/SSAP_AP001.png",
+   "icon": "library/web/hince/Second Skin Airy Powder/SSAP_AP001.png",
    "shades": [
     {
      "code": "AP001",
@@ -4900,9 +4671,8 @@
       "RefillLid_Open"
      ],
      "glb": "library/web/hince/Second Skin Airy Powder/SSAP_AP001.glb",
-     "glb_mb": 3.17,
-     "render": "library/preview/hince/Second Skin Airy Powder/SSAP_AP001.webp",
-     "render_sm": "library/preview/hince/Second Skin Airy Powder/SSAP_AP001_sm.webp"
+     "glb_mb": 1.8,
+     "thumb": "library/web/hince/Second Skin Airy Powder/SSAP_AP001.png"
     },
     {
      "code": "AP002",
@@ -4919,9 +4689,8 @@
       "RefillLid_Open"
      ],
      "glb": "library/web/hince/Second Skin Airy Powder/SSAP_AP002.glb",
-     "glb_mb": 3.17,
-     "render": "library/preview/hince/Second Skin Airy Powder/SSAP_AP002.webp",
-     "render_sm": "library/preview/hince/Second Skin Airy Powder/SSAP_AP002_sm.webp"
+     "glb_mb": 1.81,
+     "thumb": "library/web/hince/Second Skin Airy Powder/SSAP_AP002.png"
     }
    ]
   },
@@ -4937,7 +4706,7 @@
    "blend": "library/blend/hince/hince Second Skin Glow Cushion.blend",
    "blend_mb": 2.3,
    "shade_count": 4,
-   "icon": "library/icon/hince/Second Skin Glow Cushion/SSG_15.png",
+   "icon": "library/web/hince/Second Skin Glow Cushion/SSG_15.png",
    "shades": [
     {
      "code": "15",
@@ -4955,8 +4724,7 @@
      ],
      "glb": "library/web/hince/Second Skin Glow Cushion/SSG_15.glb",
      "glb_mb": 1.03,
-     "render": "library/preview/hince/Second Skin Glow Cushion/SSG_15.webp",
-     "render_sm": "library/preview/hince/Second Skin Glow Cushion/SSG_15_sm.webp"
+     "thumb": "library/web/hince/Second Skin Glow Cushion/SSG_15.png"
     },
     {
      "code": "17",
@@ -4974,8 +4742,7 @@
      ],
      "glb": "library/web/hince/Second Skin Glow Cushion/SSG_17.glb",
      "glb_mb": 1.05,
-     "render": "library/preview/hince/Second Skin Glow Cushion/SSG_17.webp",
-     "render_sm": "library/preview/hince/Second Skin Glow Cushion/SSG_17_sm.webp"
+     "thumb": "library/web/hince/Second Skin Glow Cushion/SSG_17.png"
     },
     {
      "code": "21",
@@ -4993,8 +4760,7 @@
      ],
      "glb": "library/web/hince/Second Skin Glow Cushion/SSG_21.glb",
      "glb_mb": 1.05,
-     "render": "library/preview/hince/Second Skin Glow Cushion/SSG_21.webp",
-     "render_sm": "library/preview/hince/Second Skin Glow Cushion/SSG_21_sm.webp"
+     "thumb": "library/web/hince/Second Skin Glow Cushion/SSG_21.png"
     },
     {
      "code": "23",
@@ -5012,8 +4778,7 @@
      ],
      "glb": "library/web/hince/Second Skin Glow Cushion/SSG_23.glb",
      "glb_mb": 1.04,
-     "render": "library/preview/hince/Second Skin Glow Cushion/SSG_23.webp",
-     "render_sm": "library/preview/hince/Second Skin Glow Cushion/SSG_23_sm.webp"
+     "thumb": "library/web/hince/Second Skin Glow Cushion/SSG_23.png"
     }
    ]
   },
@@ -5029,7 +4794,7 @@
    "blend": "library/blend/hince/hince Second Skin Mesh & Matte Cushion.blend",
    "blend_mb": 2.3,
    "shade_count": 4,
-   "icon": "library/icon/hince/Second Skin Mesh & Matte Cushion/SSM_15.png",
+   "icon": "library/web/hince/Second Skin Mesh & Matte Cushion/SSM_15.png",
    "shades": [
     {
      "code": "15",
@@ -5047,8 +4812,7 @@
      ],
      "glb": "library/web/hince/Second Skin Mesh & Matte Cushion/SSM_15.glb",
      "glb_mb": 0.88,
-     "render": "library/preview/hince/Second Skin Mesh & Matte Cushion/SSM_15.webp",
-     "render_sm": "library/preview/hince/Second Skin Mesh & Matte Cushion/SSM_15_sm.webp"
+     "thumb": "library/web/hince/Second Skin Mesh & Matte Cushion/SSM_15.png"
     },
     {
      "code": "17",
@@ -5066,8 +4830,7 @@
      ],
      "glb": "library/web/hince/Second Skin Mesh & Matte Cushion/SSM_17.glb",
      "glb_mb": 0.88,
-     "render": "library/preview/hince/Second Skin Mesh & Matte Cushion/SSM_17.webp",
-     "render_sm": "library/preview/hince/Second Skin Mesh & Matte Cushion/SSM_17_sm.webp"
+     "thumb": "library/web/hince/Second Skin Mesh & Matte Cushion/SSM_17.png"
     },
     {
      "code": "21",
@@ -5085,8 +4848,7 @@
      ],
      "glb": "library/web/hince/Second Skin Mesh & Matte Cushion/SSM_21.glb",
      "glb_mb": 0.87,
-     "render": "library/preview/hince/Second Skin Mesh & Matte Cushion/SSM_21.webp",
-     "render_sm": "library/preview/hince/Second Skin Mesh & Matte Cushion/SSM_21_sm.webp"
+     "thumb": "library/web/hince/Second Skin Mesh & Matte Cushion/SSM_21.png"
     },
     {
      "code": "23",
@@ -5104,8 +4866,7 @@
      ],
      "glb": "library/web/hince/Second Skin Mesh & Matte Cushion/SSM_23.glb",
      "glb_mb": 0.86,
-     "render": "library/preview/hince/Second Skin Mesh & Matte Cushion/SSM_23.webp",
-     "render_sm": "library/preview/hince/Second Skin Mesh & Matte Cushion/SSM_23_sm.webp"
+     "thumb": "library/web/hince/Second Skin Mesh & Matte Cushion/SSM_23.png"
     }
    ]
   },
@@ -5121,7 +4882,7 @@
    "blend": "library/blend/hince/hince Half-Moon Cheek.blend",
    "blend_mb": 4.1,
    "shade_count": 9,
-   "icon": "library/icon/hince/Half-Moon Cheek/HMC_01.png",
+   "icon": "library/web/hince/Half-Moon Cheek/HMC_01.png",
    "shades": [
     {
      "code": "01",
@@ -5136,9 +4897,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/hince/Half-Moon Cheek/HMC_01.glb",
-     "glb_mb": 0.33,
-     "render": "library/preview/hince/Half-Moon Cheek/HMC_01.webp",
-     "render_sm": "library/preview/hince/Half-Moon Cheek/HMC_01_sm.webp"
+     "glb_mb": 0.34,
+     "thumb": "library/web/hince/Half-Moon Cheek/HMC_01.png"
     },
     {
      "code": "02",
@@ -5153,9 +4913,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/hince/Half-Moon Cheek/HMC_02.glb",
-     "glb_mb": 0.33,
-     "render": "library/preview/hince/Half-Moon Cheek/HMC_02.webp",
-     "render_sm": "library/preview/hince/Half-Moon Cheek/HMC_02_sm.webp"
+     "glb_mb": 0.35,
+     "thumb": "library/web/hince/Half-Moon Cheek/HMC_02.png"
     },
     {
      "code": "03",
@@ -5170,9 +4929,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/hince/Half-Moon Cheek/HMC_03.glb",
-     "glb_mb": 0.34,
-     "render": "library/preview/hince/Half-Moon Cheek/HMC_03.webp",
-     "render_sm": "library/preview/hince/Half-Moon Cheek/HMC_03_sm.webp"
+     "glb_mb": 0.35,
+     "thumb": "library/web/hince/Half-Moon Cheek/HMC_03.png"
     },
     {
      "code": "04",
@@ -5187,9 +4945,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/hince/Half-Moon Cheek/HMC_04.glb",
-     "glb_mb": 0.33,
-     "render": "library/preview/hince/Half-Moon Cheek/HMC_04.webp",
-     "render_sm": "library/preview/hince/Half-Moon Cheek/HMC_04_sm.webp"
+     "glb_mb": 0.34,
+     "thumb": "library/web/hince/Half-Moon Cheek/HMC_04.png"
     },
     {
      "code": "05",
@@ -5204,9 +4961,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/hince/Half-Moon Cheek/HMC_05.glb",
-     "glb_mb": 0.34,
-     "render": "library/preview/hince/Half-Moon Cheek/HMC_05.webp",
-     "render_sm": "library/preview/hince/Half-Moon Cheek/HMC_05_sm.webp"
+     "glb_mb": 0.35,
+     "thumb": "library/web/hince/Half-Moon Cheek/HMC_05.png"
     },
     {
      "code": "06",
@@ -5221,9 +4977,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/hince/Half-Moon Cheek/HMC_06.glb",
-     "glb_mb": 0.34,
-     "render": "library/preview/hince/Half-Moon Cheek/HMC_06.webp",
-     "render_sm": "library/preview/hince/Half-Moon Cheek/HMC_06_sm.webp"
+     "glb_mb": 0.35,
+     "thumb": "library/web/hince/Half-Moon Cheek/HMC_06.png"
     },
     {
      "code": "07",
@@ -5238,9 +4993,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/hince/Half-Moon Cheek/HMC_07.glb",
-     "glb_mb": 0.33,
-     "render": "library/preview/hince/Half-Moon Cheek/HMC_07.webp",
-     "render_sm": "library/preview/hince/Half-Moon Cheek/HMC_07_sm.webp"
+     "glb_mb": 0.34,
+     "thumb": "library/web/hince/Half-Moon Cheek/HMC_07.png"
     },
     {
      "code": "08",
@@ -5255,9 +5009,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/hince/Half-Moon Cheek/HMC_08.glb",
-     "glb_mb": 0.33,
-     "render": "library/preview/hince/Half-Moon Cheek/HMC_08.webp",
-     "render_sm": "library/preview/hince/Half-Moon Cheek/HMC_08_sm.webp"
+     "glb_mb": 0.34,
+     "thumb": "library/web/hince/Half-Moon Cheek/HMC_08.png"
     },
     {
      "code": "09",
@@ -5272,9 +5025,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/hince/Half-Moon Cheek/HMC_09.glb",
-     "glb_mb": 0.33,
-     "render": "library/preview/hince/Half-Moon Cheek/HMC_09.webp",
-     "render_sm": "library/preview/hince/Half-Moon Cheek/HMC_09_sm.webp"
+     "glb_mb": 0.34,
+     "thumb": "library/web/hince/Half-Moon Cheek/HMC_09.png"
     }
    ]
   },
@@ -5290,7 +5042,7 @@
    "blend": "library/blend/hince/hince True Dimension Radiance Balm.blend",
    "blend_mb": 2.5,
    "shade_count": 12,
-   "icon": "library/icon/hince/True Dimension Radiance Balm/RB_01.png",
+   "icon": "library/web/hince/True Dimension Radiance Balm/RB_01.png",
    "shades": [
     {
      "code": "01",
@@ -5307,8 +5059,7 @@
      ],
      "glb": "library/web/hince/True Dimension Radiance Balm/RB_01.glb",
      "glb_mb": 0.18,
-     "render": "library/preview/hince/True Dimension Radiance Balm/RB_01.webp",
-     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_01_sm.webp"
+     "thumb": "library/web/hince/True Dimension Radiance Balm/RB_01.png"
     },
     {
      "code": "02",
@@ -5325,8 +5076,7 @@
      ],
      "glb": "library/web/hince/True Dimension Radiance Balm/RB_02.glb",
      "glb_mb": 0.18,
-     "render": "library/preview/hince/True Dimension Radiance Balm/RB_02.webp",
-     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_02_sm.webp"
+     "thumb": "library/web/hince/True Dimension Radiance Balm/RB_02.png"
     },
     {
      "code": "03",
@@ -5343,8 +5093,7 @@
      ],
      "glb": "library/web/hince/True Dimension Radiance Balm/RB_03.glb",
      "glb_mb": 0.19,
-     "render": "library/preview/hince/True Dimension Radiance Balm/RB_03.webp",
-     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_03_sm.webp"
+     "thumb": "library/web/hince/True Dimension Radiance Balm/RB_03.png"
     },
     {
      "code": "04",
@@ -5361,8 +5110,7 @@
      ],
      "glb": "library/web/hince/True Dimension Radiance Balm/RB_04.glb",
      "glb_mb": 0.19,
-     "render": "library/preview/hince/True Dimension Radiance Balm/RB_04.webp",
-     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_04_sm.webp"
+     "thumb": "library/web/hince/True Dimension Radiance Balm/RB_04.png"
     },
     {
      "code": "05",
@@ -5379,8 +5127,7 @@
      ],
      "glb": "library/web/hince/True Dimension Radiance Balm/RB_05.glb",
      "glb_mb": 0.18,
-     "render": "library/preview/hince/True Dimension Radiance Balm/RB_05.webp",
-     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_05_sm.webp"
+     "thumb": "library/web/hince/True Dimension Radiance Balm/RB_05.png"
     },
     {
      "code": "06",
@@ -5397,8 +5144,7 @@
      ],
      "glb": "library/web/hince/True Dimension Radiance Balm/RB_06.glb",
      "glb_mb": 0.19,
-     "render": "library/preview/hince/True Dimension Radiance Balm/RB_06.webp",
-     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_06_sm.webp"
+     "thumb": "library/web/hince/True Dimension Radiance Balm/RB_06.png"
     },
     {
      "code": "07",
@@ -5415,8 +5161,7 @@
      ],
      "glb": "library/web/hince/True Dimension Radiance Balm/RB_07.glb",
      "glb_mb": 0.19,
-     "render": "library/preview/hince/True Dimension Radiance Balm/RB_07.webp",
-     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_07_sm.webp"
+     "thumb": "library/web/hince/True Dimension Radiance Balm/RB_07.png"
     },
     {
      "code": "08",
@@ -5433,8 +5178,7 @@
      ],
      "glb": "library/web/hince/True Dimension Radiance Balm/RB_08.glb",
      "glb_mb": 0.18,
-     "render": "library/preview/hince/True Dimension Radiance Balm/RB_08.webp",
-     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_08_sm.webp"
+     "thumb": "library/web/hince/True Dimension Radiance Balm/RB_08.png"
     },
     {
      "code": "09",
@@ -5451,8 +5195,7 @@
      ],
      "glb": "library/web/hince/True Dimension Radiance Balm/RB_09.glb",
      "glb_mb": 0.19,
-     "render": "library/preview/hince/True Dimension Radiance Balm/RB_09.webp",
-     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_09_sm.webp"
+     "thumb": "library/web/hince/True Dimension Radiance Balm/RB_09.png"
     },
     {
      "code": "10",
@@ -5469,8 +5212,7 @@
      ],
      "glb": "library/web/hince/True Dimension Radiance Balm/RB_10.glb",
      "glb_mb": 0.19,
-     "render": "library/preview/hince/True Dimension Radiance Balm/RB_10.webp",
-     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_10_sm.webp"
+     "thumb": "library/web/hince/True Dimension Radiance Balm/RB_10.png"
     },
     {
      "code": "11",
@@ -5487,8 +5229,7 @@
      ],
      "glb": "library/web/hince/True Dimension Radiance Balm/RB_11.glb",
      "glb_mb": 0.19,
-     "render": "library/preview/hince/True Dimension Radiance Balm/RB_11.webp",
-     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_11_sm.webp"
+     "thumb": "library/web/hince/True Dimension Radiance Balm/RB_11.png"
     },
     {
      "code": "12",
@@ -5505,8 +5246,7 @@
      ],
      "glb": "library/web/hince/True Dimension Radiance Balm/RB_12.glb",
      "glb_mb": 0.19,
-     "render": "library/preview/hince/True Dimension Radiance Balm/RB_12.webp",
-     "render_sm": "library/preview/hince/True Dimension Radiance Balm/RB_12_sm.webp"
+     "thumb": "library/web/hince/True Dimension Radiance Balm/RB_12.png"
     }
    ]
   },
@@ -5522,7 +5262,7 @@
    "blend": "library/blend/hince/hince All-Round Eye Palette.blend",
    "blend_mb": 1.3,
    "shade_count": 5,
-   "icon": "library/icon/hince/All-Round Eye Palette/AREP_01.png",
+   "icon": "library/web/hince/All-Round Eye Palette/AREP_01.png",
    "shades": [
     {
      "code": "01",
@@ -5537,9 +5277,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/hince/All-Round Eye Palette/AREP_01.glb",
-     "glb_mb": 0.35,
-     "render": "library/preview/hince/All-Round Eye Palette/AREP_01.webp",
-     "render_sm": "library/preview/hince/All-Round Eye Palette/AREP_01_sm.webp"
+     "glb_mb": 0.33,
+     "thumb": "library/web/hince/All-Round Eye Palette/AREP_01.png"
     },
     {
      "code": "02",
@@ -5554,9 +5293,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/hince/All-Round Eye Palette/AREP_02.glb",
-     "glb_mb": 0.3,
-     "render": "library/preview/hince/All-Round Eye Palette/AREP_02.webp",
-     "render_sm": "library/preview/hince/All-Round Eye Palette/AREP_02_sm.webp"
+     "glb_mb": 0.29,
+     "thumb": "library/web/hince/All-Round Eye Palette/AREP_02.png"
     },
     {
      "code": "03",
@@ -5571,9 +5309,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/hince/All-Round Eye Palette/AREP_03.glb",
-     "glb_mb": 0.34,
-     "render": "library/preview/hince/All-Round Eye Palette/AREP_03.webp",
-     "render_sm": "library/preview/hince/All-Round Eye Palette/AREP_03_sm.webp"
+     "glb_mb": 0.32,
+     "thumb": "library/web/hince/All-Round Eye Palette/AREP_03.png"
     },
     {
      "code": "04",
@@ -5588,9 +5325,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/hince/All-Round Eye Palette/AREP_04.glb",
-     "glb_mb": 0.32,
-     "render": "library/preview/hince/All-Round Eye Palette/AREP_04.webp",
-     "render_sm": "library/preview/hince/All-Round Eye Palette/AREP_04_sm.webp"
+     "glb_mb": 0.29,
+     "thumb": "library/web/hince/All-Round Eye Palette/AREP_04.png"
     },
     {
      "code": "05",
@@ -5605,9 +5341,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/hince/All-Round Eye Palette/AREP_05.glb",
-     "glb_mb": 0.31,
-     "render": "library/preview/hince/All-Round Eye Palette/AREP_05.webp",
-     "render_sm": "library/preview/hince/All-Round Eye Palette/AREP_05_sm.webp"
+     "glb_mb": 0.29,
+     "thumb": "library/web/hince/All-Round Eye Palette/AREP_05.png"
     }
    ]
   },
@@ -5623,7 +5358,7 @@
    "blend": "library/blend/hince/hince Single Eyeshadow.blend",
    "blend_mb": 8.2,
    "shade_count": 5,
-   "icon": "library/icon/hince/Single Eyeshadow/SE_23.png",
+   "icon": "library/web/hince/Single Eyeshadow/SE_23.png",
    "shades": [
     {
      "code": "23",
@@ -5638,9 +5373,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/hince/Single Eyeshadow/SE_23.glb",
-     "glb_mb": 2,
-     "render": "library/preview/hince/Single Eyeshadow/SE_23.webp",
-     "render_sm": "library/preview/hince/Single Eyeshadow/SE_23_sm.webp"
+     "glb_mb": 1.05,
+     "thumb": "library/web/hince/Single Eyeshadow/SE_23.png"
     },
     {
      "code": "24",
@@ -5655,9 +5389,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/hince/Single Eyeshadow/SE_24.glb",
-     "glb_mb": 2.01,
-     "render": "library/preview/hince/Single Eyeshadow/SE_24.webp",
-     "render_sm": "library/preview/hince/Single Eyeshadow/SE_24_sm.webp"
+     "glb_mb": 1.06,
+     "thumb": "library/web/hince/Single Eyeshadow/SE_24.png"
     },
     {
      "code": "BV",
@@ -5672,9 +5405,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/hince/Single Eyeshadow/SE_BV.glb",
-     "glb_mb": 0.87,
-     "render": "library/preview/hince/Single Eyeshadow/SE_BV.webp",
-     "render_sm": "library/preview/hince/Single Eyeshadow/SE_BV_sm.webp"
+     "glb_mb": 1.58,
+     "thumb": "library/web/hince/Single Eyeshadow/SE_BV.png"
     },
     {
      "code": "CW",
@@ -5689,9 +5421,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/hince/Single Eyeshadow/SE_CW.glb",
-     "glb_mb": 0.91,
-     "render": "library/preview/hince/Single Eyeshadow/SE_CW.webp",
-     "render_sm": "library/preview/hince/Single Eyeshadow/SE_CW_sm.webp"
+     "glb_mb": 1.98,
+     "thumb": "library/web/hince/Single Eyeshadow/SE_CW.png"
     },
     {
      "code": "SV",
@@ -5706,9 +5437,8 @@
       "Lid_Open"
      ],
      "glb": "library/web/hince/Single Eyeshadow/SE_SV.glb",
-     "glb_mb": 0.87,
-     "render": "library/preview/hince/Single Eyeshadow/SE_SV.webp",
-     "render_sm": "library/preview/hince/Single Eyeshadow/SE_SV_sm.webp"
+     "glb_mb": 1.58,
+     "thumb": "library/web/hince/Single Eyeshadow/SE_SV.png"
     }
    ]
   },
@@ -5724,7 +5454,7 @@
    "blend": "library/blend/hince/hince Jam to Glide Lip Balm.blend",
    "blend_mb": 4.6,
    "shade_count": 9,
-   "icon": "library/icon/hince/Jam to Glide Lip Balm/JGL_00.png",
+   "icon": "library/web/hince/Jam to Glide Lip Balm/JGL_00.png",
    "shades": [
     {
      "code": "00",
@@ -5739,9 +5469,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Jam to Glide Lip Balm/JGL_00.glb",
-     "glb_mb": 0.55,
-     "render": "library/preview/hince/Jam to Glide Lip Balm/JGL_00.webp",
-     "render_sm": "library/preview/hince/Jam to Glide Lip Balm/JGL_00_sm.webp"
+     "glb_mb": 0.67,
+     "thumb": "library/web/hince/Jam to Glide Lip Balm/JGL_00.png"
     },
     {
      "code": "01",
@@ -5756,9 +5485,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Jam to Glide Lip Balm/JGL_01.glb",
-     "glb_mb": 0.57,
-     "render": "library/preview/hince/Jam to Glide Lip Balm/JGL_01.webp",
-     "render_sm": "library/preview/hince/Jam to Glide Lip Balm/JGL_01_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/hince/Jam to Glide Lip Balm/JGL_01.png"
     },
     {
      "code": "02",
@@ -5773,9 +5501,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Jam to Glide Lip Balm/JGL_02.glb",
-     "glb_mb": 0.58,
-     "render": "library/preview/hince/Jam to Glide Lip Balm/JGL_02.webp",
-     "render_sm": "library/preview/hince/Jam to Glide Lip Balm/JGL_02_sm.webp"
+     "glb_mb": 0.73,
+     "thumb": "library/web/hince/Jam to Glide Lip Balm/JGL_02.png"
     },
     {
      "code": "03",
@@ -5790,9 +5517,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Jam to Glide Lip Balm/JGL_03.glb",
-     "glb_mb": 0.57,
-     "render": "library/preview/hince/Jam to Glide Lip Balm/JGL_03.webp",
-     "render_sm": "library/preview/hince/Jam to Glide Lip Balm/JGL_03_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/hince/Jam to Glide Lip Balm/JGL_03.png"
     },
     {
      "code": "04",
@@ -5807,9 +5533,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Jam to Glide Lip Balm/JGL_04.glb",
-     "glb_mb": 0.58,
-     "render": "library/preview/hince/Jam to Glide Lip Balm/JGL_04.webp",
-     "render_sm": "library/preview/hince/Jam to Glide Lip Balm/JGL_04_sm.webp"
+     "glb_mb": 0.72,
+     "thumb": "library/web/hince/Jam to Glide Lip Balm/JGL_04.png"
     },
     {
      "code": "05",
@@ -5824,9 +5549,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Jam to Glide Lip Balm/JGL_05.glb",
-     "glb_mb": 0.57,
-     "render": "library/preview/hince/Jam to Glide Lip Balm/JGL_05.webp",
-     "render_sm": "library/preview/hince/Jam to Glide Lip Balm/JGL_05_sm.webp"
+     "glb_mb": 0.72,
+     "thumb": "library/web/hince/Jam to Glide Lip Balm/JGL_05.png"
     },
     {
      "code": "06",
@@ -5841,9 +5565,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Jam to Glide Lip Balm/JGL_06.glb",
-     "glb_mb": 0.56,
-     "render": "library/preview/hince/Jam to Glide Lip Balm/JGL_06.webp",
-     "render_sm": "library/preview/hince/Jam to Glide Lip Balm/JGL_06_sm.webp"
+     "glb_mb": 0.7,
+     "thumb": "library/web/hince/Jam to Glide Lip Balm/JGL_06.png"
     },
     {
      "code": "07",
@@ -5858,9 +5581,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Jam to Glide Lip Balm/JGL_07.glb",
-     "glb_mb": 0.58,
-     "render": "library/preview/hince/Jam to Glide Lip Balm/JGL_07.webp",
-     "render_sm": "library/preview/hince/Jam to Glide Lip Balm/JGL_07_sm.webp"
+     "glb_mb": 0.71,
+     "thumb": "library/web/hince/Jam to Glide Lip Balm/JGL_07.png"
     },
     {
      "code": "08",
@@ -5875,9 +5597,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Jam to Glide Lip Balm/JGL_08.glb",
-     "glb_mb": 0.6,
-     "render": "library/preview/hince/Jam to Glide Lip Balm/JGL_08.webp",
-     "render_sm": "library/preview/hince/Jam to Glide Lip Balm/JGL_08_sm.webp"
+     "glb_mb": 0.75,
+     "thumb": "library/web/hince/Jam to Glide Lip Balm/JGL_08.png"
     }
    ]
   },
@@ -5891,9 +5612,9 @@
    "status": "approved",
    "slug": "hince/mirror-dew-gloss",
    "blend": "library/blend/hince/hince Mirror Dew Gloss.blend",
-   "blend_mb": 21.4,
+   "blend_mb": 29.5,
    "shade_count": 10,
-   "icon": "library/icon/hince/Mirror Dew Gloss/MDG_01.png",
+   "icon": "library/web/hince/Mirror Dew Gloss/MDG_01.png",
    "shades": [
     {
      "code": "01",
@@ -5908,9 +5629,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Mirror Dew Gloss/MDG_01.glb",
-     "glb_mb": 2.28,
-     "render": "library/preview/hince/Mirror Dew Gloss/MDG_01.webp",
-     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_01_sm.webp"
+     "glb_mb": 1.94,
+     "thumb": "library/web/hince/Mirror Dew Gloss/MDG_01.png"
     },
     {
      "code": "02",
@@ -5925,9 +5645,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Mirror Dew Gloss/MDG_02.glb",
-     "glb_mb": 2.35,
-     "render": "library/preview/hince/Mirror Dew Gloss/MDG_02.webp",
-     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_02_sm.webp"
+     "glb_mb": 1.9,
+     "thumb": "library/web/hince/Mirror Dew Gloss/MDG_02.png"
     },
     {
      "code": "03",
@@ -5942,9 +5661,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Mirror Dew Gloss/MDG_03.glb",
-     "glb_mb": 2.28,
-     "render": "library/preview/hince/Mirror Dew Gloss/MDG_03.webp",
-     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_03_sm.webp"
+     "glb_mb": 1.49,
+     "thumb": "library/web/hince/Mirror Dew Gloss/MDG_03.png"
     },
     {
      "code": "04",
@@ -5959,9 +5677,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Mirror Dew Gloss/MDG_04.glb",
-     "glb_mb": 2.28,
-     "render": "library/preview/hince/Mirror Dew Gloss/MDG_04.webp",
-     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_04_sm.webp"
+     "glb_mb": 1.49,
+     "thumb": "library/web/hince/Mirror Dew Gloss/MDG_04.png"
     },
     {
      "code": "05",
@@ -5976,9 +5693,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Mirror Dew Gloss/MDG_05.glb",
-     "glb_mb": 2.28,
-     "render": "library/preview/hince/Mirror Dew Gloss/MDG_05.webp",
-     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_05_sm.webp"
+     "glb_mb": 1.49,
+     "thumb": "library/web/hince/Mirror Dew Gloss/MDG_05.png"
     },
     {
      "code": "06",
@@ -5993,9 +5709,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Mirror Dew Gloss/MDG_06.glb",
-     "glb_mb": 2.28,
-     "render": "library/preview/hince/Mirror Dew Gloss/MDG_06.webp",
-     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_06_sm.webp"
+     "glb_mb": 1.5,
+     "thumb": "library/web/hince/Mirror Dew Gloss/MDG_06.png"
     },
     {
      "code": "07",
@@ -6010,9 +5725,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Mirror Dew Gloss/MDG_07.glb",
-     "glb_mb": 2.28,
-     "render": "library/preview/hince/Mirror Dew Gloss/MDG_07.webp",
-     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_07_sm.webp"
+     "glb_mb": 1.47,
+     "thumb": "library/web/hince/Mirror Dew Gloss/MDG_07.png"
     },
     {
      "code": "08",
@@ -6027,9 +5741,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Mirror Dew Gloss/MDG_08.glb",
-     "glb_mb": 2.28,
-     "render": "library/preview/hince/Mirror Dew Gloss/MDG_08.webp",
-     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_08_sm.webp"
+     "glb_mb": 1.46,
+     "thumb": "library/web/hince/Mirror Dew Gloss/MDG_08.png"
     },
     {
      "code": "09",
@@ -6044,9 +5757,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Mirror Dew Gloss/MDG_09.glb",
-     "glb_mb": 2.29,
-     "render": "library/preview/hince/Mirror Dew Gloss/MDG_09.webp",
-     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_09_sm.webp"
+     "glb_mb": 1.5,
+     "thumb": "library/web/hince/Mirror Dew Gloss/MDG_09.png"
     },
     {
      "code": "10",
@@ -6061,9 +5773,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Mirror Dew Gloss/MDG_10.glb",
-     "glb_mb": 2.29,
-     "render": "library/preview/hince/Mirror Dew Gloss/MDG_10.webp",
-     "render_sm": "library/preview/hince/Mirror Dew Gloss/MDG_10_sm.webp"
+     "glb_mb": 1.5,
+     "thumb": "library/web/hince/Mirror Dew Gloss/MDG_10.png"
     }
    ]
   },
@@ -6079,7 +5790,7 @@
    "blend": "library/blend/hince/hince Nu Blur Tint.blend",
    "blend_mb": 5.5,
    "shade_count": 13,
-   "icon": "library/icon/hince/Nu Blur Tint/NBT_01.png",
+   "icon": "library/web/hince/Nu Blur Tint/NBT_01.png",
    "shades": [
     {
      "code": "01",
@@ -6094,9 +5805,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Nu Blur Tint/NBT_01.glb",
-     "glb_mb": 0.45,
-     "render": "library/preview/hince/Nu Blur Tint/NBT_01.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_01_sm.webp"
+     "glb_mb": 0.44,
+     "thumb": "library/web/hince/Nu Blur Tint/NBT_01.png"
     },
     {
      "code": "011",
@@ -6111,9 +5821,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Nu Blur Tint/NBT_011.glb",
-     "glb_mb": 0.46,
-     "render": "library/preview/hince/Nu Blur Tint/NBT_011.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_011_sm.webp"
+     "glb_mb": 0.45,
+     "thumb": "library/web/hince/Nu Blur Tint/NBT_011.png"
     },
     {
      "code": "012",
@@ -6128,9 +5837,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Nu Blur Tint/NBT_012.glb",
-     "glb_mb": 0.46,
-     "render": "library/preview/hince/Nu Blur Tint/NBT_012.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_012_sm.webp"
+     "glb_mb": 0.45,
+     "thumb": "library/web/hince/Nu Blur Tint/NBT_012.png"
     },
     {
      "code": "013",
@@ -6145,9 +5853,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Nu Blur Tint/NBT_013.glb",
-     "glb_mb": 0.46,
-     "render": "library/preview/hince/Nu Blur Tint/NBT_013.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_013_sm.webp"
+     "glb_mb": 0.45,
+     "thumb": "library/web/hince/Nu Blur Tint/NBT_013.png"
     },
     {
      "code": "02",
@@ -6162,9 +5869,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Nu Blur Tint/NBT_02.glb",
-     "glb_mb": 0.46,
-     "render": "library/preview/hince/Nu Blur Tint/NBT_02.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_02_sm.webp"
+     "glb_mb": 0.44,
+     "thumb": "library/web/hince/Nu Blur Tint/NBT_02.png"
     },
     {
      "code": "03",
@@ -6179,9 +5885,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Nu Blur Tint/NBT_03.glb",
-     "glb_mb": 0.46,
-     "render": "library/preview/hince/Nu Blur Tint/NBT_03.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_03_sm.webp"
+     "glb_mb": 0.45,
+     "thumb": "library/web/hince/Nu Blur Tint/NBT_03.png"
     },
     {
      "code": "04",
@@ -6196,9 +5901,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Nu Blur Tint/NBT_04.glb",
-     "glb_mb": 0.46,
-     "render": "library/preview/hince/Nu Blur Tint/NBT_04.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_04_sm.webp"
+     "glb_mb": 0.45,
+     "thumb": "library/web/hince/Nu Blur Tint/NBT_04.png"
     },
     {
      "code": "05",
@@ -6213,9 +5917,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Nu Blur Tint/NBT_05.glb",
-     "glb_mb": 0.45,
-     "render": "library/preview/hince/Nu Blur Tint/NBT_05.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_05_sm.webp"
+     "glb_mb": 0.44,
+     "thumb": "library/web/hince/Nu Blur Tint/NBT_05.png"
     },
     {
      "code": "06",
@@ -6230,9 +5933,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Nu Blur Tint/NBT_06.glb",
-     "glb_mb": 0.46,
-     "render": "library/preview/hince/Nu Blur Tint/NBT_06.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_06_sm.webp"
+     "glb_mb": 0.45,
+     "thumb": "library/web/hince/Nu Blur Tint/NBT_06.png"
     },
     {
      "code": "07",
@@ -6247,9 +5949,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Nu Blur Tint/NBT_07.glb",
-     "glb_mb": 0.45,
-     "render": "library/preview/hince/Nu Blur Tint/NBT_07.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_07_sm.webp"
+     "glb_mb": 0.44,
+     "thumb": "library/web/hince/Nu Blur Tint/NBT_07.png"
     },
     {
      "code": "08",
@@ -6264,9 +5965,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Nu Blur Tint/NBT_08.glb",
-     "glb_mb": 0.46,
-     "render": "library/preview/hince/Nu Blur Tint/NBT_08.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_08_sm.webp"
+     "glb_mb": 0.45,
+     "thumb": "library/web/hince/Nu Blur Tint/NBT_08.png"
     },
     {
      "code": "09",
@@ -6281,9 +5981,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Nu Blur Tint/NBT_09.glb",
-     "glb_mb": 0.46,
-     "render": "library/preview/hince/Nu Blur Tint/NBT_09.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_09_sm.webp"
+     "glb_mb": 0.44,
+     "thumb": "library/web/hince/Nu Blur Tint/NBT_09.png"
     },
     {
      "code": "10",
@@ -6298,9 +5997,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Nu Blur Tint/NBT_10.glb",
-     "glb_mb": 0.45,
-     "render": "library/preview/hince/Nu Blur Tint/NBT_10.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint/NBT_10_sm.webp"
+     "glb_mb": 0.44,
+     "thumb": "library/web/hince/Nu Blur Tint/NBT_10.png"
     }
    ]
   },
@@ -6316,7 +6014,7 @@
    "blend": "library/blend/hince/hince Nu Blur Tint Mini.blend",
    "blend_mb": 5,
    "shade_count": 10,
-   "icon": "library/icon/hince/Nu Blur Tint Mini/NBTM_01.png",
+   "icon": "library/web/hince/Nu Blur Tint Mini/NBTM_01.png",
    "shades": [
     {
      "code": "01",
@@ -6331,9 +6029,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_01.glb",
-     "glb_mb": 0.44,
-     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_01.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_01_sm.webp"
+     "glb_mb": 0.45,
+     "thumb": "library/web/hince/Nu Blur Tint Mini/NBTM_01.png"
     },
     {
      "code": "02",
@@ -6349,8 +6046,7 @@
      ],
      "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_02.glb",
      "glb_mb": 0.45,
-     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_02.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_02_sm.webp"
+     "thumb": "library/web/hince/Nu Blur Tint Mini/NBTM_02.png"
     },
     {
      "code": "03",
@@ -6366,8 +6062,7 @@
      ],
      "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_03.glb",
      "glb_mb": 0.45,
-     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_03.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_03_sm.webp"
+     "thumb": "library/web/hince/Nu Blur Tint Mini/NBTM_03.png"
     },
     {
      "code": "04",
@@ -6383,8 +6078,7 @@
      ],
      "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_04.glb",
      "glb_mb": 0.45,
-     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_04.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_04_sm.webp"
+     "thumb": "library/web/hince/Nu Blur Tint Mini/NBTM_04.png"
     },
     {
      "code": "05",
@@ -6399,9 +6093,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_05.glb",
-     "glb_mb": 0.44,
-     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_05.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_05_sm.webp"
+     "glb_mb": 0.45,
+     "thumb": "library/web/hince/Nu Blur Tint Mini/NBTM_05.png"
     },
     {
      "code": "06",
@@ -6417,8 +6110,7 @@
      ],
      "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_06.glb",
      "glb_mb": 0.45,
-     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_06.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_06_sm.webp"
+     "thumb": "library/web/hince/Nu Blur Tint Mini/NBTM_06.png"
     },
     {
      "code": "07",
@@ -6433,9 +6125,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_07.glb",
-     "glb_mb": 0.44,
-     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_07.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_07_sm.webp"
+     "glb_mb": 0.45,
+     "thumb": "library/web/hince/Nu Blur Tint Mini/NBTM_07.png"
     },
     {
      "code": "08",
@@ -6451,8 +6142,7 @@
      ],
      "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_08.glb",
      "glb_mb": 0.45,
-     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_08.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_08_sm.webp"
+     "thumb": "library/web/hince/Nu Blur Tint Mini/NBTM_08.png"
     },
     {
      "code": "09",
@@ -6468,8 +6158,7 @@
      ],
      "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_09.glb",
      "glb_mb": 0.45,
-     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_09.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_09_sm.webp"
+     "thumb": "library/web/hince/Nu Blur Tint Mini/NBTM_09.png"
     },
     {
      "code": "10",
@@ -6484,9 +6173,8 @@
       "Cap_Open"
      ],
      "glb": "library/web/hince/Nu Blur Tint Mini/NBTM_10.glb",
-     "glb_mb": 0.44,
-     "render": "library/preview/hince/Nu Blur Tint Mini/NBTM_10.webp",
-     "render_sm": "library/preview/hince/Nu Blur Tint Mini/NBTM_10_sm.webp"
+     "glb_mb": 0.45,
+     "thumb": "library/web/hince/Nu Blur Tint Mini/NBTM_10.png"
     }
    ]
   },
@@ -6500,9 +6188,9 @@
    "status": "approved",
    "slug": "hince/raw-glow-gel-tint",
    "blend": "library/blend/hince/hince Raw Glow Gel Tint.blend",
-   "blend_mb": 24,
+   "blend_mb": 48.2,
    "shade_count": 27,
-   "icon": "library/icon/hince/Raw Glow Gel Tint/RGGT_R001.png",
+   "icon": "library/web/hince/Raw Glow Gel Tint/RGGT_R001.png",
    "shades": [
     {
      "code": "R001",
@@ -6511,15 +6199,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R001.glb",
-     "glb_mb": 0.78,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R001.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R001_sm.webp"
+     "glb_mb": 1.45,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R001.png"
     },
     {
      "code": "R002",
@@ -6528,15 +6215,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R002.glb",
-     "glb_mb": 0.78,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R002.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R002_sm.webp"
+     "glb_mb": 1.45,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R002.png"
     },
     {
      "code": "R003",
@@ -6545,15 +6231,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R003.glb",
-     "glb_mb": 0.78,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R003.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R003_sm.webp"
+     "glb_mb": 1.45,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R003.png"
     },
     {
      "code": "R004",
@@ -6562,15 +6247,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R004.glb",
-     "glb_mb": 0.78,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R004.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R004_sm.webp"
+     "glb_mb": 1.45,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R004.png"
     },
     {
      "code": "R005",
@@ -6579,15 +6263,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R005.glb",
-     "glb_mb": 0.78,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R005.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R005_sm.webp"
+     "glb_mb": 1.46,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R005.png"
     },
     {
      "code": "R006",
@@ -6596,15 +6279,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R006.glb",
-     "glb_mb": 0.78,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R006.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R006_sm.webp"
+     "glb_mb": 1.46,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R006.png"
     },
     {
      "code": "R007",
@@ -6613,15 +6295,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R007.glb",
-     "glb_mb": 0.78,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R007.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R007_sm.webp"
+     "glb_mb": 1.45,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R007.png"
     },
     {
      "code": "R008",
@@ -6630,15 +6311,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R008.glb",
-     "glb_mb": 0.78,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R008.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R008_sm.webp"
+     "glb_mb": 1.45,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R008.png"
     },
     {
      "code": "R009",
@@ -6647,15 +6327,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R009.glb",
-     "glb_mb": 0.78,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R009.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R009_sm.webp"
+     "glb_mb": 1.45,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R009.png"
     },
     {
      "code": "R010",
@@ -6664,15 +6343,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R010.glb",
-     "glb_mb": 0.78,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R010.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R010_sm.webp"
+     "glb_mb": 1.45,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R010.png"
     },
     {
      "code": "R011",
@@ -6681,15 +6359,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R011.glb",
-     "glb_mb": 0.77,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R011.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R011_sm.webp"
+     "glb_mb": 1.59,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R011.png"
     },
     {
      "code": "R012",
@@ -6698,15 +6375,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R012.glb",
-     "glb_mb": 0.77,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R012.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R012_sm.webp"
+     "glb_mb": 1.59,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R012.png"
     },
     {
      "code": "R013",
@@ -6715,15 +6391,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R013.glb",
-     "glb_mb": 0.77,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R013.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R013_sm.webp"
+     "glb_mb": 1.59,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R013.png"
     },
     {
      "code": "R014",
@@ -6732,15 +6407,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R014.glb",
-     "glb_mb": 0.77,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R014.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R014_sm.webp"
+     "glb_mb": 1.59,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R014.png"
     },
     {
      "code": "R015",
@@ -6749,15 +6423,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R015.glb",
-     "glb_mb": 0.77,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R015.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R015_sm.webp"
+     "glb_mb": 1.59,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R015.png"
     },
     {
      "code": "R016",
@@ -6766,15 +6439,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R016.glb",
-     "glb_mb": 0.78,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R016.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R016_sm.webp"
+     "glb_mb": 1.91,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R016.png"
     },
     {
      "code": "R017",
@@ -6783,15 +6455,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R017.glb",
-     "glb_mb": 0.78,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R017.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R017_sm.webp"
+     "glb_mb": 1.9,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R017.png"
     },
     {
      "code": "R026",
@@ -6800,15 +6471,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R026.glb",
-     "glb_mb": 0.77,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R026.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R026_sm.webp"
+     "glb_mb": 1.45,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R026.png"
     },
     {
      "code": "R027",
@@ -6817,15 +6487,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R027.glb",
-     "glb_mb": 0.77,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R027.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R027_sm.webp"
+     "glb_mb": 1.45,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R027.png"
     },
     {
      "code": "R031",
@@ -6834,15 +6503,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R031.glb",
-     "glb_mb": 0.78,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R031.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R031_sm.webp"
+     "glb_mb": 1.84,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R031.png"
     },
     {
      "code": "R032",
@@ -6851,15 +6519,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R032.glb",
-     "glb_mb": 0.78,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R032.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R032_sm.webp"
+     "glb_mb": 1.94,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R032.png"
     },
     {
      "code": "R033",
@@ -6868,15 +6535,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R033.glb",
-     "glb_mb": 0.78,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R033.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R033_sm.webp"
+     "glb_mb": 1.97,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R033.png"
     },
     {
      "code": "R037",
@@ -6885,15 +6551,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R037.glb",
-     "glb_mb": 0.79,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R037.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R037_sm.webp"
+     "glb_mb": 1.92,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R037.png"
     },
     {
      "code": "R038",
@@ -6902,15 +6567,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R038.glb",
-     "glb_mb": 0.79,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R038.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R038_sm.webp"
+     "glb_mb": 1.7,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R038.png"
     },
     {
      "code": "R039",
@@ -6919,15 +6583,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R039.glb",
-     "glb_mb": 0.79,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R039.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R039_sm.webp"
+     "glb_mb": 1.79,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R039.png"
     },
     {
      "code": "R040",
@@ -6936,15 +6599,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R040.glb",
-     "glb_mb": 0.79,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R040.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R040_sm.webp"
+     "glb_mb": 1.79,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R040.png"
     },
     {
      "code": "R041",
@@ -6953,15 +6615,14 @@
      "size_mm": [
       26,
       26,
-      70.3
+      70.4
      ],
      "clips": [
       "Cap_Open"
      ],
      "glb": "library/web/hince/Raw Glow Gel Tint/RGGT_R041.glb",
-     "glb_mb": 0.79,
-     "render": "library/preview/hince/Raw Glow Gel Tint/RGGT_R041.webp",
-     "render_sm": "library/preview/hince/Raw Glow Gel Tint/RGGT_R041_sm.webp"
+     "glb_mb": 1.89,
+     "thumb": "library/web/hince/Raw Glow Gel Tint/RGGT_R041.png"
     }
    ]
   }
@@ -6969,6 +6630,6 @@
  "totals": {
   "lines": 40,
   "shades": 364,
-  "glb_mb": 169.2
+  "glb_mb": 253.1
  }
 }

@@ -1,7 +1,7 @@
 # 3D.LIBRARY — BBIA & hince product 3D assets
 
 40 lines, 364 shades. Machine catalog: library/catalog.json. Agent skill: library/skill/SKILL.md.
-Each line: one .blend (all shades, Blender 5.2, real scale, packed textures). Each shade: one web GLB (Draco, Y-up, metres) + a studio render (WebP, real materials).
+Each line: one .blend (all shades, Blender 5.2, real scale, packed textures). Each shade: one interactive web GLB (Draco, Y-up, metres) + official product thumbnail (PNG).
 
 - BBIA Eau Glow Cushion (EGC, Base, 3 shades): bbia/eau-glow-cushion/ · library/blend/BBIA/BBIA Eau Glow Cushion.blend
 - BBIA Eau Matte Cushion (EMC, Base, 3 shades): bbia/eau-matte-cushion/ · library/blend/BBIA/BBIA Eau Matte Cushion.blend
