@@ -1,7 +1,33 @@
 # 3D.LIBRARY — BBIA & hince product 3D assets
 
-40 lines, 364 shades. Machine catalog: library/catalog.json. Agent skill: library/skill/SKILL.md.
+40 lines, 364 shades. Machine catalog: library/catalog.json.
+Agent skills: library/skills/Actsone-3D-Skills.zip. Read the relevant SKILL.md and use the scripts in its folder.
+- actsone-3d-asset-production (Model, vật liệu, màu và chuyển động): library/skills/actsone-3d-asset-production/SKILL.md · library/skills/actsone-3d-asset-production.skill
+- actsone-3d-live-studio (Studio, KV và lớp ghép cho OBS): library/skills/actsone-3d-live-studio/SKILL.md · library/skills/actsone-3d-live-studio.skill
+- actsone-3d-photographer (Clay, render, realistic và đổi style): library/skills/actsone-3d-photographer/SKILL.md · library/skills/actsone-3d-photographer.skill
 Each line: one .blend (all shades, Blender 5.2, real scale, packed textures). Each shade: one interactive web GLB (Draco, Y-up, metres) + official product thumbnail (PNG).
+Showcase: showcase/ (product shooting, Flow variations and virtual livestream rooms for green screen).
+Studio templates: studios/bbia/ and studios/hince/. Download an editable Blender scene or the full kit.
+- B1 BBIA Cherry Press: studios/bbia/#B1 · showcase/live/BBIA B1 - Cherry Press.blend
+- B2 BBIA Cloud Nine: studios/bbia/#B2 · showcase/live/BBIA B2 - Cloud Nine.blend
+- B3 BBIA Peach Club: studios/bbia/#B3 · showcase/live/BBIA B3 - Peach Club.blend
+- B4 BBIA Pulse Stage: studios/bbia/#B4 · showcase/live/BBIA B4 - Pulse Stage.blend
+- B5 BBIA Paper Bloom: studios/bbia/#B5 · showcase/live/BBIA B5 - Paper Bloom.blend
+- B6 BBIA Vinyl Pop: studios/bbia/#B6 · showcase/live/BBIA B6 - Vinyl Pop.blend
+- B7 BBIA Pool Club: studios/bbia/#B7 · showcase/live/BBIA B7 - Pool Club.blend
+- B8 BBIA Lucky Catch: studios/bbia/#B8 · showcase/live/BBIA B8 - Lucky Catch.blend
+- B9 BBIA Color Lab: studios/bbia/#B9 · showcase/live/BBIA B9 - Color Lab.blend
+- B10 BBIA Ribbon Room: studios/bbia/#B10 · showcase/live/BBIA B10 - Ribbon Room.blend
+- H1 hince Tide House: studios/hince/#H1 · showcase/live/hince H1 - Tide House.blend
+- H2 hince Olive Court: studios/hince/#H2 · showcase/live/hince H2 - Olive Court.blend
+- H3 hince Silk Salon: studios/hince/#H3 · showcase/live/hince H3 - Silk Salon.blend
+- H4 hince Night Library: studios/hince/#H4 · showcase/live/hince H4 - Night Library.blend
+- H5 hince Lightwell: studios/hince/#H5 · showcase/live/hince H5 - Lightwell.blend
+- H6 hince Hanok Dawn: studios/hince/#H6 · showcase/live/hince H6 - Hanok Dawn.blend
+- H7 hince Dune House: studios/hince/#H7 · showcase/live/hince H7 - Dune House.blend
+- H8 hince Ice Gallery: studios/hince/#H8 · showcase/live/hince H8 - Ice Gallery.blend
+- H9 hince Atelier 9: studios/hince/#H9 · showcase/live/hince H9 - Atelier 9.blend
+- H10 hince Grand Suite: studios/hince/#H10 · showcase/live/hince H10 - Grand Suite.blend
 
 - BBIA Eau Glow Cushion (EGC, Base, 3 shades): bbia/eau-glow-cushion/ · library/blend/BBIA/BBIA Eau Glow Cushion.blend
 - BBIA Eau Matte Cushion (EMC, Base, 3 shades): bbia/eau-matte-cushion/ · library/blend/BBIA/BBIA Eau Matte Cushion.blend

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Actsone 3D · Chụp concept"
+  short_description: "Dựng set ảnh, render và xử lý realistic bằng Flow"
+  default_prompt: "Dùng $actsone-3d-photographer dựng concept tulip cho Mirror Dew Gloss 05 Posy, xem Clay và Blender trước khi chuyển sang Google Flow."

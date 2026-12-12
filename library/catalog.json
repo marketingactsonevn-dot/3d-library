@@ -1,7 +1,7 @@
 {
  "schema": "bcpp-3d-library-v1",
  "std": "1.0",
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "paths": "relative to the app root",
  "glb": "metres, Y-up, origin = base centre, product closed; animations = clip names (Cap_Open...)",
  "thumb": "official product nukki thumbnail per shade (transparent PNG, from Blender asset browser)",
@@ -2656,7 +2656,7 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_23.glb",
-     "glb_mb": 0.23,
+     "glb_mb": 0.24,
      "thumb": "library/web/BBIA/Glow Tint/GLT_23.png"
     },
     {
@@ -2688,7 +2688,7 @@
       "Cap_Open"
      ],
      "glb": "library/web/BBIA/Glow Tint/GLT_25.glb",
-     "glb_mb": 0.23,
+     "glb_mb": 0.24,
      "thumb": "library/web/BBIA/Glow Tint/GLT_25.png"
     },
     {
@@ -6627,9 +6627,278 @@
    ]
   }
  ],
+ "studios": [
+  {
+   "id": "B1",
+   "brand": "BBIA",
+   "title": "Cherry Press",
+   "glb": "showcase/live/b1.glb",
+   "bytes": 1372572,
+   "blend": "showcase/live/BBIA B1 - Cherry Press.blend",
+   "blendBytes": 1484091,
+   "preview": "showcase/live/b1-studio.webp",
+   "tallPreview": "showcase/live/b1-studio-tall.webp"
+  },
+  {
+   "id": "B2",
+   "brand": "BBIA",
+   "title": "Cloud Nine",
+   "glb": "showcase/live/b2.glb",
+   "bytes": 1338484,
+   "blend": "showcase/live/BBIA B2 - Cloud Nine.blend",
+   "blendBytes": 1536291,
+   "preview": "showcase/live/b2-studio.webp",
+   "tallPreview": "showcase/live/b2-studio-tall.webp"
+  },
+  {
+   "id": "B3",
+   "brand": "BBIA",
+   "title": "Peach Club",
+   "glb": "showcase/live/b3.glb",
+   "bytes": 3186588,
+   "blend": "showcase/live/BBIA B3 - Peach Club.blend",
+   "blendBytes": 1035412,
+   "preview": "showcase/live/b3-studio.webp",
+   "tallPreview": "showcase/live/b3-studio-tall.webp"
+  },
+  {
+   "id": "B4",
+   "brand": "BBIA",
+   "title": "Pulse Stage",
+   "glb": "showcase/live/b4.glb",
+   "bytes": 1597816,
+   "blend": "showcase/live/BBIA B4 - Pulse Stage.blend",
+   "blendBytes": 554724,
+   "preview": "showcase/live/b4-studio.webp",
+   "tallPreview": "showcase/live/b4-studio-tall.webp"
+  },
+  {
+   "id": "B5",
+   "brand": "BBIA",
+   "title": "Paper Bloom",
+   "glb": "showcase/live/b5.glb",
+   "bytes": 4221964,
+   "blend": "showcase/live/BBIA B5 - Paper Bloom.blend",
+   "blendBytes": 1251788,
+   "preview": "showcase/live/b5-studio.webp",
+   "tallPreview": "showcase/live/b5-studio-tall.webp"
+  },
+  {
+   "id": "B6",
+   "brand": "BBIA",
+   "title": "Vinyl Pop",
+   "glb": "showcase/live/b6.glb",
+   "bytes": 4242816,
+   "blend": "showcase/live/BBIA B6 - Vinyl Pop.blend",
+   "blendBytes": 965325,
+   "preview": "showcase/live/b6-studio.webp",
+   "tallPreview": "showcase/live/b6-studio-tall.webp"
+  },
+  {
+   "id": "B7",
+   "brand": "BBIA",
+   "title": "Pool Club",
+   "glb": "showcase/live/b7.glb",
+   "bytes": 1965768,
+   "blend": "showcase/live/BBIA B7 - Pool Club.blend",
+   "blendBytes": 1918620,
+   "preview": "showcase/live/b7-studio.webp",
+   "tallPreview": "showcase/live/b7-studio-tall.webp"
+  },
+  {
+   "id": "B8",
+   "brand": "BBIA",
+   "title": "Lucky Catch",
+   "glb": "showcase/live/b8.glb",
+   "bytes": 2397340,
+   "blend": "showcase/live/BBIA B8 - Lucky Catch.blend",
+   "blendBytes": 812788,
+   "preview": "showcase/live/b8-studio.webp",
+   "tallPreview": "showcase/live/b8-studio-tall.webp"
+  },
+  {
+   "id": "B9",
+   "brand": "BBIA",
+   "title": "Color Lab",
+   "glb": "showcase/live/b9.glb",
+   "bytes": 2482964,
+   "blend": "showcase/live/BBIA B9 - Color Lab.blend",
+   "blendBytes": 631551,
+   "preview": "showcase/live/b9-studio.webp",
+   "tallPreview": "showcase/live/b9-studio-tall.webp"
+  },
+  {
+   "id": "B10",
+   "brand": "BBIA",
+   "title": "Ribbon Room",
+   "glb": "showcase/live/b10.glb",
+   "bytes": 1721332,
+   "blend": "showcase/live/BBIA B10 - Ribbon Room.blend",
+   "blendBytes": 1448348,
+   "preview": "showcase/live/b10-studio.webp",
+   "tallPreview": "showcase/live/b10-studio-tall.webp"
+  },
+  {
+   "id": "H1",
+   "brand": "hince",
+   "title": "Tide House",
+   "glb": "showcase/live/h1.glb",
+   "bytes": 1708776,
+   "blend": "showcase/live/hince H1 - Tide House.blend",
+   "blendBytes": 3268740,
+   "preview": "showcase/live/h1-studio.webp",
+   "tallPreview": "showcase/live/h1-studio-tall.webp"
+  },
+  {
+   "id": "H2",
+   "brand": "hince",
+   "title": "Olive Court",
+   "glb": "showcase/live/h2.glb",
+   "bytes": 1346216,
+   "blend": "showcase/live/hince H2 - Olive Court.blend",
+   "blendBytes": 3406429,
+   "preview": "showcase/live/h2-studio.webp",
+   "tallPreview": "showcase/live/h2-studio-tall.webp"
+  },
+  {
+   "id": "H3",
+   "brand": "hince",
+   "title": "Silk Salon",
+   "glb": "showcase/live/h3.glb",
+   "bytes": 2190616,
+   "blend": "showcase/live/hince H3 - Silk Salon.blend",
+   "blendBytes": 3143902,
+   "preview": "showcase/live/h3-studio.webp",
+   "tallPreview": "showcase/live/h3-studio-tall.webp"
+  },
+  {
+   "id": "H4",
+   "brand": "hince",
+   "title": "Night Library",
+   "glb": "showcase/live/h4.glb",
+   "bytes": 2777476,
+   "blend": "showcase/live/hince H4 - Night Library.blend",
+   "blendBytes": 3212952,
+   "preview": "showcase/live/h4-studio.webp",
+   "tallPreview": "showcase/live/h4-studio-tall.webp"
+  },
+  {
+   "id": "H5",
+   "brand": "hince",
+   "title": "Lightwell",
+   "glb": "showcase/live/h5.glb",
+   "bytes": 1733364,
+   "blend": "showcase/live/hince H5 - Lightwell.blend",
+   "blendBytes": 1364753,
+   "preview": "showcase/live/h5-studio.webp",
+   "tallPreview": "showcase/live/h5-studio-tall.webp"
+  },
+  {
+   "id": "H6",
+   "brand": "hince",
+   "title": "Hanok Dawn",
+   "glb": "showcase/live/h6.glb",
+   "bytes": 1707336,
+   "blend": "showcase/live/hince H6 - Hanok Dawn.blend",
+   "blendBytes": 3357061,
+   "preview": "showcase/live/h6-studio.webp",
+   "tallPreview": "showcase/live/h6-studio-tall.webp"
+  },
+  {
+   "id": "H7",
+   "brand": "hince",
+   "title": "Dune House",
+   "glb": "showcase/live/h7.glb",
+   "bytes": 1048344,
+   "blend": "showcase/live/hince H7 - Dune House.blend",
+   "blendBytes": 2753430,
+   "preview": "showcase/live/h7-studio.webp",
+   "tallPreview": "showcase/live/h7-studio-tall.webp"
+  },
+  {
+   "id": "H8",
+   "brand": "hince",
+   "title": "Ice Gallery",
+   "glb": "showcase/live/h8.glb",
+   "bytes": 2994500,
+   "blend": "showcase/live/hince H8 - Ice Gallery.blend",
+   "blendBytes": 777642,
+   "preview": "showcase/live/h8-studio.webp",
+   "tallPreview": "showcase/live/h8-studio-tall.webp"
+  },
+  {
+   "id": "H9",
+   "brand": "hince",
+   "title": "Atelier 9",
+   "glb": "showcase/live/h9.glb",
+   "bytes": 1340284,
+   "blend": "showcase/live/hince H9 - Atelier 9.blend",
+   "blendBytes": 3355631,
+   "preview": "showcase/live/h9-studio.webp",
+   "tallPreview": "showcase/live/h9-studio-tall.webp"
+  },
+  {
+   "id": "H10",
+   "brand": "hince",
+   "title": "Grand Suite",
+   "glb": "showcase/live/h10.glb",
+   "bytes": 2821768,
+   "blend": "showcase/live/hince H10 - Grand Suite.blend",
+   "blendBytes": 1905364,
+   "preview": "showcase/live/h10-studio.webp",
+   "tallPreview": "showcase/live/h10-studio-tall.webp"
+  }
+ ],
+ "skills": {
+  "bundle": "library/skills/Actsone-3D-Skills.zip",
+  "items": [
+   {
+    "name": "actsone-3d-asset-production",
+    "title": "Dựng sản phẩm",
+    "summary": "Model, vật liệu, màu và chuyển động",
+    "page": "skill/",
+    "pack": "library/skills/actsone-3d-asset-production.skill",
+    "source": "library/skills/actsone-3d-asset-production/SKILL.md",
+    "files": [
+     "library/skills/actsone-3d-asset-production/SKILL.md",
+     "library/skills/actsone-3d-asset-production/agents/openai.yaml",
+     "library/skills/actsone-3d-asset-production/scripts/product.py"
+    ]
+   },
+   {
+    "name": "actsone-3d-live-studio",
+    "title": "Phòng livestream",
+    "summary": "Studio, KV và lớp ghép cho OBS",
+    "page": "skill/live-studio/",
+    "pack": "library/skills/actsone-3d-live-studio.skill",
+    "source": "library/skills/actsone-3d-live-studio/SKILL.md",
+    "files": [
+     "library/skills/actsone-3d-live-studio/SKILL.md",
+     "library/skills/actsone-3d-live-studio/agents/openai.yaml",
+     "library/skills/actsone-3d-live-studio/scripts/kv.py",
+     "library/skills/actsone-3d-live-studio/scripts/check_room.py"
+    ]
+   },
+   {
+    "name": "actsone-3d-photographer",
+    "title": "Chụp concept",
+    "summary": "Clay, render, realistic và đổi style",
+    "page": "skill/photographer/",
+    "pack": "library/skills/actsone-3d-photographer.skill",
+    "source": "library/skills/actsone-3d-photographer/SKILL.md",
+    "files": [
+     "library/skills/actsone-3d-photographer/SKILL.md",
+     "library/skills/actsone-3d-photographer/agents/openai.yaml",
+     "library/skills/actsone-3d-photographer/scripts/proof.py"
+    ]
+   }
+  ]
+ },
  "totals": {
   "lines": 40,
   "shades": 364,
-  "glb_mb": 253.1
+  "glb_mb": 253.1,
+  "studios": 20,
+  "skills": 3
  }
 }

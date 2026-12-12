@@ -1,0 +1,4 @@
+interface:
+  display_name: "Actsone 3D · Dựng sản phẩm"
+  short_description: "Dựng model, kiểm màu và chuẩn hoá asset Blender"
+  default_prompt: "Dùng $actsone-3d-asset-production để kiểm tra model Glow Tint 21 Bloom với mẫu và Nukki, rồi làm sheet preview so sánh."

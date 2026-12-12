@@ -1,0 +1,4 @@
+interface:
+  display_name: "Actsone 3D · Phòng livestream"
+  short_description: "Phối studio, sản phẩm và KV cho MC quay phông xanh"
+  default_prompt: "Dùng $actsone-3d-live-studio để phối phòng H1 theo KV Chill Voyage với RGGT_R037 và MDG_09, kiểm khung điện thoại và hai lớp OBS."

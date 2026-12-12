@@ -1,83 +1,63 @@
 ---
-name: bcpp-3d-asset-production
-description: Make high-end stills and motion from the BBIA / hince 3D product library (40 lines, 364 shades, Blender 5.2, real scale). Find the exact shade, bring it into a studio scene by append or link, light and frame close-ups, animate caps, lids and puffs with the built-in pivots and clips, render previews first and high quality only on request, then deliver. Use when the owner asks for a 3D packshot, product close-up, turntable, cap-open or swatch motion, a virtual-studio scene with BBIA or hince products, or a GLB for web/AR. Not for building or fixing a product model; that is the library build workflow in the Blender project (AGENTS.md).
+name: actsone-3d-asset-production
+description: Dựng mới, sửa hoặc chuẩn hoá model sản phẩm BBIA và hince trong Blender. Dùng khi cần khớp hình, vật liệu, màu theo Nukki, tem và logo, bản lề, nắp, đầu cọ, pivot, NLA, GLB, hoặc lấy đúng shade từ kho để làm packshot hay motion. Phối phòng live theo KV dùng actsone-3d-live-studio. Chụp concept và hậu kỳ Flow dùng actsone-3d-photographer.
 ---
 
-# BBIA / hince 3D asset production
+# Dựng và dùng asset sản phẩm
 
-## 1. What the library is
-- **Library root** = the folder that holds `Assets/` (on the owner's Mac: the Blender project folder). Browse it in the 3D.LIBRARY app of actsone-production.
-- `Assets/<Brand>/<Brand> <Line>.blend` = one file per product line with every shade. Blender 5.2, metres (shown in mm), textures packed.
-- `Assets/blender_assets.cats.txt` = catalog tree `<Brand>/<Category>/<Line>` (Category = Base, Cheek, Eye or Lip).
-- `catalog.json` (app: `library/catalog.json`) lists every line and shade. Shade fields: `code`, `name`, `ko`, `size_mm` (W x D x H closed), `clips`, and the web `glb` / `thumb`.
-- Library standard v1 names, inside every file:
+Phân biệt ngay **sửa sản phẩm gốc** và **đưa sản phẩm vào job**. Với job, làm trên scene riêng. Với yêu cầu sửa nguồn, xác định lỗi ở file gốc, bản đã Append, ánh sáng hay hình sau xử lý trước khi động đến kho.
 
-| Thing | Pattern | Example |
-|---|---|---|
-| Shade asset (collection) | `<PFX>_<CODE> <Shade Name>` | `LVT_V05 Brick Velvet` |
-| Root empty (move/rotate the whole product) | `<PFX>_<CODE>_<Shade_Name>` | `LVT_V05_Brick_Velvet` |
-| Part | `<PFX>_<CODE>_<Part>` | `LVT_V05_Cap_Shell` |
-| Moving group | `<PFX>_<CODE>_<Group>_Pivot` | `LVT_V05_Cap_Pivot` |
-| Clip (muted NLA track on the pivot) | `<Group>_<Verb>` | `Cap_Open`, `Lid_Open`, `Puff_Lift`, `Crayon_TwistUp` |
+## 01 · Xác định sản phẩm
 
-The root sits at the base centre, z = 0, product closed. Custom properties `bcpp_*` on the root carry brand, line, shade, Korean name, category, type, size and moving groups.
+- Trong dự án Blender, mở `Assets/README.md` và tra `Export/web/catalog.json`. Bản full kit có `catalog.json` ở ngay cạnh `blender_assets.cats.txt`. Trên web tra `library/catalog.json` theo đường dẫn tương đối từ gốc app 3D.LIBRARY. Bản chỉ tải skill chưa có model.
+- Khoá **brand + dòng + phiên bản + mã shade**. Giữ mã dạng chuỗi, kể cả tiền tố và số 0. `NBT_011` là Blow bản full, `NBTM_011` không có trong bộ hiện tại. `NGC_21` và `NGC_21H` khác bản. Nếu brief dùng tên Hàn, so `ko` và `name`. Thiếu hoặc trùng thì nêu ứng viên và hỏi đúng điểm còn thiếu. Không sơn lại shade gần nhất.
+- Đối chiếu mẫu thật nhiều góc cho dáng, lòng nắp, độ dày, cơ cấu và bề mặt. Dùng catalog chính hãng cho tên, mã và số đo. Kích thước suy từ tỷ lệ ảnh phải ghi **ước lượng**. Nukki chính thức trên nền trắng là chuẩn màu. Thumbnail/GLB đủ để nhận dạng nhanh, không thay ảnh màu gốc.
 
-## 2. Find the shade (never guess)
-1. Match **brand + line + shade code** in `catalog.json`, or search the Asset Browser: tags hold the brand, line code, shade code, shade name, category and type.
-2. The owner may name a shade by its Korean name, its number or a nickname. Match `name` / `ko` / `code`. If two shades fit, ask.
-3. If the product or shade is not in the library, say so. Do not substitute a near colour and do not repaint another shade. Mini and full sizes are different lines (`NBT` and `NBTM`).
+Kiểm SKU bằng Python 3 từ thư mục chứa `SKILL.md`, truyền thư mục gốc full kit hoặc dự án. Lệnh chỉ đọc, trả về file Blender, kích thước đóng W × D × H theo mm và clip.
 
-## 3. Bring it into a scene
-Work in **your own scene file** (a studio set or a new file). Never save into `Assets/`, and never rename anything that came from the library.
-
-**By hand:** Preferences → File Paths → Asset Libraries → add the folder that holds the `.blend` files and `blender_assets.cats.txt`. Then in the Asset Browser pick a brand, a category and a line, and drag the shade in.
-- **Append** (default) = real objects you can edit and animate. Use it for hero shots and motion.
-- **Link** = a light, read-only instance. Use it for crowds, shelves and backgrounds. To swap the shade: Object Properties → Instancing → Collection.
-
-**By script:**
-```python
-import bpy
-lib = "<library root>/Assets/BBIA/BBIA Last Velvet Tint.blend"
-with bpy.data.libraries.load(lib, link=False) as (src, dst):
-    dst.collections = ["LVT_V05 Brick Velvet"]
-col = dst.collections[0]
-bpy.context.scene.collection.children.link(col)
-root = next(o for o in col.objects if o.parent is None)       # move / rotate / scale this only
-root.location = (0, 0, 0)
+```bash
+python3 scripts/product.py "$ROOT" GLT_21 LVT_V05
 ```
-- Keep real scale. If a set needs a bigger product, move the camera, not the scale: materials such as volume, subsurface and glitter are tuned in millimetres.
-- Several shades side by side: place each root by its `bcpp_size_mm` width plus a gap.
 
-## 4. Motion
-- Clips are muted NLA tracks on `…_Pivot` empties, so nothing moves on import. To use one: NLA Editor → unmute the track, then slide or scale the strip to your timing.
-- Unmuting with Python in a file that is already open needs a depsgraph rebuild (re-open the file or add an object) before the clip plays.
-- For your own motion, keyframe the **pivot** (cap pivot for open, root for the whole product). Do not keyframe parts directly.
-- A clip shown as `-` in `bcpp_moving` has no motion yet. Animate that pivot by hand and tell the owner.
+## 02 · Dựng mới hoặc sửa dòng gốc
 
-## 5. Look: studio, light, colour
-- Studio sets already in the Blender project: `Studio/BBIA Tint Float Studio.blend` (4:5 floating set, silver-blue light painting) and `Studio/Livestream Studio.blend` (9:16 sale stage, no products). Append products into a **copy** of the set you need.
-- **Colour management:** shade colours were approved under each line file's own scene settings (render engine, view transform). Use the same view transform for that line. If lines with different settings share one shot, check each shade against its thumbnail before you deliver.
-- Final renders use Cycles.
-  - **Clear plastics, glass and liquids:** Light Paths transmission ≥ 8 and total ≥ 12, or caps and gels turn dark.
-  - **Macro:** real camera DOF in millimetre focus distances. Expect a very thin focus plane.
-  - **Lighting:** a large soft key with rim or backlight, plus a reflection card for chrome and clear parts. Keep the set clean and in the brand palette, with no clutter.
-- Do not change library materials for a look. If one must change (a wet look, for example), make a local copy of the material on the appended object and name it `<original>_Shot`.
-- Logos you add yourself must come from the official files (hince: the outline SVG, never a font).
+1. Đọc quy tắc dự án, header script dựng dòng và bảng hiệu chỉnh. Dùng nguồn `<Line>/build_*.py` hoặc script chung tương ứng. Bộ kit chỉ có thành phẩm editable. Nếu thiếu project build, dựng trên bản làm việc riêng và nêu rõ phần chưa cập nhật vào nguồn.
+2. Với dòng mới, dựng **một shade mẫu**. So hình chính diện, nghiêng, sau, đáy, đóng và mở. Canh silhouette bằng chồng ảnh cùng tiêu cự, kiểm tỷ lệ giữa từng phần, không ép theo ảnh quảng cáo ghép. Duyệt hình rồi duyệt vật liệu mẫu trước khi nhân shade. Giữ các duyệt còn hiệu lực khi sửa cục bộ.
+3. Mô hình hoá thành vỏ và lòng trong, khe ráp, wiper, lỗ thông và chân đế. Kiểm cạnh bo, normals, mặt đồng phẳng nhấp nháy, xuyên mesh và tiếp xúc ở đầu, giữa, cuối hành trình. Lỗ phải có lòng. Tem sau không lộ qua mặt trước nếu mẫu thật không có. Loại vết xước, vết son, sticker tester.
+4. Dùng outline logo chính thức, kiểm cả khoảng âm và chiều đọc. BBIA viết hoa, hince không chân. Phân biệt in, dập, nhựa trong, nhám và foil theo mẫu. Một điểm phản sáng chưa chứng minh bề mặt mạ bạc.
+5. Giữ **một file .blend mỗi dòng**, tất cả shade trong lưới không chồng. Dùng chung mesh khi hình học giống nhau. Mỗi shade có collection asset, root Empty ở tâm đáy Z=0 với `instance_offset` bằng vị trí root và metadata `bcpp_*`. Mỗi bộ phận thuộc đúng một collection. Giữ UUID, mã và vocabulary của kho. Scene dùng mét, hiển thị mm. Top level chỉ dòng sản phẩm và `Preview`, một `CAM_Preview` và `Light_Preview`.
+6. Trong project nguồn, build bằng tham số của dòng (`--no-render` khi hỗ trợ), rồi `make_library.py` theo đúng chế độ một file hoặc `PER_SHADE`. Chuẩn hoá bằng quy trình có sẵn. Không tự ghi manifest hay catalog UUID. Chạy `check_library.py` cho tất cả dòng bị ảnh hưởng, xử lý tới 0 lỗi. Sau đó `export_web.py` và `render_previews.py` cho dòng đổi hình/vật liệu, đồng bộ app bằng `npm run sync` nếu thuộc phạm vi. Chỉ xuất spin đủ bộ hoặc publish khi được yêu cầu.
 
-## 6. Render rules (owner)
-- After every change, render a **preview** only (low resolution, few samples). Render at high quality only when the owner asks.
-- Before any batch, say what you will render and how many frames or images, then wait for the OK. "Tạm ngưng" means stop every render, previews included.
-- Review deliverables as a sheet: real or nukki photo | 3D render. Flag any detail you could not verify against the real product.
+Ví dụ kiểm file đã gom trong dự án nguồn, từ thư mục gốc. Thay `blender` bằng executable trên máy.
 
-## 7. Web, AR and quick drafts
-- Each shade also has a web GLB (Draco, Y-up, metres, origin at the base centre, product closed; clips are glTF animations with the same names) and a PNG thumbnail.
-- The GLB is for previews, web and AR only:
-  - procedural materials are baked;
-  - flock tips are a smooth hull;
-  - there is no fine bump or glitter relief.
-- Never use the GLB for a final still or video; use the `.blend`.
+```bash
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P check_library.py -- "$PWD/Assets/BBIA/BBIA Glow Tint.blend"
+```
 
-## 8. Before you deliver
-- The shade code and name in the file name match the catalog.
-- Real scale is kept, the library files are untouched, and the scene file is saved next to the deliverable.
-- The preview was approved before high quality. Report the render settings and the count rendered.
+## 03 · Lấy asset, bố trí và tạo chuyển động
+
+Dùng Asset Browser hoặc **Append** collection của shade vào file job. Ví dụ collection thật `LVT_V05 Extra Force`, root `LVT_V05_Extra_Force`. Chỉ Link khi chấp nhận phụ thuộc nguồn. Khi giao độc lập, localize, pack và mở lại để thử. Đừng import cả dòng, camera preview hoặc ghi đè file kho.
+
+Trong Python của Blender, cung cấp `skill_dir` và `root_dir` là thư mục skill và gốc thư viện. Hàm kiểm tên, metadata, tỷ lệ, đưa đáy vào vị trí theo mét và trả về root cùng collection. Không tự lưu file.
+
+```python
+from pathlib import Path
+import runpy
+product = runpy.run_path(str(Path(skill_dir) / "scripts/product.py"))
+root, shade = product["append_product"](root_dir, "GLT_21", (0, 0, 0))
+```
+
+- Đặt root tại mặt đỡ thật, giữ scale 1. Đổi khoảng cách tới máy để thay độ lớn biểu kiến. Dùng `bcpp_size_mm` chia 1000 để tính khoảng cách. Với vật lặp, instance cùng collection, kiểm offset và tránh render trùng bản nguồn. Nếu thay vị trí root, cập nhật offset tương ứng.
+- Clip có sẵn là track NLA mute trên Empty `<PFX>_<CODE>_<Group>_Pivot`. Bật đúng track, ví dụ `Cap_Open`, `Lid_Open`, `Puff_Lift`. Dời/giãn strip để đổi timing. Nếu Python unmute mà chưa chạy, dựng lại depsgraph hoặc mở lại **file job**. Clip thiếu thì animate pivot và báo. Xoay toàn sản phẩm ở root, không key riêng các mảnh cùng cụm.
+- Với GLB web, kiểm Draco, trục Y-up, mét, gốc đáy, trạng thái đóng và các clip chạy hai chiều. So bằng Blender gốc khi cần kiểm lông cọ, nhũ, chiết suất và vân nổi đã bị giản lược.
+
+## 04 · Tìm nguyên nhân lệch màu
+
+1. So lần lượt **ảnh Nukki → nguồn dòng → bản Append → render → hậu kỳ** ở cùng vùng và cùng không gian sRGB. Tách nắp, ruột, vỏ và đáy trong, né logo, biên và highlight. Ghi trung vị từng kênh và sai số. Khi hiệu chỉnh bảng shade, nhắm lệch tối đa 2 mức mỗi kênh nếu khả thi, ghi rõ phần vượt. Không áp ngưỡng này cho mọi pixel dưới đèn sáng tạo.
+2. Xem view transform, exposure, cân bằng trắng, vật phản xạ và ánh sáng hắt. Với Cycles và nhiều lớp trong suốt, thử transmission ≥ 8, tổng bounce ≥ 12. So lại dưới nguồn sáng trung tính. Nếu chỉ file Append cũ sai, nhập lại từ bản đúng. Nếu chỉ ảnh job lệch, chỉnh đèn hoặc mask của job.
+3. **Glow Tint 21 Bloom** từng bị nắp hồng phấn dưới đèn mạnh. Bảng `LastVelvetTint/bbia_tint_shades.json` ghi nắp sRGB (228, 114, 147), thân (228, 106, 143). Trên đúng Nukki Watercolor 21 kích thước 231 × 640, so trung vị vùng nắp `89,27,141,94` và thân `82,336,148,443` theo thứ tự trái, trên, phải, dưới từ góc trái trên. Không bê vùng đo sang bản resize hoặc ảnh khác góc.
+4. Giữ luật `fit="flat"` của Glow Tint, chuyển sRGB sang linear đúng một lần. Không refit bằng công cụ calibrate chung để bù một setup. Các giá trị trên chỉ dành cho 21 Bloom. Với 22 Blush, `nukki_cap` đang trống, nắp là **ước lượng** theo chênh lệch nắp và thân của dòng. Không báo đã đo từ ảnh thực.
+
+## 05 · Bàn giao
+
+Tự render preview nhẹ sau mỗi lần sửa, được chạy theo loạt trong phạm vi job. Chỉ render chất lượng cao khi có yêu cầu. Khi nhận “tạm ngưng”, dừng cả preview. Giao sheet **ảnh thật | Nukki | 3D** và cận cảnh lỗi đã sửa. Mở lại file độc lập để kiểm kết cấu, texture/font packed, scale, pivot, clip, không liên kết ngoài và không thiếu ảnh. Báo mã, nguồn, số mẫu, kết quả kiểm, phần ước lượng và trạng thái duyệt thực tế.

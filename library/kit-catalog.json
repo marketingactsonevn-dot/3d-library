@@ -1,0 +1,5591 @@
+{
+ "schema": "actsone-3d-kit-v1",
+ "std": "1.0",
+ "generated": "2026-12-12",
+ "paths": "relative to the extracted 3D.LIBRARY folder",
+ "lines": [
+  {
+   "name": "BBIA Eau Glow Cushion",
+   "brand": "BBIA",
+   "line": "Eau Glow Cushion",
+   "line_code": "EGC",
+   "category": "Base",
+   "type": "Cushion",
+   "status": "approved",
+   "blend": "BBIA/BBIA Eau Glow Cushion.blend",
+   "blend_mb": 1.6,
+   "shade_count": 3,
+   "shades": [
+    {
+     "code": "17",
+     "name": "Fair",
+     "ko": "페어",
+     "size_mm": [
+      78,
+      78,
+      25
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "21",
+     "name": "Light",
+     "ko": "라이트",
+     "size_mm": [
+      78,
+      78,
+      25
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "23",
+     "name": "Natural",
+     "ko": "내추럴",
+     "size_mm": [
+      78,
+      78,
+      25
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Eau Matte Cushion",
+   "brand": "BBIA",
+   "line": "Eau Matte Cushion",
+   "line_code": "EMC",
+   "category": "Base",
+   "type": "Cushion",
+   "status": "approved",
+   "blend": "BBIA/BBIA Eau Matte Cushion.blend",
+   "blend_mb": 1.8,
+   "shade_count": 3,
+   "shades": [
+    {
+     "code": "17",
+     "name": "Fair",
+     "ko": "페어",
+     "size_mm": [
+      78,
+      78,
+      25
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "21",
+     "name": "Light",
+     "ko": "라이트",
+     "size_mm": [
+      78,
+      78,
+      25
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "23",
+     "name": "Natural",
+     "ko": "내추럴",
+     "size_mm": [
+      78,
+      78,
+      25
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Eau Powder Pact",
+   "brand": "BBIA",
+   "line": "Eau Powder Pact",
+   "line_code": "EPP",
+   "category": "Base",
+   "type": "Powder",
+   "status": "approved",
+   "blend": "BBIA/BBIA Eau Powder Pact.blend",
+   "blend_mb": 3,
+   "shade_count": 4,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Pure White",
+     "ko": "퓨어 화이트",
+     "size_mm": [
+      63,
+      63,
+      23
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Cool Blue",
+     "ko": "쿨 블루",
+     "size_mm": [
+      63,
+      63,
+      23
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Blossom Pink",
+     "ko": "블러썸 핑크",
+     "size_mm": [
+      63,
+      63,
+      23
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Lavender Purple",
+     "ko": "라벤더 퍼플",
+     "size_mm": [
+      63,
+      63,
+      23
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Eau Stay Concealer",
+   "brand": "BBIA",
+   "line": "Eau Stay Concealer",
+   "line_code": "ESC",
+   "category": "Base",
+   "type": "Concealer",
+   "status": "approved",
+   "blend": "BBIA/BBIA Eau Stay Concealer.blend",
+   "blend_mb": 1,
+   "shade_count": 6,
+   "shades": [
+    {
+     "code": "00",
+     "name": "Milk",
+     "ko": "밀크",
+     "size_mm": [
+      18,
+      18,
+      104
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "17",
+     "name": "Fair",
+     "ko": "페어",
+     "size_mm": [
+      18,
+      18,
+      104
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "19",
+     "name": "Porcelain",
+     "ko": "포슬린",
+     "size_mm": [
+      18,
+      18,
+      104
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "21",
+     "name": "Light",
+     "ko": "라이트",
+     "size_mm": [
+      18,
+      18,
+      104
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "22",
+     "name": "Beige",
+     "ko": "베이지",
+     "size_mm": [
+      18,
+      18,
+      104
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "23",
+     "name": "Natural",
+     "ko": "내추럴",
+     "size_mm": [
+      18,
+      18,
+      104
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Chaltteok Blush",
+   "brand": "BBIA",
+   "line": "Chaltteok Blush",
+   "line_code": "CTB",
+   "category": "Cheek",
+   "type": "Powder Cheek",
+   "status": "approved",
+   "blend": "BBIA/BBIA Chaltteok Blush.blend",
+   "blend_mb": 3.2,
+   "shade_count": 8,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Milk Chaltteok",
+     "ko": "우유 찰떡",
+     "size_mm": [
+      54.1,
+      45.2,
+      23.8
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Tangerine Chaltteok",
+     "ko": "감귤 찰떡",
+     "size_mm": [
+      54.1,
+      45.2,
+      23.8
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Strawberry Chaltteok",
+     "ko": "딸기 찰떡",
+     "size_mm": [
+      54.1,
+      45.2,
+      23.8
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Peach Chaltteok",
+     "ko": "복숭아 찰떡",
+     "size_mm": [
+      54.1,
+      45.2,
+      23.8
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Chestnut Chaltteok",
+     "ko": "보늬 찰떡",
+     "size_mm": [
+      54.1,
+      45.2,
+      23.8
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ]
+    },
+    {
+     "code": "06",
+     "name": "Fig Chaltteok",
+     "ko": "무화과 찰떡",
+     "size_mm": [
+      54.1,
+      45.2,
+      23.8
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ]
+    },
+    {
+     "code": "07",
+     "name": "Meoru Chaltteok",
+     "ko": "머루 찰떡",
+     "size_mm": [
+      54.1,
+      45.2,
+      23.8
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ]
+    },
+    {
+     "code": "08",
+     "name": "Red Bean Chaltteok",
+     "ko": "단팥 찰떡",
+     "size_mm": [
+      54.1,
+      45.2,
+      23.8
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "Tray_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Downy Cheek",
+   "brand": "BBIA",
+   "line": "Downy Cheek",
+   "line_code": "DC",
+   "category": "Cheek",
+   "type": "Cream Cheek",
+   "status": "open",
+   "blend": "BBIA/BBIA Downy Cheek.blend",
+   "blend_mb": 1.3,
+   "shade_count": 14,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Downy Pink",
+     "ko": "다우니 핑크",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": []
+    },
+    {
+     "code": "02",
+     "name": "Downy Peach",
+     "ko": "다우니 피치",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": []
+    },
+    {
+     "code": "03",
+     "name": "Downy Apricot",
+     "ko": "다우니 애프리콧",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": []
+    },
+    {
+     "code": "04",
+     "name": "Downy Lavender",
+     "ko": "다우니 라벤더",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": []
+    },
+    {
+     "code": "05",
+     "name": "Downy Coral",
+     "ko": "다우니 코랄",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": []
+    },
+    {
+     "code": "06",
+     "name": "Downy Fig",
+     "ko": "다우니 피그",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": []
+    },
+    {
+     "code": "07",
+     "name": "Downy Angel",
+     "ko": "다우니 엔젤",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": []
+    },
+    {
+     "code": "08",
+     "name": "Downy Rosy",
+     "ko": "다우니 로지",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": []
+    },
+    {
+     "code": "09",
+     "name": "Downy Taro",
+     "ko": "다우니 타로",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": []
+    },
+    {
+     "code": "10",
+     "name": "Downy Choco",
+     "ko": "다우니 초코",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": []
+    },
+    {
+     "code": "11",
+     "name": "Downy Petal",
+     "ko": "다우니 페탈",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": []
+    },
+    {
+     "code": "12",
+     "name": "Downy Bloom",
+     "ko": "다우니 블룸",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": []
+    },
+    {
+     "code": "13",
+     "name": "Downy Pink Apple",
+     "ko": "다우니 풋사과",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": []
+    },
+    {
+     "code": "14",
+     "name": "Downy Red Apple",
+     "ko": "다우니 햇사과",
+     "size_mm": [
+      64,
+      39.7,
+      10.6
+     ],
+     "clips": []
+    }
+   ]
+  },
+  {
+   "name": "BBIA Last Blush",
+   "brand": "BBIA",
+   "line": "Last Blush",
+   "line_code": "LB",
+   "category": "Cheek",
+   "type": "Powder Cheek",
+   "status": "approved",
+   "blend": "BBIA/BBIA Last Blush.blend",
+   "blend_mb": 1.6,
+   "shade_count": 15,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Forget Me Not",
+     "ko": "물망초",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Camellia",
+     "ko": "카멜리아",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Pink Mully",
+     "ko": "핑크 뮬리",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Mute Dahlia",
+     "ko": "뮤트 달리아",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Lavender",
+     "ko": "라벤더",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "06",
+     "name": "Sweet Pea",
+     "ko": "스위트 피",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "07",
+     "name": "Lisianthus",
+     "ko": "리시안셔스",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "08",
+     "name": "Fionia",
+     "ko": "피오니아",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "09",
+     "name": "Cherish",
+     "ko": "체리쉬",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "10",
+     "name": "Juliet Rose",
+     "ko": "줄리엣 로즈",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "11",
+     "name": "Lily Coral",
+     "ko": "릴리 코랄",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "12",
+     "name": "Grayish",
+     "ko": "그레이쉬",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "13",
+     "name": "Toffee",
+     "ko": "토피",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "14",
+     "name": "Cappuccino",
+     "ko": "카푸치노",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "15",
+     "name": "Cinnamon Rose",
+     "ko": "시나몬 로즈",
+     "size_mm": [
+      57,
+      46.2,
+      10.2
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Aegyosal Pencil",
+   "brand": "BBIA",
+   "line": "Aegyosal Pencil",
+   "line_code": "AP",
+   "category": "Eye",
+   "type": "Gel Eyeliner",
+   "status": "open",
+   "blend": "BBIA/BBIA Aegyosal Pencil.blend",
+   "blend_mb": 1.9,
+   "shade_count": 7,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Volume White",
+     "ko": "볼륨 화이트",
+     "size_mm": [
+      10,
+      10,
+      130.9
+     ],
+     "clips": [
+      "Cap_Open",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Volume Beige",
+     "ko": "볼륨 베이지",
+     "size_mm": [
+      10,
+      10,
+      130.9
+     ],
+     "clips": [
+      "Cap_Open",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Volume Peach",
+     "ko": "볼륨 피치",
+     "size_mm": [
+      10,
+      10,
+      130.9
+     ],
+     "clips": [
+      "Cap_Open",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Blush Pink",
+     "ko": "생기 핑크",
+     "size_mm": [
+      10,
+      10,
+      130.9
+     ],
+     "clips": [
+      "Cap_Open",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Blush Salmon",
+     "ko": "생기 살몬",
+     "size_mm": [
+      10,
+      10,
+      130.9
+     ],
+     "clips": [
+      "Cap_Open",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "06",
+     "name": "Shadow Ginger",
+     "ko": "음영 진저",
+     "size_mm": [
+      10,
+      10,
+      130.9
+     ],
+     "clips": [
+      "Cap_Open",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "07",
+     "name": "Shadow Rose",
+     "ko": "음영 로즈",
+     "size_mm": [
+      10,
+      10,
+      130.9
+     ],
+     "clips": [
+      "Cap_Open",
+      "EndCap_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Eye & Cheek Primer Balm",
+   "brand": "BBIA",
+   "line": "Eye & Cheek Primer Balm",
+   "line_code": "PB",
+   "category": "Eye",
+   "type": "Primer",
+   "status": "approved",
+   "blend": "BBIA/BBIA Eye & Cheek Primer Balm.blend",
+   "blend_mb": 2,
+   "shade_count": 7,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Pure Balm",
+     "ko": "순수밤",
+     "size_mm": [
+      44,
+      44,
+      33.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Grace Balm",
+     "ko": "단아밤",
+     "size_mm": [
+      44,
+      44,
+      33.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Moody Balm",
+     "ko": "그윽밤",
+     "size_mm": [
+      44,
+      44,
+      33.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Innocent Balm",
+     "ko": "청순밤",
+     "size_mm": [
+      44,
+      44,
+      33.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Mystic Balm",
+     "ko": "오묘밤",
+     "size_mm": [
+      44,
+      44,
+      33.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "06",
+     "name": "Fresh Balm",
+     "ko": "생기밤",
+     "size_mm": [
+      44,
+      44,
+      33.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "07",
+     "name": "Soft Balm",
+     "ko": "여리밤",
+     "size_mm": [
+      44,
+      44,
+      33.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Last Auto Gel Eyeliner",
+   "brand": "BBIA",
+   "line": "Last Auto Gel Eyeliner",
+   "line_code": "LAGE",
+   "category": "Eye",
+   "type": "Gel Eyeliner",
+   "status": "approved",
+   "blend": "BBIA/BBIA Last Auto Gel Eyeliner.blend",
+   "blend_mb": 7.1,
+   "shade_count": 27,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Noir",
+     "ko": "느와르",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Jazz",
+     "ko": "재즈",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Rose Brown",
+     "ko": "로즈 브라운",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Mellow Brown",
+     "ko": "멜로우 브라운",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Soul Brown",
+     "ko": "소울 브라운",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "06",
+     "name": "Choco Mousse",
+     "ko": "초코 무스",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "07",
+     "name": "Rose Burn",
+     "ko": "로즈 번",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "08",
+     "name": "Angel",
+     "ko": "엔젤",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "09",
+     "name": "Rose Gold",
+     "ko": "로즈 골드",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "10",
+     "name": "Wedding Peach",
+     "ko": "웨딩 피치",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "11",
+     "name": "Linen Beige",
+     "ko": "리넨 베이지",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "12",
+     "name": "Cream Beige",
+     "ko": "크림 베이지",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "13",
+     "name": "Peanut Beige",
+     "ko": "피넛 베이지",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "14",
+     "name": "Almond Beige",
+     "ko": "아몬드 베이지",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "15",
+     "name": "Salmon Beige",
+     "ko": "살몬 베이지",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "16",
+     "name": "Cool Beige",
+     "ko": "쿨 베이지",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "17",
+     "name": "Pink Quartz",
+     "ko": "핑크 쿼츠",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "18",
+     "name": "Moon Shower",
+     "ko": "문 샤워",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "19",
+     "name": "Ginger Burn",
+     "ko": "진저 번",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "20",
+     "name": "Mauve Burn",
+     "ko": "모브 번",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "21",
+     "name": "Mute Brown",
+     "ko": "뮤트 브라운",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "22",
+     "name": "Peach Pastel",
+     "ko": "피치 파스텔",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "23",
+     "name": "Pink Pastel",
+     "ko": "핑크 파스텔",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "24",
+     "name": "Rosy Pastel",
+     "ko": "로지 파스텔",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "25",
+     "name": "Milk Beige",
+     "ko": "밀크 베이지",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "26",
+     "name": "Maple Beige",
+     "ko": "메이플 베이지",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    },
+    {
+     "code": "27",
+     "name": "Mocha Burn",
+     "ko": "모카 번",
+     "size_mm": [
+      7.9,
+      7.9,
+      130
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp",
+      "EndCap_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Last Eye Palette",
+   "brand": "BBIA",
+   "line": "Last Eye Palette",
+   "line_code": "LEP",
+   "category": "Eye",
+   "type": "Eyeshadow",
+   "status": "approved",
+   "blend": "BBIA/BBIA Last Eye Palette.blend",
+   "blend_mb": 1.9,
+   "shade_count": 5,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Choco Village",
+     "ko": "초코 마을",
+     "size_mm": [
+      103.4,
+      70.5,
+      10.3
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Wish List",
+     "ko": "위시 리스트",
+     "size_mm": [
+      103.4,
+      70.5,
+      10.3
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Bucket List",
+     "ko": "버킷 리스트",
+     "size_mm": [
+      103.4,
+      70.5,
+      10.3
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Glowing Drawing",
+     "ko": "글로잉 드로잉",
+     "size_mm": [
+      103.4,
+      70.5,
+      10.3
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Blooming Drawing",
+     "ko": "블루밍 드로잉",
+     "size_mm": [
+      103.4,
+      70.5,
+      10.3
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Never Die Mascara",
+   "brand": "BBIA",
+   "line": "Never Die Mascara",
+   "line_code": "NDM",
+   "category": "Eye",
+   "type": "Mascara",
+   "status": "approved",
+   "blend": "BBIA/BBIA Never Die Mascara.blend",
+   "blend_mb": 1.5,
+   "shade_count": 2,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Power Black",
+     "ko": "파워 블랙",
+     "size_mm": [
+      16.2,
+      16.2,
+      130
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Power Brown",
+     "ko": "파워 브라운",
+     "size_mm": [
+      16.2,
+      16.2,
+      130
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Never Die Mascara Extreme",
+   "brand": "BBIA",
+   "line": "Never Die Mascara Extreme",
+   "line_code": "NDME",
+   "category": "Eye",
+   "type": "Mascara",
+   "status": "approved",
+   "blend": "BBIA/BBIA Never Die Mascara Extreme.blend",
+   "blend_mb": 1.5,
+   "shade_count": 2,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Super Black",
+     "ko": "슈퍼 블랙",
+     "size_mm": [
+      16.2,
+      16.2,
+      130
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Super Brown",
+     "ko": "슈퍼 브라운",
+     "size_mm": [
+      16.2,
+      16.2,
+      130
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Never Die Mascara Slim",
+   "brand": "BBIA",
+   "line": "Never Die Mascara Slim",
+   "line_code": "NDMS",
+   "category": "Eye",
+   "type": "Mascara",
+   "status": "approved",
+   "blend": "BBIA/BBIA Never Die Mascara Slim.blend",
+   "blend_mb": 1.7,
+   "shade_count": 3,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Black Fit",
+     "ko": "블랙 핏",
+     "size_mm": [
+      12.6,
+      12.6,
+      116
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Brown Fit",
+     "ko": "브라운 핏",
+     "size_mm": [
+      12.6,
+      12.6,
+      116
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Rose Fit",
+     "ko": "로즈 핏",
+     "size_mm": [
+      12.6,
+      12.6,
+      116
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Nudy Slim Eyeliner",
+   "brand": "BBIA",
+   "line": "Nudy Slim Eyeliner",
+   "line_code": "NSE",
+   "category": "Eye",
+   "type": "Gel Eyeliner",
+   "status": "approved",
+   "blend": "BBIA/BBIA Nudy Slim Eyeliner.blend",
+   "blend_mb": 2.4,
+   "shade_count": 9,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Nu Charcoal",
+     "ko": "누 차콜",
+     "size_mm": [
+      8.1,
+      8.1,
+      131
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Nu Mocha",
+     "ko": "누 모카",
+     "size_mm": [
+      8.1,
+      8.1,
+      131
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Nu Nutty",
+     "ko": "누 너티",
+     "size_mm": [
+      8.1,
+      8.1,
+      131
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Nu Oat",
+     "ko": "누 오트",
+     "size_mm": [
+      8.1,
+      8.1,
+      131
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Nu Rose",
+     "ko": "누 로즈",
+     "size_mm": [
+      8.1,
+      8.1,
+      131
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ]
+    },
+    {
+     "code": "06",
+     "name": "Nu Mauve",
+     "ko": "누 모브",
+     "size_mm": [
+      8.1,
+      8.1,
+      131
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ]
+    },
+    {
+     "code": "07",
+     "name": "Nu Fig",
+     "ko": "누 피그",
+     "size_mm": [
+      8.1,
+      8.1,
+      131
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ]
+    },
+    {
+     "code": "08",
+     "name": "Nu Peach",
+     "ko": "누 피치",
+     "size_mm": [
+      8.1,
+      8.1,
+      131
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ]
+    },
+    {
+     "code": "09",
+     "name": "Nu Vanilla",
+     "ko": "누 바닐라",
+     "size_mm": [
+      8.1,
+      8.1,
+      131
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Ready To Wear Eye Palette",
+   "brand": "BBIA",
+   "line": "Ready To Wear Eye Palette",
+   "line_code": "RTWEP",
+   "category": "Eye",
+   "type": "Eyeshadow",
+   "status": "approved",
+   "blend": "BBIA/BBIA Ready To Wear Eye Palette.blend",
+   "blend_mb": 2.5,
+   "shade_count": 10,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Nude Blush",
+     "ko": "누드 블러쉬",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Mood Blush",
+     "ko": "무드 블러쉬",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Dry Flower",
+     "ko": "드라이 플라워",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Vintage Flower",
+     "ko": "빈티지 플라워",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Apricot Blush",
+     "ko": "살구 블러쉬",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "06",
+     "name": "Cool Standard",
+     "ko": "쿨 스탠다드",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "07",
+     "name": "Warm Beige",
+     "ko": "웜 베이지",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "08",
+     "name": "Cool Gray",
+     "ko": "쿨 그레이",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "10",
+     "name": "Custom Coffee",
+     "ko": "커스텀 커피",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "11",
+     "name": "Apple Blush",
+     "ko": "애플 블러쉬",
+     "size_mm": [
+      77.5,
+      55.5,
+      14.8
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Glow Tint",
+   "brand": "BBIA",
+   "line": "Glow Tint",
+   "line_code": "GLT",
+   "category": "Lip",
+   "type": "Lip Tint",
+   "status": "approved",
+   "blend": "BBIA/BBIA Glow Tint.blend",
+   "blend_mb": 30.9,
+   "shade_count": 26,
+   "shades": [
+    {
+     "code": "00",
+     "name": "Rosy",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "01",
+     "name": "Chai",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Vintage",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Mauve",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Cinnamon",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Vin Chaud",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "11",
+     "name": "Nudy",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "12",
+     "name": "Coco",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "13",
+     "name": "Maroon",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "14",
+     "name": "Daily",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "15",
+     "name": "Spring",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "16",
+     "name": "Summer",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "17",
+     "name": "Autumn",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "18",
+     "name": "Winter",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "19",
+     "name": "Choco",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "20",
+     "name": "Petal",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "21",
+     "name": "Bloom",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "22",
+     "name": "Blush",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "23",
+     "name": "Sweet Pomelo",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "24",
+     "name": "Mellow Lychee",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "25",
+     "name": "Mystic Plum",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "26",
+     "name": "Hazel Coconut",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "27",
+     "name": "Dry Fig",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "28",
+     "name": "Chilling",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "29",
+     "name": "Dreamy",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "30",
+     "name": "Cozy",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Last Velvet Lip Tint Black Edition",
+   "brand": "BBIA",
+   "line": "Last Velvet Lip Tint Black Edition",
+   "line_code": "LVB",
+   "category": "Lip",
+   "type": "Lip Tint",
+   "status": "open",
+   "blend": "BBIA/BBIA Last Velvet Lip Tint Black Edition.blend",
+   "blend_mb": 33.2,
+   "shade_count": 10,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Extra Pure",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Extra Bounce",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Extra Mood",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "12",
+     "name": "Sweet Boss",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "14",
+     "name": "Chill Boss",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "15",
+     "name": "Edge Boss",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "23",
+     "name": "Romantic Note",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "24",
+     "name": "Trendy Note",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "25",
+     "name": "Final Note",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "39",
+     "name": "Feign Longing",
+     "ko": "",
+     "size_mm": [
+      14.5,
+      14.5,
+      92
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Last Velvet Tint",
+   "brand": "BBIA",
+   "line": "Last Velvet Tint",
+   "line_code": "LVT",
+   "category": "Lip",
+   "type": "Lip Tint",
+   "status": "approved",
+   "blend": "BBIA/BBIA Last Velvet Tint.blend",
+   "blend_mb": 46.4,
+   "shade_count": 32,
+   "shades": [
+    {
+     "code": "V01",
+     "name": "Extra Pure",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V02",
+     "name": "Extra Bounce",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V03",
+     "name": "Extra Red",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V04",
+     "name": "Extra Mood",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V05",
+     "name": "Extra Force",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V11",
+     "name": "Calm Boss",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V12",
+     "name": "Sweet Boss",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V13",
+     "name": "Serious Boss",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V14",
+     "name": "Chill Boss",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V16",
+     "name": "More Graceful",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V17",
+     "name": "More Pleasant",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V18",
+     "name": "More Cheerful",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V21",
+     "name": "Real Note",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V23",
+     "name": "Romantic Note",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V24",
+     "name": "Trendy Note",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V25",
+     "name": "Final Note",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V36",
+     "name": "Feign Cool",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V39",
+     "name": "Feign Longing",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V40",
+     "name": "Summer Rose",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V41",
+     "name": "Summer Berry",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V42",
+     "name": "So Good Fig",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V43",
+     "name": "So Good Plum",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V47",
+     "name": "Sweet Life",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V48",
+     "name": "Joyful Life",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V49",
+     "name": "Rosy Life",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V50",
+     "name": "Lonely Life",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V51",
+     "name": "Purple Life",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V52",
+     "name": "Choco Life",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V53",
+     "name": "Summer Mellow",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V54",
+     "name": "Summer Blush",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V55",
+     "name": "Cream Shot",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "V56",
+     "name": "Double Shot",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Lip Oil Balm",
+   "brand": "BBIA",
+   "line": "Lip Oil Balm",
+   "line_code": "LOB",
+   "category": "Lip",
+   "type": "Lip Care",
+   "status": "approved",
+   "blend": "BBIA/BBIA Lip Oil Balm.blend",
+   "blend_mb": 2.9,
+   "shade_count": 1,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Shea Butter",
+     "ko": "시어버터",
+     "size_mm": [
+      44,
+      44,
+      35
+     ],
+     "clips": [
+      "Cap_Open",
+      "InnerLid_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Lip Oil Essence",
+   "brand": "BBIA",
+   "line": "Lip Oil Essence",
+   "line_code": "LOE",
+   "category": "Lip",
+   "type": "Lip Care",
+   "status": "approved",
+   "blend": "BBIA/BBIA Lip Oil Essence.blend",
+   "blend_mb": 3.8,
+   "shade_count": 2,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Butter Essence",
+     "ko": "버터 에센스",
+     "size_mm": [
+      29.8,
+      18.2,
+      95
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Rose Essence",
+     "ko": "로즈 에센스",
+     "size_mm": [
+      29.8,
+      18.2,
+      95
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Lucky Shine Tint",
+   "brand": "BBIA",
+   "line": "Lucky Shine Tint",
+   "line_code": "LST",
+   "category": "Lip",
+   "type": "Lip Tint",
+   "status": "approved",
+   "blend": "BBIA/BBIA Lucky Shine Tint.blend",
+   "blend_mb": 29.9,
+   "shade_count": 8,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Lucky Nude",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.6
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Lucky Pink",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.6
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Lucky Peach",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.6
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Lucky Mauve",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.6
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Lucky Plum",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.6
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "06",
+     "name": "Lucky Rosy",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.6
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "07",
+     "name": "Lucky Nuts",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.6
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "08",
+     "name": "Lucky Fig",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      77.6
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Nudy Lip Pencil",
+   "brand": "BBIA",
+   "line": "Nudy Lip Pencil",
+   "line_code": "NP",
+   "category": "Lip",
+   "type": "Lip Pencil",
+   "status": "approved",
+   "blend": "BBIA/BBIA Nudy Lip Pencil.blend",
+   "blend_mb": 1,
+   "shade_count": 7,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Nudy Beige",
+     "ko": "누디 베이지",
+     "size_mm": [
+      9.9,
+      10,
+      118.2
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Nudy Salmon",
+     "ko": "누디 살몬",
+     "size_mm": [
+      9.9,
+      10,
+      118.2
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Nudy Peach",
+     "ko": "누디 피치",
+     "size_mm": [
+      9.9,
+      10,
+      118.2
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Nudy Pink",
+     "ko": "누디 핑크",
+     "size_mm": [
+      9.9,
+      10,
+      118.2
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Nudy Fig",
+     "ko": "누디 피그",
+     "size_mm": [
+      9.9,
+      10,
+      118.2
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ]
+    },
+    {
+     "code": "06",
+     "name": "Nudy Rosy",
+     "ko": "누디 로지",
+     "size_mm": [
+      9.9,
+      10,
+      118.2
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ]
+    },
+    {
+     "code": "07",
+     "name": "Nudy Toffee",
+     "ko": "누디 토피",
+     "size_mm": [
+      9.9,
+      10,
+      118.2
+     ],
+     "clips": [
+      "Cap_Open",
+      "Crayon_TwistUp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Over Glaze",
+   "brand": "BBIA",
+   "line": "Over Glaze",
+   "line_code": "OGT",
+   "category": "Lip",
+   "type": "Lip Tint",
+   "status": "approved",
+   "blend": "BBIA/BBIA Over Glaze.blend",
+   "blend_mb": 30.6,
+   "shade_count": 22,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Peach Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Fig Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Grape Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Cherry Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Grapefruit Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "06",
+     "name": "Peanut Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "07",
+     "name": "Walnut Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "08",
+     "name": "Jujube Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "09",
+     "name": "Apricot Plop",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "10",
+     "name": "Strawberry Plop",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "11",
+     "name": "Cherry Plop",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "12",
+     "name": "Apple Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "13",
+     "name": "Latte Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "14",
+     "name": "Maple Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "15",
+     "name": "Espresso Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "16",
+     "name": "Pink Apple Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "17",
+     "name": "Red Apple Syrup",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "19",
+     "name": "Vanilla Caramel",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "20",
+     "name": "Cream Caramel",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "21",
+     "name": "Plum Caramel",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "22",
+     "name": "Berry Caramel",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "23",
+     "name": "Toffee Caramel",
+     "ko": "",
+     "size_mm": [
+      27.7,
+      22.2,
+      78.1
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BBIA Ready To Wear Water Lipstick",
+   "brand": "BBIA",
+   "line": "Ready To Wear Water Lipstick",
+   "line_code": "RWWL",
+   "category": "Lip",
+   "type": "Lipstick",
+   "status": "approved",
+   "blend": "BBIA/BBIA Ready To Wear Water Lipstick.blend",
+   "blend_mb": 2.7,
+   "shade_count": 5,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Wet Mandarine",
+     "ko": "웻 만다린",
+     "size_mm": [
+      20.5,
+      20.5,
+      83
+     ],
+     "clips": [
+      "Bullet_TwistUp",
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Wet Rose",
+     "ko": "웻 로즈",
+     "size_mm": [
+      20.5,
+      20.5,
+      83
+     ],
+     "clips": [
+      "Bullet_TwistUp",
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Wet Camellia",
+     "ko": "웻 카멜리아",
+     "size_mm": [
+      20.5,
+      20.5,
+      83
+     ],
+     "clips": [
+      "Bullet_TwistUp",
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Wet Apricot",
+     "ko": "웻 애프리콧",
+     "size_mm": [
+      20.5,
+      20.5,
+      83
+     ],
+     "clips": [
+      "Bullet_TwistUp",
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Wet Plum",
+     "ko": "웻 플럼",
+     "size_mm": [
+      20.5,
+      20.5,
+      83
+     ],
+     "clips": [
+      "Bullet_TwistUp",
+      "Cap_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "hince Cover Master Pink Cushion",
+   "brand": "hince",
+   "line": "Cover Master Pink Cushion",
+   "line_code": "CMP",
+   "category": "Base",
+   "type": "Cushion",
+   "status": "approved",
+   "blend": "hince/hince Cover Master Pink Cushion.blend",
+   "blend_mb": 2.5,
+   "shade_count": 5,
+   "shades": [
+    {
+     "code": "15",
+     "name": "Fair",
+     "ko": "페어",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "17",
+     "name": "Light",
+     "ko": "라이트",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "21",
+     "name": "Pure Ivory",
+     "ko": "퓨어 아이보리",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "22",
+     "name": "Natural",
+     "ko": "내추럴",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "23",
+     "name": "Beige",
+     "ko": "베이지",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "hince Nu Glow White Cushion",
+   "brand": "hince",
+   "line": "Nu Glow White Cushion",
+   "line_code": "NGC",
+   "category": "Base",
+   "type": "Cushion",
+   "status": "approved",
+   "blend": "hince/hince Nu Glow White Cushion.blend",
+   "blend_mb": 2.5,
+   "shade_count": 6,
+   "shades": [
+    {
+     "code": "15",
+     "name": "Fair",
+     "ko": "페어",
+     "size_mm": [
+      78,
+      87.8,
+      26.1
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "17",
+     "name": "Light",
+     "ko": "라이트",
+     "size_mm": [
+      78,
+      87.8,
+      26.1
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "21",
+     "name": "Pure Ivory",
+     "ko": "퓨어 아이보리",
+     "size_mm": [
+      78,
+      87.8,
+      26.1
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "21H",
+     "name": "Pure Ivory Holiday",
+     "ko": "퓨어 아이보리 홀리데이",
+     "size_mm": [
+      78,
+      87.8,
+      26.1
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "22",
+     "name": "Natural",
+     "ko": "내추럴",
+     "size_mm": [
+      78,
+      87.8,
+      26.1
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "23",
+     "name": "Beige",
+     "ko": "베이지",
+     "size_mm": [
+      78,
+      87.8,
+      26.1
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "hince Nu Glow White Cushion Mini",
+   "brand": "hince",
+   "line": "Nu Glow White Cushion Mini",
+   "line_code": "NGCM",
+   "category": "Base",
+   "type": "Cushion",
+   "status": "approved",
+   "blend": "hince/hince Nu Glow White Cushion Mini.blend",
+   "blend_mb": 3.1,
+   "shade_count": 5,
+   "shades": [
+    {
+     "code": "15",
+     "name": "Fair",
+     "ko": "페어",
+     "size_mm": [
+      54,
+      54.9,
+      21
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "17",
+     "name": "Light",
+     "ko": "라이트",
+     "size_mm": [
+      54,
+      54.9,
+      21
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "21",
+     "name": "Pure Ivory",
+     "ko": "퓨어 아이보리",
+     "size_mm": [
+      54,
+      54.9,
+      21
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "22",
+     "name": "Natural",
+     "ko": "내추럴",
+     "size_mm": [
+      54,
+      54.9,
+      21
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "23",
+     "name": "Beige",
+     "ko": "베이지",
+     "size_mm": [
+      54,
+      54.9,
+      21
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "hince Second Skin Airy Powder",
+   "brand": "hince",
+   "line": "Second Skin Airy Powder",
+   "line_code": "SSAP",
+   "category": "Base",
+   "type": "Powder",
+   "status": "approved",
+   "blend": "hince/hince Second Skin Airy Powder.blend",
+   "blend_mb": 11.3,
+   "shade_count": 2,
+   "shades": [
+    {
+     "code": "AP001",
+     "name": "Lavender",
+     "ko": "라벤더",
+     "size_mm": [
+      75,
+      75.4,
+      23.4
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "AP002",
+     "name": "Beige",
+     "ko": "베이지",
+     "size_mm": [
+      75,
+      75.4,
+      23.4
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "hince Second Skin Glow Cushion",
+   "brand": "hince",
+   "line": "Second Skin Glow Cushion",
+   "line_code": "SSG",
+   "category": "Base",
+   "type": "Cushion",
+   "status": "approved",
+   "blend": "hince/hince Second Skin Glow Cushion.blend",
+   "blend_mb": 2.3,
+   "shade_count": 4,
+   "shades": [
+    {
+     "code": "15",
+     "name": "Rosy",
+     "ko": "로지",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "17",
+     "name": "Porcelain",
+     "ko": "포슬린",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "21",
+     "name": "Ivory",
+     "ko": "아이보리",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "23",
+     "name": "Sand",
+     "ko": "샌드",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "hince Second Skin Mesh & Matte Cushion",
+   "brand": "hince",
+   "line": "Second Skin Mesh & Matte Cushion",
+   "line_code": "SSM",
+   "category": "Base",
+   "type": "Cushion",
+   "status": "approved",
+   "blend": "hince/hince Second Skin Mesh & Matte Cushion.blend",
+   "blend_mb": 2.3,
+   "shade_count": 4,
+   "shades": [
+    {
+     "code": "15",
+     "name": "Rosy",
+     "ko": "로지",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "17",
+     "name": "Porcelain",
+     "ko": "포슬린",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "21",
+     "name": "Ivory",
+     "ko": "아이보리",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    },
+    {
+     "code": "23",
+     "name": "Sand",
+     "ko": "샌드",
+     "size_mm": [
+      76.5,
+      79.3,
+      24.3
+     ],
+     "clips": [
+      "Lid_Open",
+      "Puff_Lift",
+      "RefillLid_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "hince Half-Moon Cheek",
+   "brand": "hince",
+   "line": "Half-Moon Cheek",
+   "line_code": "HMC",
+   "category": "Cheek",
+   "type": "Cream Cheek",
+   "status": "approved",
+   "blend": "hince/hince Half-Moon Cheek.blend",
+   "blend_mb": 4.1,
+   "shade_count": 9,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Freckle",
+     "ko": "프레클",
+     "size_mm": [
+      54,
+      37.2,
+      16
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Sweets",
+     "ko": "스윗츠",
+     "size_mm": [
+      54,
+      37.2,
+      16
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Lilac Moon",
+     "ko": "라일락 문",
+     "size_mm": [
+      54,
+      37.2,
+      16
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Ribbon",
+     "ko": "리본",
+     "size_mm": [
+      54,
+      37.2,
+      16
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Rosy Moon",
+     "ko": "로지 문",
+     "size_mm": [
+      54,
+      37.2,
+      16
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "06",
+     "name": "Allure Moon",
+     "ko": "얼루어 문",
+     "size_mm": [
+      54,
+      37.2,
+      16
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "07",
+     "name": "Trench",
+     "ko": "트렌치",
+     "size_mm": [
+      54,
+      37.2,
+      16
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "08",
+     "name": "Dolce",
+     "ko": "돌체",
+     "size_mm": [
+      54,
+      37.2,
+      16
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "09",
+     "name": "Bubble",
+     "ko": "버블",
+     "size_mm": [
+      54,
+      37.2,
+      16
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "hince True Dimension Radiance Balm",
+   "brand": "hince",
+   "line": "True Dimension Radiance Balm",
+   "line_code": "RB",
+   "category": "Cheek",
+   "type": "Radiance Balm",
+   "status": "open",
+   "blend": "hince/hince True Dimension Radiance Balm.blend",
+   "blend_mb": 2.5,
+   "shade_count": 12,
+   "shades": [
+    {
+     "code": "01",
+     "name": "LT001 Light",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "TP001 Clear",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "TP002 Dawn Ray",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "TP003 Tender Room",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "LT003 Gleaming",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "06",
+     "name": "TP005 Shelly Pink",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "07",
+     "name": "TP006 Lil Mauve",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "08",
+     "name": "TP001 Clear Chill Voyage",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "09",
+     "name": "TP005 Shelly Pink Chill Voyage",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "10",
+     "name": "LT004 Bitter Rose",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "11",
+     "name": "LT005 Bronze",
+     "ko": "브론즈",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "12",
+     "name": "TP008 Harsh",
+     "ko": "",
+     "size_mm": [
+      23.8,
+      23.8,
+      96.3
+     ],
+     "clips": [
+      "Balm_TwistUp",
+      "Cap_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "hince All-Round Eye Palette",
+   "brand": "hince",
+   "line": "All-Round Eye Palette",
+   "line_code": "AREP",
+   "category": "Eye",
+   "type": "Eyeshadow",
+   "status": "approved",
+   "blend": "hince/hince All-Round Eye Palette.blend",
+   "blend_mb": 1.3,
+   "shade_count": 5,
+   "shades": [
+    {
+     "code": "01",
+     "name": "September",
+     "ko": "셉템버",
+     "size_mm": [
+      76,
+      56.6,
+      12.7
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Late Autumn",
+     "ko": "레이트 어텀",
+     "size_mm": [
+      76,
+      56.6,
+      12.7
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Fall In Rose",
+     "ko": "폴 인 로즈",
+     "size_mm": [
+      76,
+      56.6,
+      12.7
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Heather Blue",
+     "ko": "헤더 블루",
+     "size_mm": [
+      76,
+      56.6,
+      12.7
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Rose Fuzz",
+     "ko": "로즈 퍼즈",
+     "size_mm": [
+      76,
+      56.6,
+      12.7
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "hince Single Eyeshadow",
+   "brand": "hince",
+   "line": "Single Eyeshadow",
+   "line_code": "SE",
+   "category": "Eye",
+   "type": "Eyeshadow",
+   "status": "approved",
+   "blend": "hince/hince Single Eyeshadow.blend",
+   "blend_mb": 8.2,
+   "shade_count": 5,
+   "shades": [
+    {
+     "code": "23",
+     "name": "Sweetner",
+     "ko": "스위트너",
+     "size_mm": [
+      42.9,
+      42.4,
+      15
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "24",
+     "name": "Salty Cocoa",
+     "ko": "솔티 코코아",
+     "size_mm": [
+      42.9,
+      42.4,
+      15
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "BV",
+     "name": "Blue Voyage",
+     "ko": "블루 보야지",
+     "size_mm": [
+      42.9,
+      42.4,
+      15
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "CW",
+     "name": "Chill Wave",
+     "ko": "칠 웨이브",
+     "size_mm": [
+      42.9,
+      42.4,
+      15
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    },
+    {
+     "code": "SV",
+     "name": "Sand Vibe",
+     "ko": "샌드 바이브",
+     "size_mm": [
+      42.9,
+      42.4,
+      15
+     ],
+     "clips": [
+      "Lid_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "hince Jam to Glide Lip Balm",
+   "brand": "hince",
+   "line": "Jam to Glide Lip Balm",
+   "line_code": "JGL",
+   "category": "Lip",
+   "type": "Lip Care",
+   "status": "approved",
+   "blend": "hince/hince Jam to Glide Lip Balm.blend",
+   "blend_mb": 4.6,
+   "shade_count": 9,
+   "shades": [
+    {
+     "code": "00",
+     "name": "Clear",
+     "ko": "클리어",
+     "size_mm": [
+      19,
+      19,
+      105.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "01",
+     "name": "Berry Chou",
+     "ko": "베리 슈",
+     "size_mm": [
+      19,
+      19,
+      105.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Raw Rose Jam",
+     "ko": "로 로즈 잼",
+     "size_mm": [
+      19,
+      19,
+      105.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Fig Puree",
+     "ko": "휘그 퓨레",
+     "size_mm": [
+      19,
+      19,
+      105.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Currant Jam",
+     "ko": "커런트 잼",
+     "size_mm": [
+      19,
+      19,
+      105.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Grapy",
+     "ko": "그레이피",
+     "size_mm": [
+      19,
+      19,
+      105.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "06",
+     "name": "Taro",
+     "ko": "타로",
+     "size_mm": [
+      19,
+      19,
+      105.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "07",
+     "name": "Dark Cocoa",
+     "ko": "다크 코코아",
+     "size_mm": [
+      19,
+      19,
+      105.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "08",
+     "name": "Pumpkin Spice",
+     "ko": "펌킨 스파이스",
+     "size_mm": [
+      19,
+      19,
+      105.3
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "hince Mirror Dew Gloss",
+   "brand": "hince",
+   "line": "Mirror Dew Gloss",
+   "line_code": "MDG",
+   "category": "Lip",
+   "type": "Lip Gloss",
+   "status": "approved",
+   "blend": "hince/hince Mirror Dew Gloss.blend",
+   "blend_mb": 29.5,
+   "shade_count": 10,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Nu Dew",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Kind",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Dew Peach",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Youth",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Posy",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "06",
+     "name": "Dew Rose",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "07",
+     "name": "Soul",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "08",
+     "name": "Unknown",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "09",
+     "name": "Sand Kiss",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "10",
+     "name": "Sand Pink",
+     "ko": "",
+     "size_mm": [
+      24,
+      24,
+      65
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "hince Nu Blur Tint",
+   "brand": "hince",
+   "line": "Nu Blur Tint",
+   "line_code": "NBT",
+   "category": "Lip",
+   "type": "Lip Tint",
+   "status": "approved",
+   "blend": "hince/hince Nu Blur Tint.blend",
+   "blend_mb": 5.5,
+   "shade_count": 13,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Near",
+     "ko": "니어",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "011",
+     "name": "Blow",
+     "ko": "블로우",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "012",
+     "name": "Rose Pepper",
+     "ko": "로즈 페퍼",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "013",
+     "name": "Spice",
+     "ko": "스파이스",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Dear",
+     "ko": "디어",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Nu Allure",
+     "ko": "누 얼루어",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Figray",
+     "ko": "피그레이",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Hug",
+     "ko": "허그",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "06",
+     "name": "Nu Rose",
+     "ko": "누 로즈",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "07",
+     "name": "Heart",
+     "ko": "하트",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "08",
+     "name": "Wild",
+     "ko": "와일드",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "09",
+     "name": "Cold",
+     "ko": "콜드",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "10",
+     "name": "Leather",
+     "ko": "레더",
+     "size_mm": [
+      23.5,
+      20,
+      102.5
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "hince Nu Blur Tint Mini",
+   "brand": "hince",
+   "line": "Nu Blur Tint Mini",
+   "line_code": "NBTM",
+   "category": "Lip",
+   "type": "Lip Tint",
+   "status": "approved",
+   "blend": "hince/hince Nu Blur Tint Mini.blend",
+   "blend_mb": 5,
+   "shade_count": 10,
+   "shades": [
+    {
+     "code": "01",
+     "name": "Near",
+     "ko": "니어",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Dear",
+     "ko": "디어",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Nu Allure",
+     "ko": "누 얼루어",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Figray",
+     "ko": "피그레이",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Hug",
+     "ko": "허그",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "06",
+     "name": "Nu Rose",
+     "ko": "누 로즈",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "07",
+     "name": "Heart",
+     "ko": "하트",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "08",
+     "name": "Wild",
+     "ko": "와일드",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "09",
+     "name": "Cold",
+     "ko": "콜드",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "10",
+     "name": "Leather",
+     "ko": "레더",
+     "size_mm": [
+      20.5,
+      16.1,
+      67.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "hince Raw Glow Gel Tint",
+   "brand": "hince",
+   "line": "Raw Glow Gel Tint",
+   "line_code": "RGGT",
+   "category": "Lip",
+   "type": "Lip Tint",
+   "status": "approved",
+   "blend": "hince/hince Raw Glow Gel Tint.blend",
+   "blend_mb": 48.2,
+   "shade_count": 27,
+   "shades": [
+    {
+     "code": "R001",
+     "name": "Bare",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R002",
+     "name": "Raw Rose",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R003",
+     "name": "Rawpricot",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R004",
+     "name": "Fever",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R005",
+     "name": "Hibiscus",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R006",
+     "name": "Raw Grape",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R007",
+     "name": "Chill",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R008",
+     "name": "Rare",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R009",
+     "name": "Raw Lilac",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R010",
+     "name": "Raw Cherry",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R011",
+     "name": "Chai",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R012",
+     "name": "Raw Fig",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R013",
+     "name": "Pink Pepper",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R014",
+     "name": "Raw Coco",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R015",
+     "name": "Bite",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R016",
+     "name": "Raw Berry",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R017",
+     "name": "Raw Peach",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R026",
+     "name": "Rose Presso",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R027",
+     "name": "Allure Rose",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R031",
+     "name": "Vague",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R032",
+     "name": "Dim Allure",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R033",
+     "name": "Depth",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R037",
+     "name": "Chilling Rose",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R038",
+     "name": "Chilling Mauve",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R039",
+     "name": "Roselle",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R040",
+     "name": "Vanilla Bean",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    },
+    {
+     "code": "R041",
+     "name": "Cinnamon",
+     "ko": "",
+     "size_mm": [
+      26,
+      26,
+      70.4
+     ],
+     "clips": [
+      "Cap_Open"
+     ]
+    }
+   ]
+  }
+ ],
+ "studios": [
+  {
+   "id": "B1",
+   "brand": "BBIA",
+   "title": "Cherry Press",
+   "blend": "Studio/BBIA/BBIA B1 - Cherry Press.blend"
+  },
+  {
+   "id": "B2",
+   "brand": "BBIA",
+   "title": "Cloud Nine",
+   "blend": "Studio/BBIA/BBIA B2 - Cloud Nine.blend"
+  },
+  {
+   "id": "B3",
+   "brand": "BBIA",
+   "title": "Peach Club",
+   "blend": "Studio/BBIA/BBIA B3 - Peach Club.blend"
+  },
+  {
+   "id": "B4",
+   "brand": "BBIA",
+   "title": "Pulse Stage",
+   "blend": "Studio/BBIA/BBIA B4 - Pulse Stage.blend"
+  },
+  {
+   "id": "B5",
+   "brand": "BBIA",
+   "title": "Paper Bloom",
+   "blend": "Studio/BBIA/BBIA B5 - Paper Bloom.blend"
+  },
+  {
+   "id": "B6",
+   "brand": "BBIA",
+   "title": "Vinyl Pop",
+   "blend": "Studio/BBIA/BBIA B6 - Vinyl Pop.blend"
+  },
+  {
+   "id": "B7",
+   "brand": "BBIA",
+   "title": "Pool Club",
+   "blend": "Studio/BBIA/BBIA B7 - Pool Club.blend"
+  },
+  {
+   "id": "B8",
+   "brand": "BBIA",
+   "title": "Lucky Catch",
+   "blend": "Studio/BBIA/BBIA B8 - Lucky Catch.blend"
+  },
+  {
+   "id": "B9",
+   "brand": "BBIA",
+   "title": "Color Lab",
+   "blend": "Studio/BBIA/BBIA B9 - Color Lab.blend"
+  },
+  {
+   "id": "B10",
+   "brand": "BBIA",
+   "title": "Ribbon Room",
+   "blend": "Studio/BBIA/BBIA B10 - Ribbon Room.blend"
+  },
+  {
+   "id": "H1",
+   "brand": "hince",
+   "title": "Tide House",
+   "blend": "Studio/hince/hince H1 - Tide House.blend"
+  },
+  {
+   "id": "H2",
+   "brand": "hince",
+   "title": "Olive Court",
+   "blend": "Studio/hince/hince H2 - Olive Court.blend"
+  },
+  {
+   "id": "H3",
+   "brand": "hince",
+   "title": "Silk Salon",
+   "blend": "Studio/hince/hince H3 - Silk Salon.blend"
+  },
+  {
+   "id": "H4",
+   "brand": "hince",
+   "title": "Night Library",
+   "blend": "Studio/hince/hince H4 - Night Library.blend"
+  },
+  {
+   "id": "H5",
+   "brand": "hince",
+   "title": "Lightwell",
+   "blend": "Studio/hince/hince H5 - Lightwell.blend"
+  },
+  {
+   "id": "H6",
+   "brand": "hince",
+   "title": "Hanok Dawn",
+   "blend": "Studio/hince/hince H6 - Hanok Dawn.blend"
+  },
+  {
+   "id": "H7",
+   "brand": "hince",
+   "title": "Dune House",
+   "blend": "Studio/hince/hince H7 - Dune House.blend"
+  },
+  {
+   "id": "H8",
+   "brand": "hince",
+   "title": "Ice Gallery",
+   "blend": "Studio/hince/hince H8 - Ice Gallery.blend"
+  },
+  {
+   "id": "H9",
+   "brand": "hince",
+   "title": "Atelier 9",
+   "blend": "Studio/hince/hince H9 - Atelier 9.blend"
+  },
+  {
+   "id": "H10",
+   "brand": "hince",
+   "title": "Grand Suite",
+   "blend": "Studio/hince/hince H10 - Grand Suite.blend"
+  }
+ ],
+ "skills": [
+  {
+   "name": "actsone-3d-asset-production",
+   "source": "skills/actsone-3d-asset-production/SKILL.md"
+  },
+  {
+   "name": "actsone-3d-live-studio",
+   "source": "skills/actsone-3d-live-studio/SKILL.md"
+  },
+  {
+   "name": "actsone-3d-photographer",
+   "source": "skills/actsone-3d-photographer/SKILL.md"
+  }
+ ]
+}
